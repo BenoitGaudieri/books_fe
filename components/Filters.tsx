@@ -209,10 +209,10 @@ export function Filters({ genres, authors, onFilterChange }: FiltersProps) {
 					{/* Genres Filter */}
 					<div>
 						<label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-							Generi (Top 20)
+							Generi
 						</label>
 						<div className="max-h-40 overflow-y-auto space-y-2">
-							{topGenres.map((genre) => (
+							{genres.map((genre) => (
 								<label
 									key={genre}
 									className="flex items-center space-x-2"
@@ -238,10 +238,10 @@ export function Filters({ genres, authors, onFilterChange }: FiltersProps) {
 					{/* Authors Filter */}
 					<div>
 						<label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-							Autori (Top 20)
+							Autori
 						</label>
 						<div className="max-h-40 overflow-y-auto space-y-2">
-							{topAuthors.map((author) => (
+							{authors.map((author) => (
 								<label
 									key={author}
 									className="flex items-center space-x-2"
