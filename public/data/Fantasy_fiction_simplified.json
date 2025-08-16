@@ -1,0 +1,337 @@
+{
+  "genre": "Fantasy fiction",
+  "total_books": 24,
+  "books": [
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "Harry Potter e la Camera dei Segreti",
+      "author": "J. K. Rowling",
+      "description": "The Dursleys were so mean and hideous that summer that all Harry Potter wanted was to get back to the Hogwarts School for Witchcraft and Wizardry. But just as he's packing his bags, Harry receives a warning from a strange, impish creature named Dobby who says that if Harry Potter returns to Hogwarts, disaster will strike.\n\nAnd strike it does. For in Harry's second year at Hogwarts, fresh torments and horrors arise, including an outrageously stuck-up new professor, Gilderoy Lockhart, a spirit nam...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e la Camera dei Segreti J. K. Rowling",
+      "rating": 4.17,
+      "year": 1998,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Harry Potter e il calice di fuoco",
+      "author": "J. K. Rowling",
+      "description": "Harry Potter is midway through his training as a wizard and his coming of age. Harry wants to get away from the pernicious Dursleys and go to the International Quidditch Cup. He wants to find out about the mysterious event that's supposed to take place at Hogwarts this year, an event involving two other rival schools of magic, and a competition that hasn't happened for a hundred years. He wants to be a normal, fourteen-year-old wizard. But unfortunately for Harry Potter, he's not normal - even b...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e il calice di fuoco J. K. Rowling",
+      "rating": 4.36,
+      "year": 2000,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "La compagnia dell'anello",
+      "author": "J.R.R. Tolkien",
+      "description": "In ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into the hands of Bilbo Baggins, as told in The Hobbit.\n\nIn a sleepy village in the Shire, young Frodo Baggins finds himself faced with an immense task, as his elderly cousin Bilbo en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La compagnia dell'anello J.R.R. Tolkien",
+      "rating": 4.39,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Trono di Spade - 1. Il Trono di Spade, Il Grande Inverno",
+      "author": "George R.R. Martin",
+      "description": "Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun. As Warden of the north, Lord Eddard Stark counts it a curse when King Robert bestows on him the office of the Hand. His honour weighs him down at court where a true man does what he will, not what he must ...and a dead enemy is a thing of beauty. The old gods have no power in the south, Stark's family is split and there is treachery at court. Worse, the vengeance-mad heir of the deposed Dragon King ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Spade - 1. Il Trono di Spade, Il Grande Inverno George R.R. Martin",
+      "rating": 4.37,
+      "year": 1996,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La via dei re",
+      "author": "Brandon Sanderson",
+      "description": "From #1 New York Times bestselling author Brandon Sanderson, The Way of Kings, book one of The Stormlight Archive begins an incredible new saga of epic proportion.\n\nRoshar is a world of stone and storms. Uncanny tempests of incredible power sweep across the rocky terrain so frequently that they have shaped ecology and civilization alike. Animals hide in shells, trees pull in branches, and grass retracts into the soilless ground. Cities are built only where the topography offers shelter.\n\nIt has ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La via dei re Brandon Sanderson",
+      "rating": 4.63,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il racconto dell'ancella",
+      "author": "Margaret Atwood",
+      "description": "In Margaret Atwood’s dystopian future, environmental disasters and declining birthrates have led to a Second American Civil War. The result is the rise of the Republic of Gilead, a totalitarian regime that enforces rigid social roles and enslaves the few remaining fertile women. Offred is one of these, a Handmaid bound to produce children for one of Gilead’s commanders. Deprived of her husband, her child, her freedom, and even her own name, Offred clings to her memories and her will to survive. ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il racconto dell'ancella Margaret Atwood",
+      "rating": 4.09,
+      "year": 1985,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Le due torri",
+      "author": "J.R.R. Tolkien",
+      "description": "Frodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le due torri J.R.R. Tolkien",
+      "rating": 4.45,
+      "year": 1954,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il leone, la strega e l'armadio",
+      "author": "C. S. Lewis",
+      "description": "Four adventurous siblings—Peter, Susan, Edmund, and Lucy Pevensie—step through a wardrobe door and into the land of Narnia, a land frozen in eternal winter and enslaved by the power of the White Witch. But when almost all hope is lost, the return of the Great Lion, Aslan, signals a great change . . . and a great sacrifice.\n\nJourney into the land beyond the wardrobe! The Lion, the Witch and the Wardrobe is the second book in C. S. Lewis's classic fantasy series, which has been captivating readers...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il leone, la strega e l'armadio C. S. Lewis",
+      "rating": 3.95,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Signore degli Anelli",
+      "author": "J.R.R. Tolkien",
+      "description": "Originally published from 1954 through 1956, J.R.R. Tolkien's richly complex series ushered in a new age of epic adventure storytelling. A philologist and illustrator who took inspiration from his work, Tolkien invented the modern heroic quest novel from the ground up, creating not just a world, but a domain, not just a lexicon, but a language, that would spawn countless imitators and lead to the inception of the epic fantasy genre. Today, THE LORD OF THE RINGS is considered \"the most influentia...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Signore degli Anelli J.R.R. Tolkien",
+      "rating": 4.55,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Una corte di nebbia e furia",
+      "author": "Sarah J. Maas",
+      "description": "Feyre has undergone more trials than one human woman can carry in her heart.\n\nThough she’s now been granted the powers and lifespan of the High Fae, she is haunted by her time Under the Mountain and the terrible deeds she performed to save the lives of Tamlin and his people.\n\nAs her marriage to Tamlin approaches, Feyre’s hollowness and nightmares consume her. She finds herself split into two different people: one who upholds her bargain with Rhysand, High Lord of the feared Night Court, and one ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Una corte di nebbia e furia Sarah J. Maas",
+      "rating": 4.35,
+      "year": 2021,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "L'ultimo cavaliere",
+      "author": "Stephen King",
+      "description": "In the first book of this series, Stephen King introduces readers to one of his most enigmatic heroes, Roland of Gilead, The Last Gunslinger.\n\nHe is a haunting figure, a loner on a spellbinding journey into good and evil. In his desolate world, which frighteningly mirrors our own, Roland pursues The Man in Black, encounters an alluring woman named Alice, and begins a friendship with the Kid from Earth called Jake. Both grippingly realistic and eerily dreamlike, The Gunslinger leaves readers eage...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'ultimo cavaliere Stephen King",
+      "rating": 3.61,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Ritorno del Re",
+      "author": "J.R.R. Tolkien",
+      "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Ritorno del Re J.R.R. Tolkien",
+      "rating": 4.56,
+      "year": 1955,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "La legge delle lande. Mistborn. Era due",
+      "author": "Brandon Sanderson",
+      "description": "Three hundred years after the events of the Mistborn trilogy, Scadrial is on the verge of modernity, with railroads to supplement the canals, electric lighting in the streets and the homes of the wealthy, and the first steel-framed skyscrapers racing for the clouds.\r\n\r\nKelsier, Vin, Elend, Sazed, Spook, and the rest are now part of history or religion. Yet even as science and technology are reaching new heights, the old magics of Allomancy and Feruchemy continue to play a role in this reborn wor...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La legge delle lande. Mistborn. Era due Brandon Sanderson",
+      "rating": 4.09,
+      "year": 2011,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "La moglie dell'uomo che viaggiava nel tempo",
+      "author": "Audrey Niffenegger",
+      "description": "Audrey Niffenegger's innovative debut, The Time Traveler's Wife, is the story of Clare, a beautiful art student, and Henry, an adventuresome librarian, who have known each other since Clare was six and Henry was thirty-six, and were married when Clare was twenty-three and Henry thirty-one. Impossible but true, because Henry is one of the first people diagnosed with Chrono-Displacement Disorder: periodically his genetic clock resets and he finds himself misplaced in time, pulled to moments of emo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La moglie dell'uomo che viaggiava nel tempo Audrey Niffenegger",
+      "rating": 3.93,
+      "year": 2019
+    },
+    {
+      "title": "Il Silmarillion",
+      "author": "J.R.R. Tolkien",
+      "description": "A number-one New York Times bestseller when it was originally published, The Silmarillion is the core of J.R.R. Tolkien's imaginative writing, a work whose origins stretch back to a time long before The Hobbit.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Silmarillion J.R.R. Tolkien",
+      "rating": 3.93,
+      "year": 2013
+    },
+    {
+      "title": "Non prima che siano impiccati",
+      "author": "Joe Abercrombie",
+      "description": "A bitter and merciless was is coming to the frozen north. It is bloody and dangerous and the Union army, split by politics and hamstrung by incompetence, is utterly unprepared for the slaughter that is coming.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Non prima che siano impiccati Joe Abercrombie",
+      "rating": 4.27,
+      "year": 2007,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La fabbrica di cioccolato",
+      "author": "Roald Dahl",
+      "description": "The gates of Mr. Willy Wonka's famous chocolate factory are opening at last! But only five lucky children will be allowed inside. And the winners are: Augustus Gloop, and enormously fat boy whose hobby is eating; Veruca Salt, a spoiled-rotten brat whose parents are wrapped around her little finger; Violet Beauregarde, a dim-witted gum-chewer with the fastest jaws around; \r\nMike Teavee, a toy pistol-toting gangster-in-training who is obsessed with television; and Charlie Bucket, Our Hero, a boy w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fabbrica di cioccolato Roald Dahl",
+      "rating": 4.03,
+      "year": 1964,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il crollo della galassia centrale",
+      "author": "Isaac Asimov",
+      "description": "The Foundation has managed to preserve human culture and shorten the period of chaotic barbarism after the Galactic Empire began to decay. But the Foundation still faces great challenges in its struggle to survive.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il crollo della galassia centrale Isaac Asimov",
+      "rating": 4.03,
+      "year": 2023,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il principe Caspian",
+      "author": "C. S. Lewis",
+      "description": "Narnia . . . where animals talk . . . where trees walk . . . where a battle is about to begin.\n\nA prince denied his rightful throne gathers an army in a desperate attempt to rid his land of a false king. But in the end, it is a battle of honor between two men alone that will decide the fate of an entire world.\n\nPrince Caspian is the fourth book in C.S. Lewis’s The Chronicles of Narnia, a series that has become part of the canon of classic literature, drawing readers of all ages into a magical la...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il principe Caspian C. S. Lewis",
+      "rating": 3.71,
+      "year": 2012,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Il viaggio del veliero",
+      "author": "C. S. Lewis",
+      "description": "Lucy, Edmund, and their cousin travel back to Narnia through a painting where they board a ship named \"The Dawn Treader.\" They find King Caspian and a mouse on the ship and they find mystical creatures and go on a mission that will decide Narnia's fate!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il viaggio del veliero C. S. Lewis",
+      "rating": 3.9,
+      "year": 1952,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "La fine del mondo e il paese delle meraviglie",
+      "author": "Haruki Murakami",
+      "description": "A narrative particle accelerator that zooms between Wild Turkey Whiskey and Bob Dylan, unicorn skulls and voracious librarians, John Coltrane and Lord Jim.\n\nThis book is science fiction, detective story and post-modern manifesto all rolled into one rip-roaring novel.\n\nTracking one man's descent into the Kafkaesque underworld of contemporary Tokyo, Murakami unites East and West, tragedy and farce, compassion and detachment, slang and philosophy.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fine del mondo e il paese delle meraviglie Haruki Murakami",
+      "rating": 3.91,
+      "year": 2012
+    },
+    {
+      "title": "Gli animali fantastici: dove trovarli",
+      "author": "Newt Scamander",
+      "description": "An approved textbook at Hogwarts School of Witchcraft and Wizardry since its first publication, Fantastic Beasts and Where to Find Them is an indispensable guide to the magical beasts of the wizarding world. It showcases a menagerie of magical creatures, explained enchantingly by noted magizoologist, Newt Scamander, who you may remember from the film series of the same name. The shelves of the Hogwarts Library are also home to many more fascinating books. If you have enjoyed Fantastic Beasts and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Gli animali fantastici: dove trovarli Newt Scamander",
+      "rating": 3.63,
+      "year": 2001,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "I figli di Húrin",
+      "author": "J.R.R. Tolkien",
+      "description": "The ‘Great Tale’ of The Children of Hurin, set during the legendary time before The Lord of the Rings. Morgoth, the first Dark Lord, dwells in the vast fortress of Angband in the North; and within the shadow of the fear of Angband, and the war waged by Morgoth against the Elves, the fates of Turin and his sister Nienor will be tragically entwined. Their brief and passionate lives are dominated by the elemental hatred that Morgoth bears them as the children of Hurin, the man who dared to defy him...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "I figli di Húrin J.R.R. Tolkien",
+      "rating": 3.86,
+      "year": 2007
+    }
+  ]
+}

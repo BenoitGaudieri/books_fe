@@ -1,0 +1,230 @@
+{
+  "genre": "Comic books, strips, etc",
+  "total_books": 16,
+  "books": [
+    {
+      "title": "Assassinio sull'Orient Express",
+      "author": "Agatha Christie",
+      "description": "***While en route from Syria to Paris, in the middle of a freezing winter's night, the Orient Express is stopped dead in its tracks by a snowdrift.*** Passengers awake to find the train still stranded and to discover that a wealthy American has been brutally stabbed to death in his private compartment. Incredibly, that compartment is locked from the inside. With no escape into the wintery landscape the killer must still be on board. ***Fortunately, the brilliant Belgian inspector Hercule Poirot ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Assassinio sull'Orient Express Agatha Christie",
+      "rating": 4.06,
+      "year": 2007,
+      "series": "Libro 10 della serie"
+    },
+    {
+      "title": "One piece. New edition",
+      "author": "Lance Caselman",
+      "description": "As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber…at the cost of never being able to swim again! Years, later, Luffy sets off in search of the \"One Piece,\" said to be the greatest treasure in the world...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "One piece. New edition Lance Caselman",
+      "rating": 4.2,
+      "year": 1997,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Poirot e i quattro",
+      "author": "Agatha Christie",
+      "description": "They are a vicious international quartet of criminals known as \"The Big Four\". Number One was a brilliant Chinese, the greatest criminal brain of all time; Number Two was a USAmerican multi-millionaire; Number Three was a beautiful Frenchwoman scientist; and Number Four was \"the destroyer,\" the ruthless murderer with a genius for disguise, whose business it was to remove those who interfered with his masters plans. These four, working together, is a partnership with one simple goal, establish wo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Poirot e i quattro Agatha Christie",
+      "rating": 3.31,
+      "year": 2002,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Naruto il mito, Vol. 1",
+      "author": "Masashi Kishimoto",
+      "description": "Naruto is a young shinobi with an incorrigible knack for mischief. He’s got a wild sense of humor, but Naruto is completely serious about his mission to be the world’s greatest ninja!\n\nTwelve years ago the Village Hidden in the Leaves was attacked by a fearsome threat. A nine-tailed fox spirit claimed the life of the village leader, the Hokage, and many others. Today, the village is at peace and a troublemaking kid named Naruto is struggling to graduate from Ninja Academy. His goal may be to bec...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Naruto il mito, Vol. 1 Masashi Kishimoto",
+      "rating": 3.99,
+      "year": 2014,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Fruits Basket, Vol. 21",
+      "author": "Natsuki Takaya",
+      "description": "Kyo finishes telling Tohru about his role in her mother's death and how the reason he disappeared for so long was because he felt so guilty about it. He explains that he overcame his guilt by blaming everything on Yuki, but he now realizes that he was only running away from his own feelings. But how will he react when Tohru tells him how she really feels about him?!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Fruits Basket, Vol. 21 Natsuki Takaya",
+      "rating": 4.33,
+      "year": 2020,
+      "series": "Libro 21 della serie"
+    },
+    {
+      "title": "Fruits Basket, Vol. 20",
+      "author": "Natsuki Takaya",
+      "description": "Kagura and Kazuma hotly discuss Tohru liking Kyo. With Kagura's forceful encouragement, will Tohru be able to muster up the courage to tell Kyo how she feels? Meanwhile, Ren is determined to get her hands on Akito's mystery box--even if it means killing for it!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Fruits Basket, Vol. 20 Natsuki Takaya",
+      "rating": 4.33,
+      "year": 2019,
+      "series": "Libro 20 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 12",
+      "author": "Karuho Shiina",
+      "description": "Sawako and Kazehaya are dating, but Sawako's worried about how her parents will react when they find out.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 12 Karuho Shiina",
+      "rating": 4.09,
+      "year": 2010,
+      "series": "Libro 12 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol.9",
+      "author": "Karuho Shiina",
+      "description": "When the new student, Kento, shows interest in Sawako, Kazehaya tries to tell Sawako that he has feelings for her, but Sawako misunderstands what he is saying. Sawako needs to gain the confidence to confess her own feelings to resolve the situation.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol.9 Karuho Shiina",
+      "rating": 3.9,
+      "year": 2009,
+      "series": "Libro 9 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 17",
+      "author": "Karuho Shiina",
+      "description": "Sadako, feeling like her boyfriend Kazehaya is being distant, decides to take a drastic step in order to finally reach him.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 17 Karuho Shiina",
+      "rating": 4.22,
+      "year": 2012,
+      "series": "Libro 17 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 15",
+      "author": "Karuho Shiina",
+      "description": "Sawako and Kazehaya find themselves becoming distant after their near kiss. Meanwhile, Ayane is warming up to Kento's affections and Chizuru's friendship with Ryu is beyond repair.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 15 Karuho Shiina",
+      "rating": 4.11,
+      "year": 2012,
+      "series": "Libro 15 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 18",
+      "author": "Karuho Shiina",
+      "description": "Sawako and her friends dish the details of their very special Christmas Eves when everyone converges at her house for an impromptu party.",
+      "genres": [
+        "Young Adult",
+        "Business",
+        " strips"
+      ],
+      "search_query": "Arrivare a te, Vol. 18 Karuho Shiina",
+      "rating": 4,
+      "year": 2013,
+      "series": "Libro 18 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 16",
+      "author": "Karuho Shiina",
+      "description": "While their friends' romantic relationships deepen, Sawako feels Kazehaya pulling away, and hopes that throwing a big Christmas party will bring the troubled couple back together.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 16 Karuho Shiina",
+      "rating": 4,
+      "year": 2012,
+      "series": "Libro 16 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol.8",
+      "author": "Karuho Shiina",
+      "description": "A new school year begins happily when Sawako and her friends Chizu and Ayane—as well as her crush, Kazehaya—are all in the same homeroom. But when another popular guy in the class shows an interest in Sawako, will it push Kazehaya and Sawako apart? -- VIZ Media",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol.8 Karuho Shiina",
+      "rating": 4,
+      "year": 2008,
+      "series": "Libro 8 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 14",
+      "author": "Karuho Shiina",
+      "description": "On a field trip to Okinawa, while their friends are otherwise distracted, Sawako and Kazehaya find themselves alone and may take their relationship to the next level.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 14 Karuho Shiina",
+      "rating": 3.88,
+      "year": 2011,
+      "series": "Libro 14 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol.3",
+      "author": "Karuho Shiina",
+      "description": "Sadako finally becomes friends with her classmates, instead of scaring them off. Even Kurumi, the cutest girl in school, wants to be her friend. But will this new friendship make Sadako realize that her feelings for Kazehaya might be more than just friendly? -- VIZ Media",
+      "genres": [
+        "Young Adult",
+        "Religion",
+        " etc"
+      ],
+      "search_query": "Arrivare a te, Vol.3 Karuho Shiina",
+      "rating": 4.2,
+      "year": 2007,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Arrivare a te, Vol. 19",
+      "author": "Karuho Shiina",
+      "description": "A new year brings promise, with the budding relationships of Ayane and Kento, and Chizu and Ryu, and fear, with Sawako worried about choosing a career path.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Arrivare a te, Vol. 19 Karuho Shiina",
+      "rating": 4,
+      "year": 2013,
+      "series": "Libro 19 della serie"
+    }
+  ]
+}

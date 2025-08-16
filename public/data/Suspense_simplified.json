@@ -1,0 +1,679 @@
+{
+  "genre": "Suspense",
+  "total_books": 50,
+  "books": [
+    {
+      "title": "Lo straniero",
+      "author": "Albert Camus",
+      "description": "With the intrigue of a psychological thriller, The Stranger—Camus's masterpiece—gives us the story of an ordinary man unwittingly drawn into a senseless murder on an Algerian beach. With an Introduction by Peter Dunwoodie; translated by Matthew Ward. Behind the subterfuge, Camus explores what he termed \"the nakedness of man faced with the absurd\" and describes the condition of reckless alienation and spiritual exhaustion that characterized so much of twentieth-century life. “The Stranger is a st...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Lo straniero Albert Camus",
+      "rating": 3.93,
+      "year": 1942
+    },
+    {
+      "title": "Il codice Da Vinci",
+      "author": "Dan Brown",
+      "description": "The Da Vinci Code is a 2003 mystery thriller novel by Dan Brown. It is Brown's second novel to include the character Robert Langdon: the first was his 2000 novel Angels & Demons. \n\nThe Da Vinci Code follows \"symbologist\" Robert Langdon and cryptologist Sophie Neveu after a murder in the Louvre Museum in Paris causes them to become involved in a battle between the Priory of Sion and Opus Dei over the possibility of Jesus Christ and Mary Magdalene having had a child together.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il codice Da Vinci Dan Brown",
+      "rating": 3.57,
+      "year": 2006,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Dieci piccoli indiani",
+      "author": "Agatha Christie",
+      "description": "And Then There Were None is the signature novel of Agatha Christie, the most beloved work of the world's bestselling novelist. It is a masterpiece of mystery and suspense that has been a fixture in popular literature for more than sixty years, a brilliant tale that remains as compelling today as ever. \n\nFirst there were ten—a curious assortment of strangers summoned as weekend guests to a private island off the-coast of Devon. Their host, an eccentric millionaire unknown to any of them, is nowhe...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Dieci piccoli indiani Agatha Christie",
+      "rating": 4.25,
+      "year": 1939
+    },
+    {
+      "title": "L'amore bugiardo",
+      "author": "Gillian Flynn",
+      "description": "On a warm summer morning in North Carthage, Missouri, it is Nick and Amy Dunne’s fifth wedding anniversary. Presents are being wrapped and reservations are being made when Nick’s clever and beautiful wife disappears. Husband-of-the-Year Nick isn’t doing himself any favors with cringe-worthy daydreams about the slope and shape of his wife’s head, but passages from Amy’s diary reveal the alpha-girl perfectionist could have put anyone dangerously on edge. Under mounting pressure from the police and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "L'amore bugiardo Gillian Flynn",
+      "rating": 3.94,
+      "year": 2012
+    },
+    {
+      "title": "L'ultimo cavaliere",
+      "author": "Stephen King",
+      "description": "In the first book of this series, Stephen King introduces readers to one of his most enigmatic heroes, Roland of Gilead, The Last Gunslinger.\n\nHe is a haunting figure, a loner on a spellbinding journey into good and evil. In his desolate world, which frighteningly mirrors our own, Roland pursues The Man in Black, encounters an alluring woman named Alice, and begins a friendship with the Kid from Earth called Jake. Both grippingly realistic and eerily dreamlike, The Gunslinger leaves readers eage...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'ultimo cavaliere Stephen King",
+      "rating": 3.61,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Snow Crash",
+      "author": "Neal Stephenson",
+      "description": "In Snow Crash, Neal Stephenson rewires the cyberpunk genre, throwing you headfirst into a chaotic, corporatized future where governments have collapsed, the Metaverse reigns supreme, and everything—literally everything—is for sale. Hiro Protagonist, katana-wielding hacker and the world’s most overqualified pizza delivery guy, stumbles onto a digital virus that’s more than just code—it’s a weapon that targets minds, threatening the virtual and real worlds alike. With the help of a badass skateboa...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Snow Crash Neal Stephenson",
+      "rating": 3.97,
+      "year": 1992
+    },
+    {
+      "title": "La ragazza del treno",
+      "author": "Paula Hawkins",
+      "description": "Rachel takes the same commuter train every morning. Every day she rattles down the track, flashes past a stretch of cozy suburban homes, and stops at the signal that allows her to daily watch the same couple breakfasting on their deck. She’s even started to feel like she knows them. “Jess and Jason,” she calls them. Their life—as she sees it—is perfect. Not unlike the life she recently lost.\r\n\r\nAnd then she sees something shocking. It’s only a minute until the train moves on, but it’s enough. No...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La ragazza del treno Paula Hawkins",
+      "rating": 3.51,
+      "year": 2015
+    },
+    {
+      "title": "Casa di Foglie",
+      "author": "Mark Z. Danielewski",
+      "description": "House of Leaves is an epistolary fiction and metafiction novel focusing on a fictional documentary film titled the Navidson Record, presented as a story within a story discussed in a handwritten monograph recovered by the primary narrator, Johnny Truant. The narrative makes heavy use of multiperspectivity as Truant's footnotes chronicle his efforts to transcribe the manuscript, which itself reveals the Navidson Record's supposed narrative through transcriptions and analysis depicting a story of ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Casa di Foglie Mark Z. Danielewski",
+      "rating": 4.1,
+      "year": 2000
+    },
+    {
+      "title": "Il Mare dei Mostri",
+      "author": "Rick Riordan",
+      "description": "When Thalia’s tree is mysteriously poisoned, the magical borders of Camp Half-Blood begin to fail. Now Percy and his friends have just days to find the only magic item powerful to save the camp before it is overrun by monsters. The catch: they must sail into the Sea of Monsters to find it. Along the way, Percy must stage a daring rescue operation to save his old friend Grover, and he learns a terrible secret about his own family, which makes him question whether being the son of Poseidon is an h...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Mare dei Mostri Rick Riordan",
+      "rating": 3.96,
+      "year": 2006,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Le sette morti di Evelyn Hardcastle",
+      "author": "Stuart Turton",
+      "description": "\"Agatha Christie meets Groundhog Day...quite unlike anything I've ever read, and altogether triumphant.\" -- A. J. Finn, #1 New York Times-bestselling author of The Woman in the Window Shortlisted for the Costa Award One of Stylist Magazine's 20 Must-Read Books of 2018 One of Harper's Bazaar's 10 Must-Read Books of 2018 One of Guardian's Best Books of 2018 The Rules of Blackheath Evelyn Hardcastle will be murdered at 11:00 p.m. There are eight days, and eight witnesses for you to inhabit. We will...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le sette morti di Evelyn Hardcastle Stuart Turton",
+      "rating": 3.86,
+      "year": 2018
+    },
+    {
+      "title": "L'ombra del vento",
+      "author": "Carlos Ruiz Zafón",
+      "description": "Barcelona, 1945: A city slowly heals in the aftermath of the Spanish Civil War, and Daniel, an antiquarian book dealer’s son who mourns the loss of his mother, finds solace in a mysterious book entitled The Shadow of the Wind, by one Julián Carax. But when he sets out to find the author’s other works, he makes a shocking discovery: someone has been systematically destroying every copy of every book Carax has written. In fact, Daniel may have the last of Carax’s books in existence. Soon Daniel’s ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'ombra del vento Carlos Ruiz Zafón",
+      "rating": 4.14,
+      "year": 2001,
+      "series": "Libro 1"
+    },
+    {
+      "title": "Il profumo",
+      "author": "Patrick Süskind",
+      "description": "*Das Parfum*, a contemporary novel, which at first sight stands out for the extensive and astonishing descriptions it contains, hides behind it the story of a young man who lives submerged in the misery of his own being due to his inability to love and the profound social and family rejection that has accompanied him throughout his life. The existential emptiness, the craving for power, the loneliness, the identity problem of the subject and many other aspects emerge from the work in a discreet ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il profumo Patrick Süskind",
+      "rating": 3.9,
+      "year": 2007
+    },
+    {
+      "title": "La ragazza che giocava con il fuoco",
+      "author": "Stieg Larsson",
+      "description": "Mikael Blomkvist, crusading publisher of the magazine Millennium, has decided to run a story that will expose an extensive sex trafficking operation. On the eve of its publication, the two reporters responsible for the article are murdered, and the fingerprints found on the murder weapon belong to his friend, the troubled genius hacker Lisbeth Salander. Blomkvist, convinced of Salander’s innocence, plunges into an investigation. Meanwhile, Salander herself is drawn into a murderous game of cat a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza che giocava con il fuoco Stieg Larsson",
+      "rating": 4.06,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il nome della rosa",
+      "author": "Umberto Eco",
+      "description": "The year is 1327. Franciscans in a wealthy Italian abbey are suspected of heresy, and Brother William of Baskerville arrives to investigate. When his delicate mission is suddenly overshadowed by seven bizarre deaths, Brother William turns detective. His tools are the logic of Aristotle, the theology of Aquinas, the empirical insights of Roger Bacon - all sharpened to a glistening edge by wry humor and a ferocious curiosity.\n\nHe collects evidence, deciphers secret symbols and coded manuscripts, a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il nome della rosa Umberto Eco",
+      "rating": 4.03,
+      "year": 1980
+    },
+    {
+      "title": "L'istituto",
+      "author": "Stephen King",
+      "description": "'It does everything you'd expect of a masterpiece - and it is one' Sunday Express 'Hums and crackles with delicious unease' Independent 'Captivating' The Sunday Times 'An absorbing thriller' Mail on Sunday NO ONE HAS EVER ESCAPED FROM THE INSTITUTE. Luke Ellis, a super-smart twelve-year-old with an exceptional gift, is the latest in a long line of kids abducted and taken to a secret government facility, hidden deep in the forest in Maine. Here, kids with special talents - telekinesis and telepat...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'istituto Stephen King",
+      "rating": 4.02,
+      "year": 2019
+    },
+    {
+      "title": "La regina dei castelli di carta",
+      "author": "Stieg Larsson",
+      "description": "The stunning third and final novel in Stieg Larsson's internationally best-selling trilogy.\n\nLisbeth Salander - the heart of Larsson's two previous novels - lies in critical condition, a bullet wound to her head, in the intensive care unit of a Swedish city hospital. She's fighting for her life in more ways than one: if and when she recovers, she'll be taken back to Stockholm to stand trial for three murders. With the help of her friend, journalist Mikael Blomkvist, she will not only have to pro...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La regina dei castelli di carta Stieg Larsson",
+      "rating": 4.08,
+      "year": 2010,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Solaris",
+      "author": "Stanisław Lem",
+      "description": "The cult-classic by Stanislaw Lem that spawned the movie is now available for your Kindle! Until now the only English edition was a 1970 version, which was translated from French and which Lem himself described as a \"poor translation.\" This wonderful new English translation (by Bill Johnston) of Lem's classic Solaris is a must-have for fans of Lem's classic novel.\r\n\r\nTelling of humanity's encounter with an alien intelligence on the planet Solaris, the 1961 novel is a cult classic, exploring the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Solaris Stanisław Lem",
+      "rating": 3.83,
+      "year": 2020
+    },
+    {
+      "title": "Inferno",
+      "author": "Dan Brown",
+      "description": "In his international blockbusters The Da Vinci Code, Angels & Demons, and The Lost Symbol, Dan Brown masterfully fused history, art, codes, and symbols. In this riveting new thriller, Brown returns to his element and has crafted his highest-stakes novel to date.\r\n\r\nIn the heart of Italy, Harvard professor of symbology, Robert Langdon, is drawn into a harrowing world centered on one of history’s most enduring and mysterious literary masterpieces . . . Dante’s Inferno.\r\n\r\nAgainst this backdrop, La...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Inferno Dan Brown",
+      "rating": 3.62,
+      "year": 2016,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Quello che non ti ho mai detto",
+      "author": "Celeste Ng",
+      "description": "\"Lydia is dead. But they don't know this yet. So begins the story of this exquisite debut novel, about a Chinese American family living in 1970s small-town Ohio.  A profoundly moving story of family, history, and the meaning of home, Everything I Never Told You is both a gripping page-turner and a sensitive family portrait, exploring the divisions between cultures and the rifts within a family, and uncovering the ways in which mothers and daughters, fathers and sons, and husbands and wives strug...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Quello che non ti ho mai detto Celeste Ng",
+      "rating": 3.88,
+      "year": 2014
+    },
+    {
+      "title": "Non è un paese per vecchi",
+      "author": "Cormac McCarthy",
+      "description": "The time is our own, when rustlers have given way to drug-runners and small towns have become free-fire zones. One day, a good old boy named Llewellyn Moss finds a pickup truck surrounded by a bodyguard of dead men. A load of heroin and two million dollars in cash are still in the back. When Moss takes the money, he sets off a chain reaction of catastrophic violence that not even the law—in the person of aging, disillusioned Sheriff Bell—can contain.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Non è un paese per vecchi Cormac McCarthy",
+      "rating": 4.14,
+      "year": 2005
+    },
+    {
+      "title": "Crypto",
+      "author": "Dan Brown",
+      "description": "When the National Security Agency's invincible code-breaking machine encounters a mysterious code it cannot break, the agency calls its head cryptographer, Susan Fletcher, a brilliant and beautiful mathematician. What she uncovers sends shock waves through the corridors of power. The NSA is being held hostage... not by guns or bombs, but by a code so ingeniously complex that if released it would cripple U.S. intelligence.\r\n\r\nCaught in an accelerating tempest of secrecy and lies, Susan Fletcher b...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Crypto Dan Brown",
+      "rating": 3.4,
+      "year": 2008
+    },
+    {
+      "title": "Sherlock Holmes. Il mastino dei Baskerville",
+      "author": "Arthur Conan Doyle",
+      "description": "The country doctor has come to 221B Baker Street, •the famous lodgings of Sherlock Holmes, with an eerie tale—the legend of the Hound of the Baskervilles, the devil-beast that haunts the lonely moors around the Baskervilles' ancestral home. The tale warns the descendants of that ancient family never to venture out on the moor. But Sir Charles Baskerville is now dead—and the footprints of a giant hound are found near his body. Will the new heir of the Baskervilles meet the same dreadful fate? She...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sherlock Holmes. Il mastino dei Baskerville Arthur Conan Doyle",
+      "rating": 4.16,
+      "year": 1902,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Billy Summers",
+      "author": "Stephen King",
+      "description": "Billy Summers är en yrkesmördare med hjärta – och den bästa i branschen. Nu vill han lämna sitt tidigare liv, det är bara ett sista jobb kvar. Billy är en av världens bästa krypskyttar, han är Irakveteran och en riktig Houdini som försvinner spårlöst när jobbet är gjort. Så vad skulle kunna gå fel? Tja, allt. En historia om kärlek och hämnd, och en tvivelaktig hjältes försök till försoning.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Billy Summers Stephen King",
+      "rating": 4.1,
+      "year": 2021
+    },
+    {
+      "title": "Poirot sul Nilo",
+      "author": "Agatha Christie",
+      "description": "The tranquillity of a cruise along the Nile was shattered by the discovery that Linnet Ridgeway ( Linnet Doyle) had been shot through the head. She was young, stylish, rich and beautiful. A girl who had everything... until she lost her life.\r\n\r\nHercule Poirot recalled an earlier outburst by a fellow passenger: 'I'd like to put my dear little pistol against her head and just press the trigger.' Yet in this exotic setting nothing was ever quite what it seemed...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Poirot sul Nilo Agatha Christie",
+      "rating": 3.96,
+      "year": 2003,
+      "series": "Libro 18 della serie"
+    },
+    {
+      "title": "Quelle belle ragazze",
+      "author": "Karin Slaughter",
+      "description": "More than twenty years ago, Claire and Lydia's teenaged sister Julia vanished without a trace. The two women have not spoken since, and now their lives could not be more different. Claire is the glamorous trophy wife of an Atlanta millionaire. Lydia, a single mother, dates an ex-con and struggles to make ends meet. But neither has recovered from the horror and heartbreak of their shared loss -- a devastating wound that's cruelly ripped open when Claire's husband is killed. The disappearance of a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Quelle belle ragazze Karin Slaughter",
+      "rating": 3.91,
+      "year": 2024
+    },
+    {
+      "title": "La prima bugia vince",
+      "author": "Ashley Elston",
+      "description": "Evie Porter has everything a nice Southern girl could want: a doting boyfriend, a house with a white picket fence, a tight group of friends. The only catch: Evie Porter doesn’t exist.\n\nThe identity comes first: Evie Porter. Once she’s given a name and location by her mysterious boss, Mr. Smith, she learns everything there is to know about the town and the people in it. Then the mark: Ryan Sumner. The last piece of the puzzle is the job.\n\nEvie isn’t privy to Mr. Smith’s real identity, but she kno...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La prima bugia vince Ashley Elston",
+      "rating": 3.96,
+      "year": 2024
+    },
+    {
+      "title": "Stagioni diverse",
+      "author": "Stephen King",
+      "description": "Includes the stories “The Body” and “Rita Hayworth and Shawshank Redemption”—set in the fictional town of Castle Rock, Maine\n\nA “hypnotic” (The New York Times Book Review) collection of four novellas—including the inspirations behind the films Stand By Me and The Shawshank Redemption—from Stephen King, bound together by the changing of seasons, each taking on the theme of a journey with strikingly different tones and characters.\n\nThis gripping collection begins with “Rita Hayworth and the Shawsh...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Stagioni diverse Stephen King",
+      "rating": 4.12,
+      "year": 1999
+    },
+    {
+      "title": "2666",
+      "author": "Roberto Bolaño",
+      "description": "An American sportswriter, an elusive German novelist, and a teenage student interact in an urban community on the U.S.-Mexico border where hundreds of young factory workers have disappeared.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "2666 Roberto Bolaño",
+      "rating": 3.92,
+      "year": 2009,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La serie infernale",
+      "author": "Agatha Christie",
+      "description": "***There's a serial killer on the loose, bent on working his way through the alphabet. And***  as a macabre calling card he leaves beside each victim's corpe the ABC Railway Guide open at the name of the town where the murder has taken place. Having begun with Andover, Bexhill and then Churston, ***there seems little chance of the murderer being caught - until he makes the crucial and vain mistake of challenging Hercule Poirot*** to frustrate his plans.**--goodreads**\r\n\r\n***The A.B.C. Murders is...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La serie infernale Agatha Christie",
+      "rating": 3.95,
+      "year": 2002,
+      "series": "Libro 13 della serie"
+    },
+    {
+      "title": "La corona di ossa",
+      "author": "Jennifer L. Armentrout",
+      "description": "She’s been the victim and the survivor…\n\nPoppy never dreamed she would find the love she’s found with Prince Casteel. She wants to revel in her happiness but first they must free his brother and find hers. It’s a dangerous mission and one with far-reaching consequences neither dreamed of. Because Poppy is the Chosen, the Blessed. The true ruler of Atlantia. She carries the blood of the King of Gods within her. By right the crown and the kingdom are hers.\n\nThe enemy and the warrior…\n\nPoppy has on...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La corona di ossa Jennifer L. Armentrout",
+      "rating": 3.88,
+      "year": 2021,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Scheletri",
+      "author": "Stephen King",
+      "description": "From the Flap:\r\n\r\nThe Master at his scarifying best! From heart-pounding terror to the eeriest of whimsy--tales from the outer limits of one of the greatest imaginations of our time!\r\n\r\nEvil that breathes and walks and shrieks, brave new worlds and horror shows, human desperation bursting into deadly menace--such are the themes of these astounding works of fiction. In the tradition of Poe and Stevenson, of Lovecraft and The Twilight Zone, Stephen King has fused images of fear as old as time with...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Scheletri Stephen King",
+      "rating": 3.73,
+      "year": 1985
+    },
+    {
+      "title": "La bambina che amava Tom Gordon",
+      "author": "Stephen King",
+      "description": "The Girl Who Loved Tom Gordon (1999) is a psychological horror novel by American writer Stephen King.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La bambina che amava Tom Gordon Stephen King",
+      "rating": 3.46,
+      "year": 1999
+    },
+    {
+      "title": "Il gioco dell'angelo",
+      "author": "Carlos Ruiz Zafón",
+      "description": "The whole of Barcelona stretched out at my feet and I wanted to believe that when I opened those windows — my new windows — each evening its streets would whisper stories to me, secrets in my ear, that I could catch on paper and narrate to whomever cared to listen…\n\nIn an abandoned mansion at the heart of Barcelona, a young man, David Martin, makes his living by writing sensationalist novels under a pseudonym. The survivor of a troubled childhood, he has taken refuge in the world of books and sp...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il gioco dell'angelo Carlos Ruiz Zafón",
+      "rating": 4.01,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "L'occhio del male",
+      "author": "Richard Bachman",
+      "description": "Billy Halleck, good husband, loving father, is both beneficiary and victim of the American Good Life: he has an expensive home, a nice family, and a rewarding career as a lawyer. But he is also fifty pounds overweight and, as his doctor keeps reminding him, heading into heart attack country.\r\n\r\nThen, in a moment of carelessness, Billy sideswipes an old gypsy woman as she is crossing the street—and her ancient father passes a bizarre and terrible judgment on him.\r\n\r\n“Thinner,” the old gypsy man w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'occhio del male Richard Bachman",
+      "rating": 3.35,
+      "year": 1984
+    },
+    {
+      "title": "Assassinio a Venezia",
+      "author": "Agatha Christie",
+      "description": "E-book exclusive extras: Christie biographer Charles Osborne's essay on Hallowe'en Party; \"The Poirots\": the complete guide to all the cases of the great Belgian detective.  Mystery writer Ariadne Oliver has been invited to a Hallowe’en party at Woodleigh Common. One of the other guests is an adolescent girl known for telling tall tales of murder and intrigue -- and for being generally unpleasant. But when the girl, Joyce, is found drowned in an apple-bobbing tub, Mrs Oliver wonders after the fi...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Assassinio a Venezia Agatha Christie",
+      "rating": 3.39,
+      "year": 2023,
+      "series": "Libro 41 della serie"
+    },
+    {
+      "title": "C'è un cadavere in biblioteca",
+      "author": "Agatha Christie",
+      "description": "The very-respectable Colonel and Mrs Bantry have awakened to discover the body of a young woman in their library. She is wearing evening dress and heavy make-up, which is now smeared across her cold cheeks. But who is she? How did she get there? And what is her connection with another dead girl, whose charred remains are later discovered in an abandoned quarry? The Bantrys turn to Miss Marple to solve the mystery.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "C'è un cadavere in biblioteca Agatha Christie",
+      "rating": 3.68,
+      "year": 2002,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il Natale di Poirot",
+      "author": "Agatha Christie",
+      "description": "On the night before Christmas, cruel, tyrannical, filthy rich Simeon Lee is found in his locked bedroom with his throat cut. Now Hercule Poirot must put his deductive powers to the test to solve one of his most chilling cases - and to prevent a clever killer from spilling more blood.\r\n\r\nAlso published as Hercule Poirot's Christmas and Murder for Christmas",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il Natale di Poirot Agatha Christie",
+      "rating": 3.85,
+      "year": 2003,
+      "series": "Libro 20 della serie"
+    },
+    {
+      "title": "Il mistero del Treno Azzurro",
+      "author": "Agatha Christie",
+      "description": "Bound for the Riviera, detective Hercule Poirot has boarded Le Train Bleu, an elegant, leisurely means of travel, free of intrigue. Then he meets Ruth Kettering. The American heiress bailing out of a doomed marriage is en route to reconcile with her former lover. But by morning, her private affairs are made public when she is found murdered in her luxury compartment. The rumour of a strange man loitering in the victim's shadow is all Poirot has to go on. Until Mrs. Kettering's secret life begins...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Il mistero del Treno Azzurro Agatha Christie",
+      "rating": 3.67,
+      "year": 2003,
+      "series": "Libro 6 della serie"
+    },
+    {
+      "title": "Delitto in cielo",
+      "author": "Agatha Christie",
+      "description": "From seat number nine, Hercule Poirot is almost ideally placed to observe his fellow air travelers on this short flight from Paris to London. Over to his right sits a pretty young woman, clearly infatuated with the man opposite. Ahead, in seat number thirteen, is the Countess of Horbury, horribly addicted to cocaine and not doing too good a job of concealing it. Across the gangway in seat number eight, a writer of detective fiction is being troubled by an aggressive wasp. Yes, Poirot is almost i...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Delitto in cielo Agatha Christie",
+      "rating": 3.89,
+      "year": 1987,
+      "series": "Libro 12 della serie"
+    },
+    {
+      "title": "Sol levante",
+      "author": "Michael Crichton",
+      "description": "During the grand opening celebration of the new American headquarters of an immense Japanese conglomerate, the dead body of a beautiful woman is found. The investigation begins, and immediately becomes a headlong chase through a twisting maze of industrial intrigue and a violent business battle that takes no prisoners.\n([source][1])\n\n\n----------\nAlso contained in:\n\n - [Rising Sun / The Andromeda Strain / Binary]\n - [Two Complete Novels: Disclosure/Rising Sun]",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Sol levante Michael Crichton",
+      "rating": 3.28,
+      "year": 1992
+    },
+    {
+      "title": "Poirot e la salma",
+      "author": "Agatha Christie",
+      "description": "Lady Angkatell, intrigued by the criminal mind, has invited Hercule Poirot to her estate for a weekend house party. The Belgian detective's arrival at the Hollow is met with an elaborate tableau staged for his amusement: a doctor lies in a puddle of red paint, his timid wife stands over his body with a gun while the other guests look suitably shocked. But this is no charade. The paint is blood and the corpse real!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Poirot e la salma Agatha Christie",
+      "rating": 3.67,
+      "year": 2023,
+      "series": "Libro 26 della serie"
+    },
+    {
+      "title": "La verità sul caso Harry Quebert",
+      "author": "Joël Dicker",
+      "description": "<b>Instant <i>New York Times</i> Bestseller<br> </b><br><b>“Unimpeachably terrific.” —<i>The New York Times Book Review</i></b><br><br><b><b>For fans of Ruth Ware, Shari Lapena, and Donna Tartt: a</b> twisty, fast-paced, cinematic literary thriller, and an ingenious book within a book, by the #1 internationally bestselling author of <i>The Enigma of Room 622</i></b><br><br> Marcus Goldman is riding high. The twenty-eight-year-old writer is the new darling of American letters, whose debut novel h...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La verità sul caso Harry Quebert Joël Dicker",
+      "rating": 3.93,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La forma dell'acqua",
+      "author": "Andrea Camilleri",
+      "description": "“You either love Andrea Camilleri or you haven’t read him yet. Each novel in this wholly addictive, entirely magical series, set in Sicily and starring a detective unlike any other in crime fiction, blasts the brain like a shot of pure oxygen...transporting. Long live Camilleri, and long live Montalbano.” —A.J. Finn, #1 New York Times bestselling author of The Woman in the Window The Shape of Water is the first book in the sly, witty, and engaging Inspector Montalbano mystery series with its sar...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La forma dell'acqua Andrea Camilleri",
+      "rating": 3.42,
+      "year": 1994,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Anatomia di uno scandalo",
+      "author": "Sarah Vaughan",
+      "description": "NOW A HIT NETFLIX SERIES Instant International Bestseller “A nuanced story line perfectly in tune with our #metoo times.” —People, Book of the Week “One of the season’s most buzzed-about thrillers.” —Bookish Some people’s secrets are darker than others. Sophie Whitehouse has a lovely home, two adorable children, and a handsome, successful husband. In other words, she has the “perfect” life. But everything changes the night her husband James comes home and confesses an indiscretion. Suddenly, her...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Anatomia di uno scandalo Sarah Vaughan",
+      "rating": 3.19,
+      "year": 2018
+    },
+    {
+      "title": "La terapia",
+      "author": "Sebastian Fitzek",
+      "description": "When TV psychiatrist Viktor Larenz's 12-year-old daughter, Josy, who suffers from a number of inexplicable illnesses, vanishes without a trace from her doctor's office, Larenz's subsequent search for even the smallest clue to the girl's disappearance costs him his career and marriage. Four years later, Larenz has retreated to an isolated, storm-prone island, where he's visited by children's novelist Anna Glass, a schizophrenic who believes the characters she creates become real. One of those cha...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "search_query": "La terapia Sebastian Fitzek",
+      "rating": 3.92,
+      "year": 2010
+    },
+    {
+      "title": "Il cacciatore",
+      "author": "Clive Cussler",
+      "description": "April 1950: The rusting hulk of a steam locomotive rises from the deep waters of a Montana lake. Inside is all that remains of three men who died forty-four years before. But it is not the engine or its grisly contents that interest the people watching nearby. It is what is about to come next . . .\n\n1906: For two years, the western states of America have been suffering an extraordinary crime spree: a string of bank robberies by a single man who cold- bloodedly murders any and all witnesses and t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il cacciatore Clive Cussler",
+      "rating": 3.91,
+      "year": 2007,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Buone feste, Alex Cross",
+      "author": "James Patterson",
+      "description": "It's Christmas Eve and Detective Alex Cross has been called out to catch someone who's robbing his church's poor box. That mission behind him, Alex returns home to celebrate with Bree, Nana, and his children. The tree decorating is barely underway before his phone rings again--a horrific hostage situation is quickly spiraling out of control. Away from his own family on the most precious of days, Alex calls upon every ounce of his training, creativity, and daring to save another family. Alex risk...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Buone feste, Alex Cross James Patterson",
+      "rating": 3.17,
+      "year": 2012,
+      "series": "Libro 19 della serie"
+    },
+    {
+      "title": "Il sonnambulo",
+      "author": "Sebastian Fitzek",
+      "description": "333 pages ; 22 cm",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "search_query": "Il sonnambulo Sebastian Fitzek",
+      "rating": 4.18,
+      "year": 2013
+    },
+    {
+      "title": "La donna che visse due volte",
+      "author": "Pierre Boileau",
+      "description": "No longer with the police for reasons he did not care to remember, Flavieres was not a man to be surprised by little side-slips of human conduct. So, when his old friend Paul Gevigne wanted him to keep an eye on his wife, Flavieres thought the reasons were pretty obvious.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La donna che visse due volte Pierre Boileau",
+      "rating": 3.7,
+      "year": 2016
+    },
+    {
+      "title": "Il nome della rosa /Umberto Eco",
+      "author": "Umberto Eco",
+      "description": "It is the year 1327. Franciscans in an Italian abbey are suspected of heresy, but Brother William of Baskerville’s investigation is suddenly overshadowed by seven bizarre deaths.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il nome della rosa /Umberto Eco Umberto Eco",
+      "rating": 4.64,
+      "year": 1983
+    }
+  ]
+}

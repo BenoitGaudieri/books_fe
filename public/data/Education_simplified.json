@@ -1,0 +1,408 @@
+{
+  "genre": "Education",
+  "total_books": 30,
+  "books": [
+    {
+      "title": "Harry Potter e la pietra filosofale",
+      "author": "J. K. Rowling",
+      "description": "Harry Potter has never been the star of a Quidditch team, scoring points while riding a broom far above the ground. He knows no spells, has never helped to hatch a dragon, and has never worn a cloak of invisibility.\n\nAll he knows is a miserable life with the Dursleys, his horrible aunt and uncle, and their abominable son, Dudley - a great big swollen spoiled bully. Harry's room is a tiny closet at the foot of the stairs, and he hasn't had a birthday party in eleven years.\n\nBut all that is about ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e la pietra filosofale J. K. Rowling",
+      "rating": 4.27,
+      "year": 1997,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "La fattoria degli animali",
+      "author": "George Orwell",
+      "description": "Animal Farm is a brilliant political satire and a powerful and affecting story of revolutions and idealism, power and corruption. 'All animals are equal. But some animals are more equal than others.' Mr Jones of Manor Farm is so lazy and drunken that one day he forgets to feed his livestock. The ensuing rebellion under the leadership of the pigs Napoleon and Snowball leads to the animals taking over the farm. Vowing to eliminate the terrible inequities of the farmyard, the renamed Animal Farm is...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fattoria degli animali George Orwell",
+      "rating": 4.04,
+      "year": 2011
+    },
+    {
+      "title": "Il grande Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "description": "The Great Gatsby, F. Scott Fitzgerald’s third book, stands as the supreme achievement of his career. First published in 1925, this quintessential novel of the Jazz Age has been acclaimed by generations of readers.\n\nThe story of the mysteriously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan, of lavish parties on Long Island at a time when The New York Times noted “gin was the national drink and sex the national obsession,” it is an exquisitely crafted tale of America in the 192...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Il grande Gatsby F. Scott Fitzgerald",
+      "rating": 3.72,
+      "year": 1925
+    },
+    {
+      "title": "Orgoglio e pregiudizio",
+      "author": "Jane Austen",
+      "description": "Love is in the air when five sisters discover that a wealthy and eligible bachelor is suddenly within reach. But it is his friend, the haughty Mr. Darcy, who becomes smitten. Unfortunately for him, the object of his affection is not so easily swayed.\n\nOne of the most popular characters in English literature, Elizabeth Bennet is intelligent, witty, well-spoken and ahead of her time. If the terrible rumors about Mr. Darcy are true, he doesn’t stand a chance. Yet not all gossip is to be believed wh...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Orgoglio e pregiudizio Jane Austen",
+      "rating": 4.17,
+      "year": 1813
+    },
+    {
+      "title": "Le due torri",
+      "author": "J.R.R. Tolkien",
+      "description": "Frodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le due torri J.R.R. Tolkien",
+      "rating": 4.45,
+      "year": 1954,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il leone, la strega e l'armadio",
+      "author": "C. S. Lewis",
+      "description": "Four adventurous siblings—Peter, Susan, Edmund, and Lucy Pevensie—step through a wardrobe door and into the land of Narnia, a land frozen in eternal winter and enslaved by the power of the White Witch. But when almost all hope is lost, the return of the Great Lion, Aslan, signals a great change . . . and a great sacrifice.\n\nJourney into the land beyond the wardrobe! The Lion, the Witch and the Wardrobe is the second book in C. S. Lewis's classic fantasy series, which has been captivating readers...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il leone, la strega e l'armadio C. S. Lewis",
+      "rating": 3.95,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Dieci piccoli indiani",
+      "author": "Agatha Christie",
+      "description": "And Then There Were None is the signature novel of Agatha Christie, the most beloved work of the world's bestselling novelist. It is a masterpiece of mystery and suspense that has been a fixture in popular literature for more than sixty years, a brilliant tale that remains as compelling today as ever. \n\nFirst there were ten—a curious assortment of strangers summoned as weekend guests to a private island off the-coast of Devon. Their host, an eccentric millionaire unknown to any of them, is nowhe...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Dieci piccoli indiani Agatha Christie",
+      "rating": 4.25,
+      "year": 1939
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "description": "The novel is set somewhere in the north of England. Jane's childhood at Gateshead Hall, where she is emotionally and physically abused by her aunt and cousins; her education at Lowood School, where she acquires friends and role models but also suffers privations and oppression; her time as the governess of Thornfield Hall, where she falls in love with her Byronic employer, Edward Rochester; her time with the Rivers family, during which her earnest but cold clergyman cousin, St John Rivers, propo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Jane Eyre Charlotte Brontë",
+      "rating": 3.97,
+      "year": 1847
+    },
+    {
+      "title": "Il Ritorno del Re",
+      "author": "J.R.R. Tolkien",
+      "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Ritorno del Re J.R.R. Tolkien",
+      "rating": 4.56,
+      "year": 1955,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Odissea",
+      "author": "Homer",
+      "description": "This epic poem follows Ulysses, one of the Greek leaders that brought an end to the ten-year-long Trojan war. Longing for home, he travels across the Mediterranean Sea to return to his kingdom in Ithaca; unfortunately, our hero manages to anger Neptune, the god of the sea, making his trip home agonizingly slow and extremely dangerous. While Ulysses is trying to return home, his family in Ithaca is also in danger. Suitors have traveled to the home of Ulysses to marry his wife, Penelope, believing...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Odissea Homer",
+      "rating": 3.8,
+      "year": 2014
+    },
+    {
+      "title": "La maledizione del titano",
+      "author": "Rick Riordan",
+      "description": "When Percy Jackson gets an urgent distress call from his friend Grover, he immediately prepares for battle. He knows he will need his powerful demigod allies at his side, his trusty bronze sword Riptide, and… a ride from his mom.\n\nThe demigods rush to the rescue to find that Grover has made an important discovery: two powerful half-bloods whose parentage is unknown. But that’s not all that awaits them. The titan lord Kronos has devised his most treacherous plot yet, and the young heroes have jus...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La maledizione del titano Rick Riordan",
+      "rating": 4.15,
+      "year": 2019,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il Silmarillion",
+      "author": "J.R.R. Tolkien",
+      "description": "A number-one New York Times bestseller when it was originally published, The Silmarillion is the core of J.R.R. Tolkien's imaginative writing, a work whose origins stretch back to a time long before The Hobbit.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Silmarillion J.R.R. Tolkien",
+      "rating": 3.93,
+      "year": 2013
+    },
+    {
+      "title": "La ragazza che giocava con il fuoco",
+      "author": "Stieg Larsson",
+      "description": "Mikael Blomkvist, crusading publisher of the magazine Millennium, has decided to run a story that will expose an extensive sex trafficking operation. On the eve of its publication, the two reporters responsible for the article are murdered, and the fingerprints found on the murder weapon belong to his friend, the troubled genius hacker Lisbeth Salander. Blomkvist, convinced of Salander’s innocence, plunges into an investigation. Meanwhile, Salander herself is drawn into a murderous game of cat a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza che giocava con il fuoco Stieg Larsson",
+      "rating": 4.06,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La fabbrica di cioccolato",
+      "author": "Roald Dahl",
+      "description": "The gates of Mr. Willy Wonka's famous chocolate factory are opening at last! But only five lucky children will be allowed inside. And the winners are: Augustus Gloop, and enormously fat boy whose hobby is eating; Veruca Salt, a spoiled-rotten brat whose parents are wrapped around her little finger; Violet Beauregarde, a dim-witted gum-chewer with the fastest jaws around; \r\nMike Teavee, a toy pistol-toting gangster-in-training who is obsessed with television; and Charlie Bucket, Our Hero, a boy w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fabbrica di cioccolato Roald Dahl",
+      "rating": 4.03,
+      "year": 1964,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Solaris",
+      "author": "Stanisław Lem",
+      "description": "The cult-classic by Stanislaw Lem that spawned the movie is now available for your Kindle! Until now the only English edition was a 1970 version, which was translated from French and which Lem himself described as a \"poor translation.\" This wonderful new English translation (by Bill Johnston) of Lem's classic Solaris is a must-have for fans of Lem's classic novel.\r\n\r\nTelling of humanity's encounter with an alien intelligence on the planet Solaris, the 1961 novel is a cult classic, exploring the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Solaris Stanisław Lem",
+      "rating": 3.83,
+      "year": 2020
+    },
+    {
+      "title": "Iliade",
+      "author": "Homer",
+      "description": "Set in the Trojan War, the ten-year siege of Ilium by a coalition of Greek states, it tells of the battles and events during the weeks of a quarrel between King Agamemnon and the warrior Achilles. - [Wikipedia][1]\r\n\r\n\r\n  [1]: https://en.wikipedia.org/wiki/Iliad",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Iliade Homer",
+      "rating": 3.86
+    },
+    {
+      "title": "Il mito di Sisifo",
+      "author": "Albert Camus",
+      "description": "NOBEL PRIZE WINNER • An internationally acclaimed author delivers one of the most influential works of the twentieth century, showing a way out of despair and reaffirming the value of existence. Influenced by works such as Don Juan and the novels of Kafka, these essays begin with a meditation on suicide—the question of living or not living in a universe devoid of order or meaning. With lyric eloquence, Albert Camus brilliantly presents a crucial exposition of existentialist thought.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il mito di Sisifo Albert Camus",
+      "rating": 4.1,
+      "year": 1942
+    },
+    {
+      "title": "Sherlock Holmes. Il mastino dei Baskerville",
+      "author": "Arthur Conan Doyle",
+      "description": "The country doctor has come to 221B Baker Street, •the famous lodgings of Sherlock Holmes, with an eerie tale—the legend of the Hound of the Baskervilles, the devil-beast that haunts the lonely moors around the Baskervilles' ancestral home. The tale warns the descendants of that ancient family never to venture out on the moor. But Sir Charles Baskerville is now dead—and the footprints of a giant hound are found near his body. Will the new heir of the Baskervilles meet the same dreadful fate? She...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sherlock Holmes. Il mastino dei Baskerville Arthur Conan Doyle",
+      "rating": 4.16,
+      "year": 1902,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "I miei giorni alla libreria Morisaki",
+      "author": "Satoshi Yagisawa",
+      "description": "The wise and charming international bestseller and hit Japanese movie—about a young woman who loses everything but finds herself—a tale of new beginnings, romantic and family relationships, and the comfort that can be found in books.\n\nTwenty-five-year-old Takako has enjoyed a relatively easy existence—until the day her boyfriend Hideaki, the man she expected to wed, casually announces he’s been cheating on her and is marrying the other woman. Suddenly, Takako’s life is in freefall. She loses her...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "I miei giorni alla libreria Morisaki Satoshi Yagisawa",
+      "rating": 3.6,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Molto rumore per nulla",
+      "author": "William Shakespeare",
+      "description": "Much Ado has always been popular on the stage. This edition pays especial attention to the history and range of theatrical interpretation, in which the famous actors, from the time of Garrick to the present, have appeared as the sparring lovers Benedick and Beatrice. A full commentary includes annotation of the many sexual jokes in the play that have been obscured by the complexity of Elizabethan language. In this new edition, Travis D. Williams reviews recent stage, television, film and critica...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Molto rumore per nulla William Shakespeare",
+      "rating": 4.2
+    },
+    {
+      "title": "Ivanhoe",
+      "author": "Walter Scott",
+      "description": "The father of the historical novel, Sir Walter Scott invented a literary form that has remained popular for over one hundred and fifty years. Infusing his works with romance, action, and suspense, he brought long-gone eras back to life with splendor and spectacle.Set in England just after the Third Crusade, Ivanhoe is the tale of Wilfrid, a young Saxon knight, and his love for the royal princess Rowena. With his father against their union, Wilfrid embarks on a series of adventures to prove his w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Ivanhoe Walter Scott",
+      "rating": 3.57,
+      "year": 1819,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Angeli ribelli",
+      "author": "Libba Bray",
+      "description": "Ah, Christmas! Gemma Doyle is looking forward to a holiday from Spence Academy, spending time with her friends in the city, attending ritzy balls, and on a somber note, tending to her ailing father. As she prepares to ring in the New Year, 1896, a handsome young man, Lord Denby, has set his sights on Gemma, or so it seems. Yet amidst the distractions of London, Gemma’s visions intensify–visions of three girls dressed in white, to whom something horrific has happened, something only the realms ca...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Angeli ribelli Libba Bray",
+      "rating": 3.88,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Seta",
+      "author": "Alessandro Baricco",
+      "description": "This startling, sensual, hypnotically compelling novel tells a story of adventure, sexual enthrallment, and a love so powerful that it unhinges a man's life. In 1861 French silkworm merchant Hervé Joncour is compelled to travel to Japan, where, in the court of an enigmatic nobleman, he meets a woman. They do not touch; they do not even speak. And he cannot read the note she sends him until he has returned to his country. But in the moment he does, Joncour is possessed. The same spell will envelo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Seta Alessandro Baricco",
+      "rating": 3.8,
+      "year": 2013
+    },
+    {
+      "title": "La morte felice",
+      "author": "Albert Camus",
+      "description": "The first novel from the Nobel Prize-winning author lays the foundation for The Stranger, telling the story of an Algerian clerk who kills a man in cold blood. In A Happy Death, written when Albert Camus was in his early twenties and retrieved from his private papers following his death in 1960, revealed himself to an extent that he never would in his later fiction. For if A Happy Death is the study of a rule-bound being shattering the fetters of his existence, it is also a remarkably candid por...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "La morte felice Albert Camus",
+      "rating": 3.75,
+      "year": 1971
+    },
+    {
+      "title": "1Q84. Libro 1 e 2: Aprile-Settembre",
+      "author": "Haruki Murakami",
+      "description": "The year is 1984 and the city is Tokyo.\n\nA young woman named Aomame follows a taxi driver’s enigmatic suggestion and begins to notice puzzling discrepancies in the world around her. She has entered, she realizes, a parallel existence, which she calls 1Q84 —“Q is for ‘question mark.’ A world that bears a question.” Meanwhile, an aspiring writer named Tengo takes on a suspect ghostwriting project. He becomes so wrapped up with the work and its unusual author that, soon, his previously placid life ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1Q84. Libro 1 e 2: Aprile-Settembre Haruki Murakami",
+      "rating": 3.5,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "One Piece, Vol. 53",
+      "author": "Eiichiro Oda",
+      "description": "\"When the Straw Hats come in contact with Bartholomew Kuma's bare paw, this Warlord of the Sea's teleportation power sends them flying to an unknown location. Luffy lands on a maiden island where he battles the local Amazons. But with the crew scattered all around the world, will they ever be able to meet up again?!\" -- from publisher's web site.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "One Piece, Vol. 53 Eiichiro Oda",
+      "rating": 4.48,
+      "year": 2009,
+      "series": "Libro 53 della serie"
+    },
+    {
+      "title": "One Piece, Vol. 62",
+      "author": "Eiichiro Oda",
+      "description": "Luffy and the Straw Hat crew board their trusted ship and head under the sea towards Fish-Man Island. However, getting in their way will be fierce pirates, underwater volcanoes, and a humongous sea creature!",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "One Piece, Vol. 62 Eiichiro Oda",
+      "rating": 3.85,
+      "year": 2012,
+      "series": "Libro 62 della serie"
+    },
+    {
+      "title": "Il più grande uomo scimmia del Pleistocene",
+      "author": "Roy  Lewis",
+      "description": "Here is a typical Stone Age family, reimagined by Roy Lewis in this hilarious novel as characters in some glittering drawing-room comedy. Father, who has a scientific turn of mind, has just discovered fire. Mother makes sure the children finish supper, even when the plat du jour is toad. Uncle Vanya thinks that the species has been flirting with disaster ever since it began to chip flint into tools. While little Alexander has gotten himself in deep trouble by making the first cave painting: arti...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il più grande uomo scimmia del Pleistocene Roy  Lewis",
+      "rating": 3.93,
+      "year": 2001
+    },
+    {
+      "title": "Diario di scuola",
+      "author": "Daniel Pennac",
+      "description": "Un livre de plus sur l'école, alors ? - Non, pas sur l'école ! Sur le cancre. Sur la douleur de ne pas comprendre et ses effets collatéraux sur les parents et les professeurs. - Editeur.",
+      "genres": [
+        "Biography",
+        "Education",
+        "Autobiography"
+      ],
+      "search_query": "Diario di scuola Daniel Pennac",
+      "rating": 4.67,
+      "year": 2012
+    }
+  ]
+}

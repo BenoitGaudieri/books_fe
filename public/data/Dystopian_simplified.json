@@ -1,0 +1,814 @@
+{
+  "genre": "Dystopian",
+  "total_books": 59,
+  "books": [
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "description": "Winston Smith toes the Party line, rewriting history to satisfy the demands of the Ministry of Truth. With each lie he writes, Winston grows to hate the Party that seeks power for its own sake and persecutes those who dare to commit thoughtcrimes. But as he starts to think for himself, Winston can’t escape the fact that Big Brother is always watching...\n\nA startling and haunting novel, 1984 creates an imaginary world that is completely convincing from start to finish. No one can deny the novel’s...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1984 George Orwell",
+      "rating": 4.21,
+      "year": 2020
+    },
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "description": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides--who would become known as Muad'Dib--and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.\nA stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune Frank Herbert",
+      "rating": 4.29,
+      "year": 1965,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "The Hunger Games",
+      "author": "Suzanne Collins",
+      "description": "In the ruins of a place once known as North America lies the nation of Panem, a shining Capitol surrounded by twelve outlying districts. The Capitol is harsh and cruel and keeps the districts in line by forcing them all to send one boy and one girl between the ages of twelve and eighteen to participate in the annual Hunger Games, a fight to the death on live TV. \n\nSixteen-year-old Katniss Everdeen regards it as a death sentence when she steps forward to take her sister's place in the Games. But ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "The Hunger Games Suzanne Collins",
+      "rating": 4.11,
+      "year": 2008,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "description": "Ryland Grace is the sole survivor on a desperate, last-chance mission – and if he fails, humanity and the earth itself will perish. Except that right now, he doesn’t know that. He can’t even remember his own name, let alone the nature of his assignment or how to complete it. All he knows is that he’s been asleep for a very, very long time. And he’s just been awakened to find himself millions of miles from home, with nothing but two corpses for company.\n\nHis crewmates dead, his memories fuzzily r...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Project Hail Mary Andy Weir",
+      "rating": 4.46,
+      "year": 2023
+    },
+    {
+      "title": "La fattoria degli animali",
+      "author": "George Orwell",
+      "description": "Animal Farm is a brilliant political satire and a powerful and affecting story of revolutions and idealism, power and corruption. 'All animals are equal. But some animals are more equal than others.' Mr Jones of Manor Farm is so lazy and drunken that one day he forgets to feed his livestock. The ensuing rebellion under the leadership of the pigs Napoleon and Snowball leads to the animals taking over the farm. Vowing to eliminate the terrible inequities of the farmyard, the renamed Animal Farm is...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fattoria degli animali George Orwell",
+      "rating": 4.04,
+      "year": 2011
+    },
+    {
+      "title": "Mistborn #1. L'ultimo impero - The Final Empire",
+      "author": "Brandon Sanderson",
+      "description": "What if the whole world were a dead, blasted wasteland?\r\n\r\nMistborn\r\nFor a thousand years the ash fell and no flowers bloomed. For a thousand years the Skaa slaved in misery and lived in fear. For a thousand years the Lord Ruler, the \"Sliver of Infinity,\" reigned with absolute power and ultimate terror, divinely invincible. Then, when hope was so long lost that not even its memory remained, a terribly scarred, heart-broken half-Skaa rediscovered it in the depths of the Lord Ruler's most hellish ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Mistborn #1. L'ultimo impero - The Final Empire Brandon Sanderson",
+      "rating": 4.46,
+      "year": 2006,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il problema dei tre corpi",
+      "author": "Cixin Liu",
+      "description": "The Three-Body Problem is the first novel in the groundbreaking, Hugo Award-winning series from China's most beloved science fiction author, Cixin Liu.\n\nSet against the backdrop of China's Cultural Revolution, a secret military project sends signals into space to establish contact with aliens. An alien civilization on the brink of destruction captures the signal and plans to invade Earth. Meanwhile, on Earth, different camps start forming, planning to either welcome the superior beings and help ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il problema dei tre corpi Cixin Liu",
+      "rating": 3.95,
+      "year": 2023,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La ragazza di fuoco. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has won the annual Hunger Games with fellow district tribute Peeta Mellark. But it was a victory won by defiance of the Capitol and their harsh rules. Katniss and Peeta should be happy.\r\n\r\nAfter all, they have just won for themselves and their families a life of safety and plenty. But there are rumors of rebellion among the subjects, and Katniss and Peeta, to their horror, are the faces of that rebellion.\r\n\r\nThe Capitol is angry. The Capitol wants revenge. Suza...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza di fuoco. Hunger games Suzanne Collins",
+      "rating": 4.09,
+      "year": 2009,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Murderbot. I diari della macchina assassina",
+      "author": "Martha Wells",
+      "description": "In a corporate-dominated spacefaring future, planetary missions must be approved and supplied by the Company. Exploratory teams are accompanied by Company-supplied security androids, for their own safety.\n\nBut in a society where contracts are awarded to the lowest bidder, safety isn't a primary concern.\n\nOn a distant planet, a team of scientists are conducting surface tests, shadowed by their Company-supplied 'droid -- a self-aware SecUnit that has hacked its own governor module, and refers to i...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Murderbot. I diari della macchina assassina Martha Wells",
+      "rating": 4.07,
+      "year": 2019,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Ready Player One",
+      "author": "Ernest Cline",
+      "description": "In the year 2045, reality is an ugly place. The only time Wade Watts really feels alive is when he’s jacked into the OASIS, a vast virtual world where most of humanity spends their days.\n\nWhen the eccentric creator of the OASIS dies, he leaves behind a series of fiendish puzzles, based on his obsession with the pop culture of decades past. Whoever is first to solve them will inherit his vast fortune—and control of the OASIS itself. \n\nThen Wade cracks the first clue. Suddenly he’s beset by rivals...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Ready Player One Ernest Cline",
+      "rating": 3.97,
+      "year": 2021,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il racconto dell'ancella",
+      "author": "Margaret Atwood",
+      "description": "In Margaret Atwood’s dystopian future, environmental disasters and declining birthrates have led to a Second American Civil War. The result is the rise of the Republic of Gilead, a totalitarian regime that enforces rigid social roles and enslaves the few remaining fertile women. Offred is one of these, a Handmaid bound to produce children for one of Gilead’s commanders. Deprived of her husband, her child, her freedom, and even her own name, Offred clings to her memories and her will to survive. ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il racconto dell'ancella Margaret Atwood",
+      "rating": 4.09,
+      "year": 1985,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il canto della rivolta. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has survived the Hunger Games twice. But now that she's made it out of the bloody arena alive, she's still not safe. The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss. And what's worse, President Snow has made it clear that no one else is safe either. Not Katniss's family, not her friends, not the people of District 12. Powerful and haunting, this thrilling final installment of Suzanne Collins's groundbreaking...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il canto della rivolta. Hunger games Suzanne Collins",
+      "rating": 3.8,
+      "year": 2010,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il signore delle mosche",
+      "author": "William Golding",
+      "description": "\"At the dawn of the next world war, a plane crashes on an uncharted island, stranding a group of schoolboys. At first, with no adult supervision, their freedom is something to celebrate. This far from civilization they can do anything they want. Anything. But as order collapses, as strange howls echo in the night, as terror begins its reign, the hope of adventure seems as far removed from reality as the hope of being rescued.\"-- Provided by Amazon",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il signore delle mosche William Golding",
+      "rating": 3.57,
+      "year": 1954
+    },
+    {
+      "title": "MISTBORN #2. Il pozzo dell'ascensione",
+      "author": "Brandon Sanderson",
+      "description": "From #1 New York Times bestselling author Brandon Sanderson, the Mistborn series is a heist story of political intrigue and magical, martial-arts action. The impossible has been accomplished. \n\nThe Lord Ruler -- the man who claimed to be god incarnate and brutally ruled the world for a thousand years -- has been vanquished. \n\nBut Kelsier, the hero who masterminded that triumph, is dead too, and now the awesome task of building a new world has been left to his young protégé, Vin, the former stree...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "MISTBORN #2. Il pozzo dell'ascensione Brandon Sanderson",
+      "rating": 4.34,
+      "year": 2007,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La strada",
+      "author": "Cormac McCarthy",
+      "description": "A father and his son walk alone through burned America. Nothing moves in the ravaged landscape save the ash on the wind. It is cold enough to crack stones, and when the snow falls it is gray. The sky is dark. Their destination is the coast, although they don’t know what, if anything, awaits them there. They have nothing; just a pistol to defend themselves against the lawless bands that stalk the road, the clothes they are wearing, a cart of scavenged food—and each other.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La strada Cormac McCarthy",
+      "rating": 4.02,
+      "year": 2006
+    },
+    {
+      "title": "Non lasciarmi",
+      "author": "Kazuo Ishiguro",
+      "description": "In one of the most memorable novels of recent years, Kazuo Ishiguro imagines the lives of a group of students growing up in a darkly skewered version of contemporary England. Narrated by Kathy, now 31, Never Let Me Go hauntingly dramatises her attempts to come to terms with her childhood at the seemingly idyllic Hailsham School, and with the fate that has always awaited her and her closest friends in the wider world. A story of love, friendship and memory, Never Let Me Go is charged throughout w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Non lasciarmi Kazuo Ishiguro",
+      "rating": 3.83,
+      "year": 2005
+    },
+    {
+      "title": "Il trono di ghiaccio",
+      "author": "Sarah J. Maas",
+      "description": "In a land without magic, an assassin is summoned to the castle. She has no love for the vicious king who rules from his throne of glass, but she has not come to kill him. She has come to win her freedom. If she defeats twenty-three murderers, thieves, and warriors in a competition, she will be released from prison to serve as the King’s Champion.\n\nHer name is Celaena Sardothien.\n\nThe Crown Prince will provoke her. The Captain of the Guard will protect her. And a princess from a faraway country w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il trono di ghiaccio Sarah J. Maas",
+      "rating": 3.87,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'ultimo cavaliere",
+      "author": "Stephen King",
+      "description": "In the first book of this series, Stephen King introduces readers to one of his most enigmatic heroes, Roland of Gilead, The Last Gunslinger.\n\nHe is a haunting figure, a loner on a spellbinding journey into good and evil. In his desolate world, which frighteningly mirrors our own, Roland pursues The Man in Black, encounters an alluring woman named Alice, and begins a friendship with the Kid from Earth called Jake. Both grippingly realistic and eerily dreamlike, The Gunslinger leaves readers eage...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'ultimo cavaliere Stephen King",
+      "rating": 3.61,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Snow Crash",
+      "author": "Neal Stephenson",
+      "description": "In Snow Crash, Neal Stephenson rewires the cyberpunk genre, throwing you headfirst into a chaotic, corporatized future where governments have collapsed, the Metaverse reigns supreme, and everything—literally everything—is for sale. Hiro Protagonist, katana-wielding hacker and the world’s most overqualified pizza delivery guy, stumbles onto a digital virus that’s more than just code—it’s a weapon that targets minds, threatening the virtual and real worlds alike. With the help of a badass skateboa...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Snow Crash Neal Stephenson",
+      "rating": 3.97,
+      "year": 1992
+    },
+    {
+      "title": "Messia di Dune",
+      "author": "Frank Herbert",
+      "description": "Dune Messiah continues the story of Paul Atreides, better known—and feared—as the man christened Muad’Dib. As Emperor of the known universe, he possesses more power than a single man was ever meant to wield. Worshipped as a religious icon by the fanatical Fremen, Paul faces the enmity of the political houses he displaced when he assumed the throne—and a conspiracy conducted within his own sphere of influence. And even as House Atreides begins to crumble around him from the machinations of his en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Messia di Dune Frank Herbert",
+      "rating": 3.78,
+      "year": 1969,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Golden Son. Il segreto di Darrow",
+      "author": "Pierce Brown",
+      "description": "As a Red, Darrow grew up working the mines deep beneath the surface of Mars, enduring backbreaking labor while dreaming of the better future he was building for his descendants. But the Society he faithfully served was built on lies. Darrow’s kind have been betrayed and denied by their elitist masters, the Golds—and their only path to liberation is revolution. And so Darrow sacrifices himself in the name of the greater good for which Eo, his true love and inspiration, laid down her own life. He ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Golden Son. Il segreto di Darrow Pierce Brown",
+      "rating": 4.43,
+      "year": 2015,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Klara e il Sole",
+      "author": "Kazuo Ishiguro",
+      "description": "\"Klara and the Sun, the first novel by Kazuo Ishiguro since he was awarded the Nobel Prize in Literature, tells the story of Klara, an Artificial Friend with outstanding observational qualities, who, from her place in the store, watches carefully the behavior of those who come in to browse, and of those who pass on the street outside. She remains hopeful that a customer will soon choose her.\r\n\r\nKlara and the Sun is a thrilling book that offers a look at our changing world through the eyes of an ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Klara e il Sole Kazuo Ishiguro",
+      "rating": 3.81,
+      "year": 2021
+    },
+    {
+      "title": "Io, robot",
+      "author": "Isaac Asimov",
+      "description": "This classic science fiction masterwork by Isaac Asimov weaves stories about robots, humanity, and the deep questions of existence into a novel of shocking intelligence and heart. \n\n“A must-read for science-fiction buffs and literature enjoyers alike.”— The Guardian \nI, Robot , the first and most widely read book in Asimov’s Robot series, forever changed the world’s perception of artificial intelligence. Here are stories of robots gone mad, of mind-reading robots, and robots with a sense of humo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Io, robot Isaac Asimov",
+      "rating": 4.05,
+      "year": 1950,
+      "series": "Libro 0 della serie"
+    },
+    {
+      "title": "Skyward",
+      "author": "Brandon Sanderson",
+      "description": "Now pilots are the heroes of what's left of the human race, and becoming one has always been Spensa's dream. Since she was a little girl, she has imagined soaring skyward and proving her bravery. But her fate is intertwined with that of her father's—a pilot himself who was killed years ago when he abruptly deserted his team, leaving Spensa the daughter of a coward, her chances of attending Flight School slim to none.\n\nNo one will let Spensa forget what her father did, yet fate works in mysteriou...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Skyward Brandon Sanderson",
+      "rating": 4.43,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "I figli di Dune",
+      "author": "Frank Herbert",
+      "description": "The science fiction masterpiece continues in the \"major event,\"( Los Angeles Times) Children of Dune. With millions of copies sold worldwide, Frank Herbert's Dune novels stand among the major achievements of the human imagination and one of the most significant sagas in the history of literary science fiction. The Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad'Dib, disappeared in the deserts of Arrakis. Like their father, they possess supernorma...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "I figli di Dune Frank Herbert",
+      "rating": 3.88,
+      "year": 1976,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "1Q84",
+      "author": "Haruki Murakami",
+      "description": "The year is 1984 and the city is Tokyo. A young woman named Aomame follows a taxi driver’s enigmatic suggestion and begins to notice puzzling discrepancies in the world around her.\n\nShe has entered, she realizes, a parallel existence, which she calls 1Q84 —“Q is for ‘question mark.’ A world that bears a question.” Meanwhile, an aspiring writer named Tengo takes on a suspect ghostwriting project. He becomes so wrapped up with the work and its unusual author that, soon, his previously placid life ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1Q84 Haruki Murakami",
+      "rating": 3.7,
+      "year": 2009,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Respiro",
+      "author": "Ted Chiang",
+      "description": "From the acclaimed author of Stories of Your Life and Others - the basis for the Academy Award nominated film Arrival - comes a groundbreaking second collection of short fiction: nine stunningly original, provocative, and poignant stories. \n\nIn 'The Merchant and the Alchemist's Gate', a portal through time forces a fabric-seller in ancient Baghdad to grapple with past mistakes and the temptation of second chances. In the epistolary 'Exhalation', an alien scientist makes a shocking discovery with...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Respiro Ted Chiang",
+      "rating": 4.29,
+      "year": 2019
+    },
+    {
+      "title": "La città che siamo diventati",
+      "author": "N. K. Jemisin",
+      "description": "Five New Yorkers must come together to defend their city from an ancient evil in this stunning new novel by Hugo Award-winner and NYT bestselling author N.K. Jemisin. Every great city has a soul. Some are as ancient as myths, and others are as new and destructive as children. New York City? She's got six. But every city also has a dark side. A roiling, ancient evil stirs in the halls of power, threatening to destroy the city and her six newborn avatars unless they can come together and stop it o...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La città che siamo diventati N. K. Jemisin",
+      "rating": 3.82,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'istituto",
+      "author": "Stephen King",
+      "description": "'It does everything you'd expect of a masterpiece - and it is one' Sunday Express 'Hums and crackles with delicious unease' Independent 'Captivating' The Sunday Times 'An absorbing thriller' Mail on Sunday NO ONE HAS EVER ESCAPED FROM THE INSTITUTE. Luke Ellis, a super-smart twelve-year-old with an exceptional gift, is the latest in a long line of kids abducted and taken to a secret government facility, hidden deep in the forest in Maine. Here, kids with special talents - telekinesis and telepat...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'istituto Stephen King",
+      "rating": 4.02,
+      "year": 2019
+    },
+    {
+      "title": "Figli di sangue e ossa",
+      "author": "Tomi Adeyemi",
+      "description": "They killed my mother.\nThey took our magic.\nThey tried to bury us.\n\nNow we rise.\n\nZélie Adebola remembers when the soil of Orïsha hummed with magic. Burners ignited flames, Tiders beckoned waves, and Zélie’s Reaper mother summoned forth souls.\n\nBut everything changed the night magic disappeared. Under the orders of a ruthless king, maji were killed, leaving Zélie without a mother and her people without hope.\n\nNow Zélie has one chance to bring back magic and strike against the monarchy. With the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Figli di sangue e ossa Tomi Adeyemi",
+      "rating": 3.96,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Iron Widow",
+      "author": "Xiran Jay Zhao",
+      "description": "The boys of Huaxia dream of pairing up with girls to pilot Chrysalises, giant transforming robots that can battle the mecha aliens that lurk beyond the Great Wall. It doesn’t matter that the girls often die from the mental strain.\r\n\r\nWhen 18-year-old Zetian offers herself up as a concubine-pilot, it’s to assassinate the ace male pilot responsible for her sister’s death. But she gets her vengeance in a way nobody expected—she kills him through the psychic link between pilots and emerges from the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Iron Widow Xiran Jay Zhao",
+      "rating": 4,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il crollo della galassia centrale",
+      "author": "Isaac Asimov",
+      "description": "The Foundation has managed to preserve human culture and shorten the period of chaotic barbarism after the Galactic Empire began to decay. But the Foundation still faces great challenges in its struggle to survive.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il crollo della galassia centrale Isaac Asimov",
+      "rating": 4.03,
+      "year": 2023,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "L'imperatore-Dio di Dune. Il ciclo di Dune., Vol. 4",
+      "author": "Frank Herbert",
+      "description": "Leto II, God Emperor of Dune, trades his humanity for immortality and desperately attempts to save humankind, in spite of a rising rebellion led by Siona who is unaware of her own destined role in preserving the future.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'imperatore-Dio di Dune. Il ciclo di Dune., Vol. 4 Frank Herbert",
+      "rating": 3.75,
+      "year": 1981,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "L'alba sulla mietitura",
+      "author": "Suzanne Collins",
+      "description": "As the day dawns on the fiftieth annual Hunger Games, fear grips the districts of Panem. This year, in honor of the Quarter Quell, twice as many tributes will be taken from their homes.\n\nBack in District 12, Haymitch Abernathy is trying not to think too hard about his chances. All he cares about is making it through the day and being with the girl he loves.\n\nWhen Haymitch’s name is called, he can feel all his dreams break. He’s torn from his family and his love, shuttled to the Capitol with the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'alba sulla mietitura Suzanne Collins",
+      "rating": 4.25,
+      "year": 2025,
+      "series": "Libro 0 della serie"
+    },
+    {
+      "title": "Ready Player Two",
+      "author": "Ernest Cline",
+      "description": "AN UNEXPECTED QUEST. TWO WORLDS AT STAKE. ARE YOU READY?\n\nDays after winning OASIS founder James Halliday’s contest, Wade Watts makes a discovery that changes everything.\n\nHidden within Halliday’s vaults, waiting for his heir to find, lies a technological advancement that will once again change the world and make the OASIS a thousand times more wondrous—and addictive—than even Wade dreamed possible.\n \nWith it comes a new riddle, and a new quest—a last Easter egg from Halliday, hinting at a myste...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Ready Player Two Ernest Cline",
+      "rating": 3.11,
+      "year": 2021,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Starsight",
+      "author": "Brandon Sanderson",
+      "description": "All her life, Spensa's dreamed of becoming a pilot. Of proving she's a hero like her father. She made it to the sky, but the truths she learned about her father were crushing. The rumors of his cowardice are true—he deserted his flight during battle against the Krell. Worse, though, he turned against his team and attacked them.\n\nSpensa is sure that there's more to the story. And she's sure that whatever happened to her father in his starship could happen to her. When she made it outside the prot...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Starsight Brandon Sanderson",
+      "rating": 4.27,
+      "year": 2019,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La fine del mondo e il paese delle meraviglie",
+      "author": "Haruki Murakami",
+      "description": "A narrative particle accelerator that zooms between Wild Turkey Whiskey and Bob Dylan, unicorn skulls and voracious librarians, John Coltrane and Lord Jim.\n\nThis book is science fiction, detective story and post-modern manifesto all rolled into one rip-roaring novel.\n\nTracking one man's descent into the Kafkaesque underworld of contemporary Tokyo, Murakami unites East and West, tragedy and farce, compassion and detachment, slang and philosophy.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fine del mondo e il paese delle meraviglie Haruki Murakami",
+      "rating": 3.91,
+      "year": 2012
+    },
+    {
+      "title": "Delirium",
+      "author": "Lauren Oliver",
+      "description": "The first book in the breathtaking DELIRIUM trilogy. They say that the cure for love will make me happy and safe forever. And I've always believed them. Until now. Now everything has changed. Now, I'd rather be infected with love for the tiniest sliver of a second than live a hundred years suffocated by a lie. There was a time when love was the most important thing in the world. People would go to the end of the earth to find it. They would tell lies for it. Even kill for it. Then, at last, they...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Delirium Lauren Oliver",
+      "rating": 3.66,
+      "year": 2011,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "The Mist",
+      "author": "Stephen King",
+      "description": "#1 New York Times bestselling author Stephen King’s terrifying novella about a town engulfed in a dense, mysterious mist as humanity makes its last stand against unholy destruction—originally published in the acclaimed short story collection Skeleton Crew and made into a TV series, as well as a feature film starring Thomas Jane and Marcia Gay Harden. In the wake of a summer storm, terror descends...David Drayton, his son Billy, and their neighbor Brent Norton join dozens of others and head to th...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "The Mist Stephen King",
+      "rating": 3.74,
+      "year": 1980
+    },
+    {
+      "title": "Quicksilver",
+      "author": "Callie Hart",
+      "description": "From USA Today Bestselling Author Callie Hart comes a highly addicting enemies-to-lovers Romantasy with razor-sharp banter, heart-stopping action, and blistering hot romance that you won’t be able to put down!\n\nDo not touch the sword. Do not turn the key. Do not open the gate.\n\nTwenty-four-year-old Saeris Fane is good at keeping secrets. No one knows about the strange powers she possesses, or the fact that she has been picking pockets and stealing from the Undying Queen’s reservoirs for as long ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Quicksilver Callie Hart",
+      "rating": 4.15,
+      "year": 2025,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Scheletri",
+      "author": "Stephen King",
+      "description": "From the Flap:\r\n\r\nThe Master at his scarifying best! From heart-pounding terror to the eeriest of whimsy--tales from the outer limits of one of the greatest imaginations of our time!\r\n\r\nEvil that breathes and walks and shrieks, brave new worlds and horror shows, human desperation bursting into deadly menace--such are the themes of these astounding works of fiction. In the tradition of Poe and Stevenson, of Lovecraft and The Twilight Zone, Stephen King has fused images of fear as old as time with...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Scheletri Stephen King",
+      "rating": 3.73,
+      "year": 1985
+    },
+    {
+      "title": "The Walking Dead n. 1: Risveglio nella città dei morti",
+      "author": "Robert Kirkman",
+      "description": "\"How many hours are in a day when you don't spend half of them watching television? When is the last time any of us really worked to get something we wanted? How long has it been since any of us really needed something that we wanted? The world we knew is gone. The world of commerce and frivolous necessity has been replaced by a world of survival and responsibility. An epidemic of apocalyptic proportions has swept the globe causing the dead to rise and feed on the living. In a matter of months s...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "The Walking Dead n. 1: Risveglio nella città dei morti Robert Kirkman",
+      "rating": 4.1,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Verso il paradiso",
+      "author": "Hanya Yanagihara",
+      "description": "From the author of the classic A LITTLE LIFE, a bold, brilliant novel spanning three centuries and three different versions of the American experiment, about lovers, family, loss and the elusive promise of utopia. \n\nIn an alternate version of 1893 America, New York is part of the Free States, where people may live and love whomever they please (or so it seems). The fragile young scion of a distinguished family resists betrothal to a worthy suitor, drawn to a charming music teacher of no means. I...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Verso il paradiso Hanya Yanagihara",
+      "rating": 3.78,
+      "year": 2022
+    },
+    {
+      "title": "Pestilenza",
+      "author": "Laura Thalassa",
+      "description": "When Pestilence comes for Sara Burn’s town, one thing is certain: everyone she knows and loves is marked for death. Unless, of course, the angelic-looking horseman is stopped, which is exactly what Sara has in mind when she shoots the unholy beast off his steed.\n\nToo bad no one told her Pestilence can’t be killed.\n\nNow the horseman, very much alive and very pissed off, has taken her prisoner, and he’s eager to make her suffer. Only, the longer she’s with him, the more uncertain she is about his ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Pestilenza Laura Thalassa",
+      "rating": 3.7,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Agency",
+      "author": "Lorelei King",
+      "description": "AN INSTANT NEW YORK TIMES BESTSELLER “ONE OF THE MOST VISIONARY, ORIGINAL, AND QUIETLY INFLUENTIAL WRITERS CURRENTLY WORKING”* returns with a sharply imagined follow-up to the New York Times bestselling The Peripheral. William Gibson has trained his eye on the future for decades, ever since coining the term “cyberspace” and then popularizing it in his classic speculative novel Neuromancer in the early 1980s. Cory Doctorow raved that The Peripheral is “spectacular, a piece of trenchant, far-futur...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Agency Lorelei King",
+      "rating": 3.82,
+      "year": 2021,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Manuale per sopravvivere agli zombi",
+      "author": "Max Brooks",
+      "description": "\"Those who don't learn from history are condemned to repeat it. From the Stone Age to the information age, the undead have threatened to engulf the human race. They're coming. They're hungry. Don't wait for them to come to you! This is the graphic novel the fans demanded: major zombie attacks from the dawn of humanity. On the African savannas, against the legions of ancient Rome, on the high seas with Francis Drake-- every civilization has faced them. Here are the grisly and heroic stories--comp...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Manuale per sopravvivere agli zombi Max Brooks",
+      "rating": 3.59,
+      "year": 2012,
+      "series": "Libro 1"
+    },
+    {
+      "title": "1Q84 Libro 3 Ottobre-Dicembre",
+      "author": "Haruki Murakami",
+      "description": "Book Two of 1Q84 ended with Aomame standing on the Metropolitan Expressway with a gun between her lips. She knows she is being hunted, and that she has put herself in terrible danger in order to save the man she loves. But things are moving forward, and Aomame does not yet know that she and Tengo are more closely bound than ever. Tengo is searching for Aomame, and he must find her before this world's rules loosen up too much. He must find her before someone else does.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1Q84 Libro 3 Ottobre-Dicembre Haruki Murakami",
+      "rating": 3.79,
+      "year": 2010,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il buio fuori",
+      "author": "Cormac McCarthy",
+      "description": "A woman bears her brother's child, a boy, the brother leaves the baby in the woods and tells her he died of natural causes. Discovering her brother's lie, she sets forth alone to find her son. Both brother and sister wander through a countryside being scourged by three terrifying strangers, toward an apocalyptic resolution.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il buio fuori Cormac McCarthy",
+      "rating": 3.91,
+      "year": 1968
+    },
+    {
+      "title": "Il giocatore. Virtnet Runner. The mortality doctrine",
+      "author": "James Dashner",
+      "description": "The VirtNet offers total mind and body immersion, and the more hacking skills you have, the more fun it is. Why bother following the rules when it’s so easy to break them? But some rules were made for a reason. Some technology is too dangerous to fool with. And one gamer has been doing exactly that, with murderous results.\n\nThe government knows that to catch a hacker, you need a hacker. And they’ve been watching Michael. If he accepts their challenge, Michael will need to go off the VirtNet grid...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il giocatore. Virtnet Runner. The mortality doctrine James Dashner",
+      "rating": 3.47,
+      "year": 2013,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Dune: Il Graphic Novel, Volume 1",
+      "author": "Brian Herbert",
+      "description": "\"Dune, Frank Herbert's epic science-fiction masterpiece set in the far future amidst a sprawling feudal interstellar society, tells the story of Paul Atreides as he and his family accept control of the desert planet Arrakis. A stunning blend of adventure and mysticism, environmentalism, and politics, Dune is a powerful, fantastical tale that takes an unprecedented look into our universe, and is transformed by the graphic novel format. In the first volume of a three-book trilogy encompassing the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune: Il Graphic Novel, Volume 1 Brian Herbert",
+      "rating": 3.91,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La giornata di un opričnik",
+      "author": "Vladimir Sorokin",
+      "description": "Haunting, terrifying and hilarious, The Day of the Oprichnik is a dazzling novel and a fierce critique of life in the New Russia Moscow 2028: Andrei Danilovich Komiaga, oprichnik, member of the czar's inner circle of trusted courtiers, rouses himself from a drunken stupor and prepares for another day of debauchery, violence, terror and beauty. In this New Russia, futuristic technology combine with the draconian world of Ivan the Terrible to create a dystopia chillingly akin to reality. Over the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La giornata di un opričnik Vladimir Sorokin",
+      "rating": 4.05,
+      "year": 2014,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "1Q84. Libro 1 e 2: Aprile-Settembre",
+      "author": "Haruki Murakami",
+      "description": "The year is 1984 and the city is Tokyo.\n\nA young woman named Aomame follows a taxi driver’s enigmatic suggestion and begins to notice puzzling discrepancies in the world around her. She has entered, she realizes, a parallel existence, which she calls 1Q84 —“Q is for ‘question mark.’ A world that bears a question.” Meanwhile, an aspiring writer named Tengo takes on a suspect ghostwriting project. He becomes so wrapped up with the work and its unusual author that, soon, his previously placid life ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1Q84. Libro 1 e 2: Aprile-Settembre Haruki Murakami",
+      "rating": 3.5,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Omon Ra",
+      "author": "Victor Pelevin",
+      "description": "A satire about the Soviet space program finds Omon, who has dreamed of space flight all of his life, enrolled as a cosmonaut only to learn that his task will be piloting a supposedly unmanned lunar vehicle to the Moon and remaining there to die",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Omon Ra Victor Pelevin",
+      "rating": 3.85,
+      "year": 1999
+    },
+    {
+      "title": "Sword Art Online, Vol.1: Aincrad",
+      "author": "Reki Kawahara",
+      "description": "Read the novel that ignited the phenomenon!\r\nIn the year 2022, gamers rejoice as Sword Art Online - a VRMMORPG (Virtual Reality Massively Multiplayer Online Role Playing Game) like no other - debuts, allowing players to take full advantage of the ultimate in gaming technology: NerveGear, a system that allows users to completely immerse themselves in a wholly realistic gaming experience. But when the game goes live, the elation of the players quickly turns to horror as they discover that, for all...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sword Art Online, Vol.1: Aincrad Reki Kawahara",
+      "rating": 4.12,
+      "year": 2009,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Numbers",
+      "author": "Rachel Ward",
+      "description": "Fifteen-year-old Jem knows when she looks at someone the exact date they will die, so she avoids relationships and tries to keep out of the way, but when she meets a boy named Spider and they plan a day out together, they become more involved than either of them had planned.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Numbers Rachel Ward",
+      "rating": 3.31,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Montagne e nuvole negli occhi",
+      "author": "Wu Ming-Yi",
+      "description": "On Wayo-wayo, every second son has to sail into the wide sea as sacrifice to the Sea God on the day he turns fifteen. Atile'i is one such boy. Being the strongest swimmer and best sailor on the island, he sets out to defy destiny. His journey takes him across the ocean to a vast and strange island, one which is built of material he's never seen before and devoid of any signs of life.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Montagne e nuvole negli occhi Wu Ming-Yi",
+      "rating": 4.12,
+      "year": 2021
+    },
+    {
+      "title": "Hunger Games - La trilogia",
+      "author": "Suzanne Collins",
+      "description": "Set in a dark vision of the near future, a terrifying reality TV show is taking place. Twelve boys and twelve girls are forced to appear in a live event called The Hunger Games. There is only one rule: kill or be killed. When sixteen-year-old Katniss Everdeen steps forward to take her younger sister's place in the games, she sees it as a death sentence. But Katniss has been close to death before. For her, survival is second nature.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Hunger Games - La trilogia Suzanne Collins",
+      "rating": 4.48,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Murderbot. I diari della macchina assassina",
+      "author": "Martha Wells",
+      "description": "\"We are all a little bit Murderbot.\" - NPR on Martha Wells's The Murderbot Diaries...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Murderbot. I diari della macchina assassina Martha Wells",
+      "rating": 4.36,
+      "year": 2019,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La freccia gialla",
+      "author": "Victor Pelevin",
+      "description": "Riding on a Russian train that never seems to reach the end of its journey, Andrei begins looking for a way to escape",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La freccia gialla Victor Pelevin",
+      "rating": 3.91,
+      "year": 2005
+    }
+  ]
+}

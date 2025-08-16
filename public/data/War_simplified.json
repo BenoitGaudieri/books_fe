@@ -1,0 +1,986 @@
+{
+  "genre": "War",
+  "total_books": 72,
+  "books": [
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "description": "Winston Smith toes the Party line, rewriting history to satisfy the demands of the Ministry of Truth. With each lie he writes, Winston grows to hate the Party that seeks power for its own sake and persecutes those who dare to commit thoughtcrimes. But as he starts to think for himself, Winston can’t escape the fact that Big Brother is always watching...\n\nA startling and haunting novel, 1984 creates an imaginary world that is completely convincing from start to finish. No one can deny the novel’s...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "1984 George Orwell",
+      "rating": 4.21,
+      "year": 2020
+    },
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "description": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides--who would become known as Muad'Dib--and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.\nA stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune Frank Herbert",
+      "rating": 4.29,
+      "year": 1965,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "Harry Potter e l'Ordine della Fenice",
+      "author": "J. K. Rowling",
+      "description": "The book that took the world by storm.... In his fifth year at Hogwart's, Harry faces challenges at every turn, from the dark threat of He-Who-Must-Not-Be- Named and the unreliability of the government of the magical world to the rise of Ron Weasley as the keeper of the Gryffindor Quidditch Team. Along the way he learns about the strength of his friends, the fierceness of his enemies, and the meaning of sacrifice.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e l'Ordine della Fenice J. K. Rowling",
+      "rating": 4.28,
+      "year": 2003,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "La compagnia dell'anello",
+      "author": "J.R.R. Tolkien",
+      "description": "In ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into the hands of Bilbo Baggins, as told in The Hobbit.\n\nIn a sleepy village in the Shire, young Frodo Baggins finds himself faced with an immense task, as his elderly cousin Bilbo en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La compagnia dell'anello J.R.R. Tolkien",
+      "rating": 4.39,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Trono di Spade - 1. Il Trono di Spade, Il Grande Inverno",
+      "author": "George R.R. Martin",
+      "description": "Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun. As Warden of the north, Lord Eddard Stark counts it a curse when King Robert bestows on him the office of the Hand. His honour weighs him down at court where a true man does what he will, not what he must ...and a dead enemy is a thing of beauty. The old gods have no power in the south, Stark's family is split and there is treachery at court. Worse, the vengeance-mad heir of the deposed Dragon King ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Spade - 1. Il Trono di Spade, Il Grande Inverno George R.R. Martin",
+      "rating": 4.37,
+      "year": 1996,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La ragazza di fuoco. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has won the annual Hunger Games with fellow district tribute Peeta Mellark. But it was a victory won by defiance of the Capitol and their harsh rules. Katniss and Peeta should be happy.\r\n\r\nAfter all, they have just won for themselves and their families a life of safety and plenty. But there are rumors of rebellion among the subjects, and Katniss and Peeta, to their horror, are the faces of that rebellion.\r\n\r\nThe Capitol is angry. The Capitol wants revenge. Suza...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza di fuoco. Hunger games Suzanne Collins",
+      "rating": 4.09,
+      "year": 2009,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La via dei re",
+      "author": "Brandon Sanderson",
+      "description": "From #1 New York Times bestselling author Brandon Sanderson, The Way of Kings, book one of The Stormlight Archive begins an incredible new saga of epic proportion.\n\nRoshar is a world of stone and storms. Uncanny tempests of incredible power sweep across the rocky terrain so frequently that they have shaped ecology and civilization alike. Animals hide in shells, trees pull in branches, and grass retracts into the soilless ground. Cities are built only where the topography offers shelter.\n\nIt has ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La via dei re Brandon Sanderson",
+      "rating": 4.63,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il canto della rivolta. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has survived the Hunger Games twice. But now that she's made it out of the bloody arena alive, she's still not safe. The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss. And what's worse, President Snow has made it clear that no one else is safe either. Not Katniss's family, not her friends, not the people of District 12. Powerful and haunting, this thrilling final installment of Suzanne Collins's groundbreaking...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il canto della rivolta. Hunger games Suzanne Collins",
+      "rating": 3.8,
+      "year": 2010,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "La canzone di Achille",
+      "author": "Madeline Miller",
+      "description": "A thrilling, profoundly moving, and utterly unique retelling of the legend of Achilles and the Trojan War from the bestselling author of Circe\n\nA tale of gods, kings, immortal fame, and the human heart, The Song of Achilles is a dazzling literary feat that brilliantly reimagines Homer’s enduring masterwork, The Iliad. An action-packed adventure, an epic love story, a marvelously conceived and executed page-turner, Miller’s monumental debut novel has already earned resounding acclaim from some of...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La canzone di Achille Madeline Miller",
+      "rating": 4.26,
+      "year": 2011
+    },
+    {
+      "title": "Le due torri",
+      "author": "J.R.R. Tolkien",
+      "description": "Frodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le due torri J.R.R. Tolkien",
+      "rating": 4.45,
+      "year": 1954,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "La bambina che salvava i libri",
+      "author": "Markus Zusak",
+      "description": "Trying to make sense of the horrors of World War II, Death relates the story of Liesel--a young German girl whose book-stealing and story-telling talents help sustain her family and the Jewish man they are hiding, as well as their neighbors.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La bambina che salvava i libri Markus Zusak",
+      "rating": 4.31,
+      "year": 2013
+    },
+    {
+      "title": "MISTBORN #2. Il pozzo dell'ascensione",
+      "author": "Brandon Sanderson",
+      "description": "From #1 New York Times bestselling author Brandon Sanderson, the Mistborn series is a heist story of political intrigue and magical, martial-arts action. The impossible has been accomplished. \n\nThe Lord Ruler -- the man who claimed to be god incarnate and brutally ruled the world for a thousand years -- has been vanquished. \n\nBut Kelsier, the hero who masterminded that triumph, is dead too, and now the awesome task of building a new world has been left to his young protégé, Vin, the former stree...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "MISTBORN #2. Il pozzo dell'ascensione Brandon Sanderson",
+      "rating": 4.34,
+      "year": 2007,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Parole di luce",
+      "author": "Brandon Sanderson",
+      "description": "Expected by his enemies to die the miserable death of a military slave, Kaladin survived to be given command of the royal bodyguards, a controversial first for a low-status \"darkeyes.\" Now he must protect the king and Dalinar from every common peril as well as the distinctly uncommon threat of the Assassin, all while secretly struggling to master remarkable new powers that are somehow linked to his honorspren, Syl.\n\nThe Assassin, Szeth, is active again, murdering rulers all over the world of Ros...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Parole di luce Brandon Sanderson",
+      "rating": 4.71,
+      "year": 2014,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Non lasciarmi",
+      "author": "Kazuo Ishiguro",
+      "description": "In one of the most memorable novels of recent years, Kazuo Ishiguro imagines the lives of a group of students growing up in a darkly skewered version of contemporary England. Narrated by Kathy, now 31, Never Let Me Go hauntingly dramatises her attempts to come to terms with her childhood at the seemingly idyllic Hailsham School, and with the fate that has always awaited her and her closest friends in the wider world. A story of love, friendship and memory, Never Let Me Go is charged throughout w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Non lasciarmi Kazuo Ishiguro",
+      "rating": 3.83,
+      "year": 2005
+    },
+    {
+      "title": "Il Trono di Spade - 3. Tempesta di Spade, Fiumi della Guerra, Il Portale delle Tenebre",
+      "author": "George R.R. Martin",
+      "description": "The Seven Kingdoms are torn by strife as the three surviving contenders for the throne continue their struggle for power, Robb Stark defends his fledgling kingdom from the ravaging Greyjoys, Winterfell lies in ruins, Jon Snow confronts an escalating threat from behind the Wall, and Danerys Stormborn and her dragon allies continue to grow in power. Here is the third volume in George R. Martin's magnificent cycle of novels that includes A Game of Thrones and A Clash of Kings. As a whole, this seri...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Spade - 3. Tempesta di Spade, Fiumi della Guerra, Il Portale delle Tenebre George R.R. Martin",
+      "rating": 4.52,
+      "year": 2000,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il richiamo delle spade",
+      "author": "Joe Abercrombie",
+      "description": "Logen Ninefingers, infamous barbarian, has finally run out of luck. Caught in one feud too many, he's on the verge of becoming a dead barbarian -- leaving nothing behind him but bad songs, dead friends, and a lot of happy enemies.\n\nNobleman, dashing officer, and paragon of selfishness, Captain Jezal dan Luthar has nothing more dangerous in mind than fleecing his friends at cards and dreaming of glory in the fencing circle. But war is brewing, and on the battlefields of the frozen North they figh...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il richiamo delle spade Joe Abercrombie",
+      "rating": 4.11,
+      "year": 2006,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Signore degli Anelli",
+      "author": "J.R.R. Tolkien",
+      "description": "Originally published from 1954 through 1956, J.R.R. Tolkien's richly complex series ushered in a new age of epic adventure storytelling. A philologist and illustrator who took inspiration from his work, Tolkien invented the modern heroic quest novel from the ground up, creating not just a world, but a domain, not just a lexicon, but a language, that would spawn countless imitators and lead to the inception of the epic fantasy genre. Today, THE LORD OF THE RINGS is considered \"the most influentia...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Signore degli Anelli J.R.R. Tolkien",
+      "rating": 4.55,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il cacciatore di aquiloni",
+      "author": "Khaled Hosseini",
+      "description": "The unforgettable, heartbreaking story of the unlikely friendship between a wealthy boy and the son of his father’s servant, caught in the tragic sweep of history, The Kite Runner transports readers to Afghanistan at a tense and crucial moment of change and destruction. A powerful story of friendship, it is also about the power of reading, the price of betrayal, and the possibility of redemption; and an exploration of the power of fathers over sons—their love, their sacrifices, their lies.\n \nSin...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il cacciatore di aquiloni Khaled Hosseini",
+      "rating": 4.15,
+      "year": 2003
+    },
+    {
+      "title": "Una corte di nebbia e furia",
+      "author": "Sarah J. Maas",
+      "description": "Feyre has undergone more trials than one human woman can carry in her heart.\n\nThough she’s now been granted the powers and lifespan of the High Fae, she is haunted by her time Under the Mountain and the terrible deeds she performed to save the lives of Tamlin and his people.\n\nAs her marriage to Tamlin approaches, Feyre’s hollowness and nightmares consume her. She finds herself split into two different people: one who upholds her bargain with Rhysand, High Lord of the feared Night Court, and one ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Una corte di nebbia e furia Sarah J. Maas",
+      "rating": 4.35,
+      "year": 2021,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Eragon",
+      "author": "Christopher Paolini",
+      "description": "When fifteen-year-old Eragon finds a polished blue stone in the forest, he thinks it is the lucky discovery of a poor farm boy. But when the stone brings a dragon hatchling, Eragon soon realizes he has stumbled upon a legacy nearly as old as the Empire itself.\n\nOvernight his simple life is shattered, and, gifted with only an ancient sword, a loyal dragon, and sage advice from an old storyteller, Eragon is soon swept into a dangerous tapestry of magic, glory, and power. Now his choices could save...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Eragon Christopher Paolini",
+      "rating": 3.65,
+      "year": 2004,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Giuramento",
+      "author": "Brandon Sanderson",
+      "description": "In Oathbringer, the third volume of the New York Times bestselling Stormlight Archive, humanity faces a new Desolation with the return of the Voidbringers, a foe with numbers as great as their thirst for vengeance.\n\nDalinar Kholin's Alethi armies won a fleeting victory at a terrible cost: The enemy Parshendi summoned the violent Everstorm, which now sweeps the world with destruction, and in its passing awakens the once peaceful and subservient parshmen to the horror of their millennia-long ensla...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Giuramento Brandon Sanderson",
+      "rating": 4.57,
+      "year": 2017,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il Ritorno del Re",
+      "author": "J.R.R. Tolkien",
+      "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Ritorno del Re J.R.R. Tolkien",
+      "rating": 4.56,
+      "year": 1955,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Odissea",
+      "author": "Homer",
+      "description": "This epic poem follows Ulysses, one of the Greek leaders that brought an end to the ten-year-long Trojan war. Longing for home, he travels across the Mediterranean Sea to return to his kingdom in Ithaca; unfortunately, our hero manages to anger Neptune, the god of the sea, making his trip home agonizingly slow and extremely dangerous. While Ulysses is trying to return home, his family in Ithaca is also in danger. Suitors have traveled to the home of Ulysses to marry his wife, Penelope, believing...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Odissea Homer",
+      "rating": 3.8,
+      "year": 2014
+    },
+    {
+      "title": "La Corte di Ali e Rovina",
+      "author": "Sarah J. Maas",
+      "description": "Feyre has returned to the Spring Court, determined to gather information on Tamlin's actions and learn what she can about the invading king threatening to bring her land to its knees. But to do so she must play a deadly game of deceit. One slip could bring doom not only for Feyre, but for everything-and everyone-she holds dear.\n\nAs war bears down upon them all, Feyre endeavors to take her place amongst the High Fae of the land, balancing her struggle to master her powers-both magical and politic...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La Corte di Ali e Rovina Sarah J. Maas",
+      "rating": 4.19,
+      "year": 2017,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il ritmo della guerra",
+      "author": "Brandon Sanderson",
+      "description": "The eagerly awaited sequel to the #1 New York Times bestselling Oathbringer, from epic fantasy author Brandon Sanderson.\n\nAfter forming a coalition of human resistance against the enemy invasion, Dalinar Kholin and his Knights Radiant have spent a year fighting a protracted, brutal war. Neither side has gained an advantage, and the threat of a betrayal by Dalinar's crafty ally Taravangian looms over every strategic move.\n\nNow, as new technological discoveries by Navani Kholin's scholars begin to...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il ritmo della guerra Brandon Sanderson",
+      "rating": 4.55,
+      "year": 2020,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Golden Son. Il segreto di Darrow",
+      "author": "Pierce Brown",
+      "description": "As a Red, Darrow grew up working the mines deep beneath the surface of Mars, enduring backbreaking labor while dreaming of the better future he was building for his descendants. But the Society he faithfully served was built on lies. Darrow’s kind have been betrayed and denied by their elitist masters, the Golds—and their only path to liberation is revolution. And so Darrow sacrifices himself in the name of the greater good for which Eo, his true love and inspiration, laid down her own life. He ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Golden Son. Il segreto di Darrow Pierce Brown",
+      "rating": 4.43,
+      "year": 2015,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Skyward",
+      "author": "Brandon Sanderson",
+      "description": "Now pilots are the heroes of what's left of the human race, and becoming one has always been Spensa's dream. Since she was a little girl, she has imagined soaring skyward and proving her bravery. But her fate is intertwined with that of her father's—a pilot himself who was killed years ago when he abruptly deserted his team, leaving Spensa the daughter of a coward, her chances of attending Flight School slim to none.\n\nNo one will let Spensa forget what her father did, yet fate works in mysteriou...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Skyward Brandon Sanderson",
+      "rating": 4.43,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Meridiano di sangue",
+      "author": "Cormac McCarthy",
+      "description": "Based on historical events that took place on the Texas-Mexico border in the 1850s, Blood Meridian traces the fortunes of the Kid, a fourteen-year-old Tennessean who stumbles into the nightmarish world where Indians are being murdered and the market for their scalps is thriving.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Meridiano di sangue Cormac McCarthy",
+      "rating": 4.09,
+      "year": 1985
+    },
+    {
+      "title": "Il Trono di Ghiaccio - 3. La corona di fuoco",
+      "author": "Sarah J. Maas",
+      "description": "Celaena Sardothien has survived deadly contests and shattering heartbreak, but now she must travel to a new land to confront her darkest truth. That truth could change her life-and her future-forever.\n\nMeanwhile, monstrous forces are gathering on the horizon, intent on enslaving her world. To defeat them, Celaena will need the strength not only to fight the evil that is about to be unleashed but also to harness her inner demons. If she is to win this battle, she must find the courage to face her...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Ghiaccio - 3. La corona di fuoco Sarah J. Maas",
+      "rating": 4.3,
+      "year": 2014,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "L'uccello che girava le Viti del Mondo",
+      "author": "Haruki Murakami",
+      "description": "apan's most highly regarded novelist now vaults into the first ranks of international fiction writers with this heroically imaginative novel, which is at once a detective story, an account of a disintegrating marriage, and an excavation of the buried secrets of World War II.\n\nIn a Tokyo suburb a young man named Toru Okada searches for his wife's missing cat. Soon he finds himself looking for his wife as well in a netherworld that lies beneath the placid surface of Tokyo. As these searches inters...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'uccello che girava le Viti del Mondo Haruki Murakami",
+      "rating": 4.02,
+      "year": 2013
+    },
+    {
+      "title": "Quel che resta del giorno",
+      "author": "Kazuo Ishiguro",
+      "description": "The novel's narrator, Stevens, is a perfect English butler who tries to give his narrow existence form and meaning through the self-effacing, almost mystical practice of his profession. In a career that spans the second World War, Stevens is oblivious of the real life that goes on around him -- oblivious, for instance, of the fact that his aristocrat employer is a Nazi sympathizer. Still, there are even larger matters at stake in this heartbreaking, pitch-perfect novel -- namely, Stevens' own ab...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Quel che resta del giorno Kazuo Ishiguro",
+      "rating": 4.17,
+      "year": 1989
+    },
+    {
+      "title": "Non prima che siano impiccati",
+      "author": "Joe Abercrombie",
+      "description": "A bitter and merciless was is coming to the frozen north. It is bloody and dangerous and the Union army, split by politics and hamstrung by incompetence, is utterly unprepared for the slaughter that is coming.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Non prima che siano impiccati Joe Abercrombie",
+      "rating": 4.27,
+      "year": 2007,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Armi, acciaio e malattie",
+      "author": "Jared Diamond",
+      "description": "This book answers the most obvious, the most important, yet the most difficult question about human history: why history unfolded so differently on different continents. Geography and biography, not race, moulded the contrasting fates of Europeans, Asians",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "History"
+      ],
+      "search_query": "Armi, acciaio e malattie Jared Diamond",
+      "rating": 3.88,
+      "year": 2013,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Iron Widow",
+      "author": "Xiran Jay Zhao",
+      "description": "The boys of Huaxia dream of pairing up with girls to pilot Chrysalises, giant transforming robots that can battle the mecha aliens that lurk beyond the Great Wall. It doesn’t matter that the girls often die from the mental strain.\r\n\r\nWhen 18-year-old Zetian offers herself up as a concubine-pilot, it’s to assassinate the ace male pilot responsible for her sister’s death. But she gets her vengeance in a way nobody expected—she kills him through the psychic link between pilots and emerges from the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Iron Widow Xiran Jay Zhao",
+      "rating": 4,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il crollo della galassia centrale",
+      "author": "Isaac Asimov",
+      "description": "The Foundation has managed to preserve human culture and shorten the period of chaotic barbarism after the Galactic Empire began to decay. But the Foundation still faces great challenges in its struggle to survive.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il crollo della galassia centrale Isaac Asimov",
+      "rating": 4.03,
+      "year": 2023,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Mythos",
+      "author": "Stephen Fry",
+      "description": "The Greek myths are amongst the greatest stories ever told, passed down through millennia and inspiring writers and artists as varied as Shakespeare, Michelangelo, James Joyce and Walt Disney. They are embedded deeply in the traditions, tales and cultural DNA of the West. You'll fall in love with Zeus, marvel at the birth of Athena, wince at Cronus and Gaia's revenge on Ouranos, weep with King Midas and hunt with the beautiful and ferocious Artemis. Spellbinding, informative and moving, Stephen ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Mythos Stephen Fry",
+      "rating": 4.26,
+      "year": 2017,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Shōgun",
+      "author": "James Clavell",
+      "description": "After Englishman John Blackthorne is lost at sea, he awakens in a place few Europeans know of and even fewer have seen--Nippon. Thrust into the closed society that is seventeenth-century Japan, a land where the line between life and death is razor-thin, Blackthorne must negotiate not only a foreign people, with unknown customs and language, but also his own definitions of morality, truth, and freedom. As internal political strife and a clash of cultures lead to seemingly inevitable conflict, Bla...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Shōgun James Clavell",
+      "rating": 4.24,
+      "year": 2022,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Starsight",
+      "author": "Brandon Sanderson",
+      "description": "All her life, Spensa's dreamed of becoming a pilot. Of proving she's a hero like her father. She made it to the sky, but the truths she learned about her father were crushing. The rumors of his cowardice are true—he deserted his flight during battle against the Krell. Worse, though, he turned against his team and attacked them.\n\nSpensa is sure that there's more to the story. And she's sure that whatever happened to her father in his starship could happen to her. When she made it outside the prot...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Starsight Brandon Sanderson",
+      "rating": 4.27,
+      "year": 2019,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il Principe [The Prince]",
+      "author": "Niccolò Machiavelli",
+      "description": "Machiavelli, as the Father of Political Science, continues to be translated and read throughout the world. This latest edition contains many illustrations dealing with The Prince.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il Principe [The Prince] Niccolò Machiavelli",
+      "rating": 3.66,
+      "year": 2012
+    },
+    {
+      "title": "Iliade",
+      "author": "Homer",
+      "description": "Set in the Trojan War, the ten-year siege of Ilium by a coalition of Greek states, it tells of the battles and events during the weeks of a quarrel between King Agamemnon and the warrior Achilles. - [Wikipedia][1]\r\n\r\n\r\n  [1]: https://en.wikipedia.org/wiki/Iliad",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Iliade Homer",
+      "rating": 3.86
+    },
+    {
+      "title": "Billy Summers",
+      "author": "Stephen King",
+      "description": "Billy Summers är en yrkesmördare med hjärta – och den bästa i branschen. Nu vill han lämna sitt tidigare liv, det är bara ett sista jobb kvar. Billy är en av världens bästa krypskyttar, han är Irakveteran och en riktig Houdini som försvinner spårlöst när jobbet är gjort. Så vad skulle kunna gå fel? Tja, allt. En historia om kärlek och hämnd, och en tvivelaktig hjältes försök till försoning.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Billy Summers Stephen King",
+      "rating": 4.1,
+      "year": 2021
+    },
+    {
+      "title": "Il Giorno di Colombo",
+      "author": "Craig Alanson",
+      "description": "We were fighting on the wrong side, of a war we couldn't win. And that was the good news. \n\nThe Ruhar hit us on Columbus Day. There we were, innocently drifting along the cosmos on our little blue marble, like the native Americans in 1492. Over the horizon come ships of a technologically advanced, aggressive culture, and BAM! There go the good old days, when humans only got killed by each other. So, Columbus Day. It fits. \n\nWhen the morning sky twinkled again, this time with Kristang starships j...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Giorno di Colombo Craig Alanson",
+      "rating": 4.07,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Pestilenza",
+      "author": "Laura Thalassa",
+      "description": "When Pestilence comes for Sara Burn’s town, one thing is certain: everyone she knows and loves is marked for death. Unless, of course, the angelic-looking horseman is stopped, which is exactly what Sara has in mind when she shoots the unholy beast off his steed.\n\nToo bad no one told her Pestilence can’t be killed.\n\nNow the horseman, very much alive and very pissed off, has taken her prisoner, and he’s eager to make her suffer. Only, the longer she’s with him, the more uncertain she is about his ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Pestilenza Laura Thalassa",
+      "rating": 3.7,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Ivanhoe",
+      "author": "Walter Scott",
+      "description": "The father of the historical novel, Sir Walter Scott invented a literary form that has remained popular for over one hundred and fifty years. Infusing his works with romance, action, and suspense, he brought long-gone eras back to life with splendor and spectacle.Set in England just after the Third Crusade, Ivanhoe is the tale of Wilfrid, a young Saxon knight, and his love for the royal princess Rowena. With his father against their union, Wilfrid embarks on a series of adventures to prove his w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Ivanhoe Walter Scott",
+      "rating": 3.57,
+      "year": 1819,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "L'uovo del cuculo",
+      "author": "Clifford Stoll",
+      "description": "In the days when the presence of a computer did NOT presume the presence of a network (they used to be freestanding units that could not easily communicate with another system), accounts to use the computer were expensive to maintain and heavily scrutinized by management.  When the Accounting staff of Stoll's university employer discovered 75 cents' worth of time used with which no user was associated, they called him and demanded that he locate the \"phantom\" user.  Stoll wasn't even a computing...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'uovo del cuculo Clifford Stoll",
+      "rating": 4.22,
+      "year": 1990
+    },
+    {
+      "title": "Se questo è un uomo",
+      "author": "Primo Levi",
+      "description": "This book describes Primo Levi's experiences in the concentration camp at Auschwitz during the Second World War. Levi, then a 25-year-old chemist, spent 10 months in Auschwitz before the camp was liberated by the Red Army. Of the 650 Italian Jews in his shipment, Levi was one of only twenty who left the camp alive. The average life expectancy of a new entry was three months. This truly amazing story offers a revealing glimpse into the realities of the Holocaust and its effects on our world. - Ba...",
+      "genres": [
+        "Biography",
+        "History",
+        "Art"
+      ],
+      "search_query": "Se questo è un uomo Primo Levi",
+      "rating": 4.5,
+      "year": 1947,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il deserto dei Tartari",
+      "author": "Dino Buzzati",
+      "description": "Young Giovanni arrives at the bleak border area of the Tartar Steppe where he is to take an assignment at Fort Bastiani. As his length of service stretches from months into years, he continues to wait for the enemy to advance across the desert. Despite, or because, they tell him he is free to leave, he waits for one great and glorious endeavour.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il deserto dei Tartari Dino Buzzati",
+      "rating": 4.04,
+      "year": 1940
+    },
+    {
+      "title": "Quando eravamo orfani",
+      "author": "Kazuo Ishiguro",
+      "description": "'You seldom read a novel that so convinces you it is extending the possibilities of fiction.' Sunday TimesEngland, 1930s. Christopher Banks has become the country's most celebrated detective, his cases the talk of London society. Yet one unsolved crime has always haunted him: the mysterious disappearance of his parents, in old Shanghai, when he was a small boy. Moving between London and Shanghai of the inter-war years, When We Were Orphans is a remarkable story of memory, intrigue and the need t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Quando eravamo orfani Kazuo Ishiguro",
+      "rating": 3.4,
+      "year": 2000
+    },
+    {
+      "title": "Un mese in campagna",
+      "author": "J.L. Carr",
+      "description": "\"A damaged survivor of the First World War, Tom Birkin finds refuge in the village church of Oxgodby where he is to spend the summer uncovering a huge medieval wall-painting. Immersed in the peace and beauty of the countryside and the unchanging rhythms of village life he experiences a sense of renewal and belief in the future.\n\nNow an old man, Birkin looks back on that idyllic summer of 1920, remembering a vanished place of blissful calm, untouched by change, a precious moment he has carried wi...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Un mese in campagna J.L. Carr",
+      "rating": 4.19,
+      "year": 2013
+    },
+    {
+      "title": "I racconti di Nick Adams",
+      "author": "Ernest Hemingway",
+      "description": "The complete, authoritative collection of Ernest Hemingway's short fiction, including classic stories like \"The Snows of Kilimanjaro,\" \"A Clean, Well-Lighted Place,\" and \"The Short Happy Life of Francis Macomber,\" along with seven previously unpublished stories. In this definitive collection of the Nobel Prize-winning author’s short stories, readers will delight in Hemingway’s most beloved classics such as \"The Snows of Kilimanjaro,\" \"Hills Like White Elephants,\" and \"A Clean, Well-Lighted Place...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "I racconti di Nick Adams Ernest Hemingway",
+      "rating": 4.26,
+      "year": 1966
+    },
+    {
+      "title": "Dune: Il Graphic Novel, Volume 1",
+      "author": "Brian Herbert",
+      "description": "\"Dune, Frank Herbert's epic science-fiction masterpiece set in the far future amidst a sprawling feudal interstellar society, tells the story of Paul Atreides as he and his family accept control of the desert planet Arrakis. A stunning blend of adventure and mysticism, environmentalism, and politics, Dune is a powerful, fantastical tale that takes an unprecedented look into our universe, and is transformed by the graphic novel format. In the first volume of a three-book trilogy encompassing the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune: Il Graphic Novel, Volume 1 Brian Herbert",
+      "rating": 3.91,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il sistema periodico",
+      "author": "Primo Levi",
+      "description": "Largely a memoir of the years before and after Primo Levi's transportation from his native Italy to Auschwitz as an anti-Fascist partisan and a Jew, this book recounts, in clear, beautiful prose, the story of the Piemontese Jewish community from which Levi came, of his years as a student and young chemist at the inception of the Second World War, and of his investigations into the nature of the material world. It provides crucial links and backgrounds, both personal and intellectual, in the trem...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il sistema periodico Primo Levi",
+      "rating": 4.07,
+      "year": 2024
+    },
+    {
+      "title": "I diari della speziale, Vol. 1",
+      "author": "Natsu Hyuuga",
+      "description": "After breaking a \"curse\" on the imperial heirs, a palace servant with training in herbal medicine is promoted up the ranks to food taster...and right into the thick of palace intrigue in this lushly illustrated period mystery series! Maomao, a young woman trained in the art of herbal medicine, is forced to work as a lowly servant in the inner palace. Though she yearns for life outside its perfumed halls, she isn't long for a life of drudgery! Using her wits to break a \"curse\" afflicting the impe...",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "China"
+      ],
+      "search_query": "I diari della speziale, Vol. 1 Natsu Hyuuga",
+      "rating": 4.23,
+      "year": 2017,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "In solitario",
+      "author": "Roald Dahl",
+      "description": "Roald Dahl tells the story of his adventures as an adult, first in Africa, then learning to be a wartime fighter pilot.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "In solitario Roald Dahl",
+      "rating": 4.06,
+      "year": 1986,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Costa sottovento",
+      "author": "Patrick O'Brian",
+      "description": "Aubrey and Maturin take to the sea in pursuit of French and Spanish enemies.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Costa sottovento Patrick O'Brian",
+      "rating": 4.05,
+      "year": 1972,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Buon vento dell'Ovest. Le avventure di Aubrey e Maturin",
+      "author": "Patrick O'Brian",
+      "description": "Captain Jack Aubrey of Nelson's navy, is taking a British ambassador to the East Indies. Travelling through the Indian sub-continent, and archipelago of islands, they are where the French have an overwhelming superiority.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Buon vento dell'Ovest. Le avventure di Aubrey e Maturin Patrick O'Brian",
+      "rating": 4.19,
+      "year": 1973,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il monologo della Speziale, Vol. 1",
+      "author": "Natsu Hyuuga",
+      "description": "In the East is a land ruled by an emperor, whose consorts and serving women live in a sprawling complex known as the hougong, the rear palace. Maomao, an unassuming girl raised in an unassuming town by her apothecary father, never imagined the rear palace would have anything to do with her—until she was kidnapped and sold into service there. Though she looks ordinary, Maomao has a quick wit, a sharp mind, and an extensive knowledge of medicine. That’s her secret, until she encounters a resident ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il monologo della Speziale, Vol. 1 Natsu Hyuuga",
+      "rating": 4.19,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "One Piece, Vol. 59",
+      "author": "Eiichiro Oda",
+      "description": "Having risked everything to rescue his brother, Luffy arrives too late to save Ace. Then, Whitebeard makes a final stand against the Navy, but the end of the pirate war will leave the world shaken.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "One Piece, Vol. 59 Eiichiro Oda",
+      "rating": 4.52,
+      "year": 2011,
+      "series": "Libro 59 della serie"
+    },
+    {
+      "title": "One Piece, Vol. 99",
+      "author": "Eiichiro Oda",
+      "description": "Join Monkey D. Luffy and his swashbuckling crew in their search for the ultimate treasure, One Piece! As a child, Monkey D. Luffy dreamed of becoming King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber...at the cost of never being able to swim again! Years, later, Luffy sets off in search of the One Piece, said to be the greatest treasure in the world... As Luffy heads to the top of Onigashima for a direct confrontation with Kaido, the rest of t...",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "One Piece, Vol. 99 Eiichiro Oda",
+      "rating": 4.5,
+      "year": 2021,
+      "series": "Libro 99 della serie"
+    },
+    {
+      "title": "Duello nel mar Ionio",
+      "author": "Patrick O'Brian",
+      "description": "Jack Aubrey and Stephen Maturin set sail on a hazardous mission to the Greek Islands, as ever fighting against the odds. Jack Aubrey and Stephen Maturin, veterans of many battles, return in this novel to the seas where they first sailed as shipmates. But Jack is now a senior Captain commanding a line-of-battle ship sent out to reinforce the squadron blockading Toulon, and this is a longer, harder, colder war than the dashing frigate action of his early days. A sudden turn of events takes him and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Duello nel mar Ionio Patrick O'Brian",
+      "rating": 4.05,
+      "year": 1981,
+      "series": "Libro 8 della serie"
+    },
+    {
+      "title": "Il sentiero dei nidi di ragno",
+      "author": "Italo Calvino",
+      "description": "\"Italo Calvino was only twenty-three when he first published this bold and imaginative novel. It tells the story of Pin, a cobbler's apprentice in a town on the Ligurian coast during World War II. He lives with his sister, a prostitute and spends as much time as he can at a seedy bar where he amuses the adult patrons. After a mishap with a Nazi soldier, Pin becomes involved with a band of partisans.\n\nCalvino's portrayal of these characters, seen through the eyes of a child, is not only a reveali...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il sentiero dei nidi di ragno Italo Calvino",
+      "rating": 3.86,
+      "year": 1947
+    },
+    {
+      "title": "Mi sono reincarnato in uno slime, Vol. 1",
+      "author": "Taiki Kawakami",
+      "description": "\"Average, unexceptional, 37-year-old salaryman Satoru Mikami has found himself in a gooey situation. After getting killed while saving his coworkers' lives, he gets a new lease on life--just not the life he was expecting. He has been reincarnated in a fantasy world as a magic-wielding slime creature. Under his new name \"Rimuru Tempest,\" this once-normal man will have to learn to survive in this strange, new world--and with his incredible wit, affable nature, and a few powerful allies, he'll quic...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Mi sono reincarnato in uno slime, Vol. 1 Taiki Kawakami",
+      "rating": 4.06,
+      "year": 2014,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Doppia missione",
+      "author": "Patrick O'Brian",
+      "description": "Having survived a long and desperate adventure in the Great South Sea, Captain Jack Aubrey and Stephen Maturin return to England to very different circumstances. For Jack it is a happy homecoming, at least initially, but for Stephen disastrous: his little daughter appears to be autistic, incapable of speech or contact, while his wife, Diana, unable to bear this situation, has disappeared, her house being looked after by the widowed Clarissa Oakes.\n\nMuch of The Commodore takes place on land, in s...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Doppia missione Patrick O'Brian",
+      "rating": 4.25,
+      "year": 1994,
+      "series": "Libro 17 della serie"
+    },
+    {
+      "title": "Il Trono di Spade - I. Il trono di Spade",
+      "author": "George R.R. Martin",
+      "description": "Die letzen Tage des Sommers sind gekommen. Eddard Stark, Herrscher im Norden, weiß, dass der nächste Winter Jahrzehnte dauern wird. Als der engste Vertraute des Königs stirbt, folgt er dem Ruf an den Hof, doch um den Schattenthron des schwachen Königs scharen sich Intriganten und feige Meuchler. Eddard sieht sich von mächtigen Feinden umzingelt, während seine vielköpfige Familie in alle Winde verstreut wird. Die Zukunft des Reiches steht auf dem Spiel ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Spade - I. Il trono di Spade George R.R. Martin",
+      "rating": 3.91,
+      "year": 1996,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'azzurro del cielo",
+      "author": "Georges Bataille",
+      "description": "Set against the backdrop of Europe's slide into Fascism, Blue of Noon is a blackly compelling account of depravity and violence. As its narrator lurches despairingly from city to city in a surreal sexual and mental nightmare of squalor, sadism and drunken encounters, his internal collapse mirrors the fighting and marching on the streets outside. Exploring the dark forces beneath the surface of civilization, this is a novel torn between identifying with history's victims and being seduced by the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "L'azzurro del cielo Georges Bataille",
+      "rating": 3,
+      "year": 2020
+    },
+    {
+      "title": "Cristo si è fermato a Eboli",
+      "author": "Carlo Levi",
+      "description": "It was to Lucania, a desolate land in southern Italy, that Carlo Levi—a doctor, painter, philosopher, and man of letters—was confined as a political prisoner because of his opposition to Italy's Fascist government at the start of the Ethiopian war in 1935. While there, Levi reflected on the harsh landscape and its inhabitants, peasants who lived the same lives their ancestors had, constantly fearing black magic and the near presence of death. In so doing, Levi offered a starkly beautiful and mov...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Cristo si è fermato a Eboli Carlo Levi",
+      "rating": 4,
+      "year": 2011
+    },
+    {
+      "title": "Kobane Calling. Oggi",
+      "author": "Zerocalcare",
+      "description": "«Quando senti RATATATA, è ISIS Quando senti TUM.TUM.TUM. siamo noi»  «E SBOOOM?»  «SBOOOM dipende. Fuoco e poi SBOOOM è americani. SBOOOM e basta è ISIS» \n\nL'edizione espansa e aggiornata del diario di viaggio di Zerocalcare tra turchia, Siria e Iraq, per comprendere cosa succeda in quella fragile, importantissima terra che chi la difende chiama Rojava.\n\nPerché attualizzare la situazione dei curdi siriani e della loro terra contesa, il Rojava, è oggi più importante che mai.",
+      "genres": [
+        "Biography",
+        "History",
+        "Travel"
+      ],
+      "search_query": "Kobane Calling. Oggi Zerocalcare",
+      "rating": 4.5,
+      "year": 2020
+    },
+    {
+      "title": "Le assaggiatrici [At the Wolf's Table]",
+      "author": "Rosella Postorino",
+      "description": "At the Wolf's Table is the internationally bestselling novel based on the untold true story of the women conscripted to be Hitler’s food tasters, from author Rosella Postorino. \"They called it the Wolfsschanze, the Wolf’s Lair. 'Wolf' was his nickname. As hapless as Little Red Riding Hood, I had ended up in his belly. A legion of hunters was out looking for him, and to get him in their grips they would gladly slay me as well.\" Germany, 1943: Twenty-six-year-old Rosa Sauer’s parents are gone, and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Le assaggiatrici [At the Wolf's Table] Rosella Postorino",
+      "rating": 3,
+      "year": 2018
+    },
+    {
+      "title": "L'arte della guerra",
+      "author": "Sun Tzu",
+      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "L'arte della guerra Sun Tzu",
+      "rating": 3.88,
+      "year": 2024
+    },
+    {
+      "title": "Mal di Pietre",
+      "author": "Milena Agus",
+      "description": "Tells the story of a multi-generational family in Sardinia after World War II.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Mal di Pietre Milena Agus",
+      "rating": 4,
+      "year": 2008
+    },
+    {
+      "title": "No sleep till Shengal",
+      "author": "Zerocalcare",
+      "description": "Il ritorno di Zerocalcare in Medio Oriente ne''enclave irachena degli Ezidi, un opolo sopravissuto al genocidio dell'ISIS e minacciato per la propria aspirazione al Confederalismo democratico.\n\nNella primavera del 2021 Zerocalcare si reca in Iraq, per far visita alla comunità ezida di Shengal, minacciata dalle tensioni internazionali e protetta dalle milizie curde, e documentarne le condizioni di vita e la lotta.\n\nIl viaggio si rivela difficile perché più volte la delegazione italiana viene resp...",
+      "genres": [
+        "Biography",
+        "Autobiography",
+        "War"
+      ],
+      "search_query": "No sleep till Shengal Zerocalcare",
+      "rating": 4.64,
+      "year": 2022
+    }
+  ]
+}

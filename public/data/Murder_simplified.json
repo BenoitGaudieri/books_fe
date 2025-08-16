@@ -1,0 +1,512 @@
+{
+  "genre": "Murder",
+  "total_books": 37,
+  "books": [
+    {
+      "title": "Lo straniero",
+      "author": "Albert Camus",
+      "description": "With the intrigue of a psychological thriller, The Stranger—Camus's masterpiece—gives us the story of an ordinary man unwittingly drawn into a senseless murder on an Algerian beach. With an Introduction by Peter Dunwoodie; translated by Matthew Ward. Behind the subterfuge, Camus explores what he termed \"the nakedness of man faced with the absurd\" and describes the condition of reckless alienation and spiritual exhaustion that characterized so much of twentieth-century life. “The Stranger is a st...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Lo straniero Albert Camus",
+      "rating": 3.93,
+      "year": 1942
+    },
+    {
+      "title": "Dio di illusioni",
+      "author": "Donna Tartt",
+      "description": "\"Under the influence of a charismatic classics professor, a group of clever, eccentric misfits at a New England college discover a way of thought and life a world away from their banal contemporaries. But their search for the transcendent leads them down a dangerous path, beyond human constructs of morality.\"-- Provided by Amazon",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Dio di illusioni Donna Tartt",
+      "rating": 4.06,
+      "year": 2003
+    },
+    {
+      "title": "Dieci piccoli indiani",
+      "author": "Agatha Christie",
+      "description": "And Then There Were None is the signature novel of Agatha Christie, the most beloved work of the world's bestselling novelist. It is a masterpiece of mystery and suspense that has been a fixture in popular literature for more than sixty years, a brilliant tale that remains as compelling today as ever. \n\nFirst there were ten—a curious assortment of strangers summoned as weekend guests to a private island off the-coast of Devon. Their host, an eccentric millionaire unknown to any of them, is nowhe...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Dieci piccoli indiani Agatha Christie",
+      "rating": 4.25,
+      "year": 1939
+    },
+    {
+      "title": "Il trono di ghiaccio",
+      "author": "Sarah J. Maas",
+      "description": "In a land without magic, an assassin is summoned to the castle. She has no love for the vicious king who rules from his throne of glass, but she has not come to kill him. She has come to win her freedom. If she defeats twenty-three murderers, thieves, and warriors in a competition, she will be released from prison to serve as the King’s Champion.\n\nHer name is Celaena Sardothien.\n\nThe Crown Prince will provoke her. The Captain of the Guard will protect her. And a princess from a faraway country w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il trono di ghiaccio Sarah J. Maas",
+      "rating": 3.87,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La ragazza del treno",
+      "author": "Paula Hawkins",
+      "description": "Rachel takes the same commuter train every morning. Every day she rattles down the track, flashes past a stretch of cozy suburban homes, and stops at the signal that allows her to daily watch the same couple breakfasting on their deck. She’s even started to feel like she knows them. “Jess and Jason,” she calls them. Their life—as she sees it—is perfect. Not unlike the life she recently lost.\r\n\r\nAnd then she sees something shocking. It’s only a minute until the train moves on, but it’s enough. No...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La ragazza del treno Paula Hawkins",
+      "rating": 3.51,
+      "year": 2015
+    },
+    {
+      "title": "La ragazza della palude",
+      "author": "Delia Owens",
+      "description": "For years, rumors of the “Marsh Girl” have haunted Barkley Cove, a quiet town on the North Carolina coast. So in late 1969, when handsome Chase Andrews is found dead, the locals immediately suspect Kya Clark, the so-called Marsh Girl. But Kya is not what they say. Sensitive and intelligent, she has survived for years alone in the marsh that she calls home, finding friends in the gulls and lessons in the sand. Then the time comes when she yearns to be touched and loved. When two young men from to...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "La ragazza della palude Delia Owens",
+      "rating": 4.08,
+      "year": 2018
+    },
+    {
+      "title": "Assassinio sull'Orient Express",
+      "author": "Agatha Christie",
+      "description": "***While en route from Syria to Paris, in the middle of a freezing winter's night, the Orient Express is stopped dead in its tracks by a snowdrift.*** Passengers awake to find the train still stranded and to discover that a wealthy American has been brutally stabbed to death in his private compartment. Incredibly, that compartment is locked from the inside. With no escape into the wintery landscape the killer must still be on board. ***Fortunately, the brilliant Belgian inspector Hercule Poirot ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Assassinio sull'Orient Express Agatha Christie",
+      "rating": 4.06,
+      "year": 2007,
+      "series": "Libro 10 della serie"
+    },
+    {
+      "title": "Le sette morti di Evelyn Hardcastle",
+      "author": "Stuart Turton",
+      "description": "\"Agatha Christie meets Groundhog Day...quite unlike anything I've ever read, and altogether triumphant.\" -- A. J. Finn, #1 New York Times-bestselling author of The Woman in the Window Shortlisted for the Costa Award One of Stylist Magazine's 20 Must-Read Books of 2018 One of Harper's Bazaar's 10 Must-Read Books of 2018 One of Guardian's Best Books of 2018 The Rules of Blackheath Evelyn Hardcastle will be murdered at 11:00 p.m. There are eight days, and eight witnesses for you to inhabit. We will...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le sette morti di Evelyn Hardcastle Stuart Turton",
+      "rating": 3.86,
+      "year": 2018
+    },
+    {
+      "title": "Il profumo",
+      "author": "Patrick Süskind",
+      "description": "*Das Parfum*, a contemporary novel, which at first sight stands out for the extensive and astonishing descriptions it contains, hides behind it the story of a young man who lives submerged in the misery of his own being due to his inability to love and the profound social and family rejection that has accompanied him throughout his life. The existential emptiness, the craving for power, the loneliness, the identity problem of the subject and many other aspects emerge from the work in a discreet ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il profumo Patrick Süskind",
+      "rating": 3.9,
+      "year": 2007
+    },
+    {
+      "title": "La ragazza che giocava con il fuoco",
+      "author": "Stieg Larsson",
+      "description": "Mikael Blomkvist, crusading publisher of the magazine Millennium, has decided to run a story that will expose an extensive sex trafficking operation. On the eve of its publication, the two reporters responsible for the article are murdered, and the fingerprints found on the murder weapon belong to his friend, the troubled genius hacker Lisbeth Salander. Blomkvist, convinced of Salander’s innocence, plunges into an investigation. Meanwhile, Salander herself is drawn into a murderous game of cat a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza che giocava con il fuoco Stieg Larsson",
+      "rating": 4.06,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Amabili resti",
+      "author": "Alice Sebold",
+      "description": "\"My name was Salmon, like the fish; first name, Susie. I was fourteen when I was murdered on December 6, 1973.\"\n\nSo begins the story of Susie Salmon, who is adjusting to her new home in heaven, a place that is not at all what she expected, even as she is watching life on earth continue without her -- her friends trading rumors about her disappearance, her killer trying to cover his tracks, her grief-stricken family unraveling. Out of unspeakable tragedy and loss, The Lovely Bones succeeds, mirac...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Amabili resti Alice Sebold",
+      "rating": 3.56,
+      "year": 2002
+    },
+    {
+      "title": "Poirot a Styles Court",
+      "author": "Agatha Christie",
+      "description": "Agatha Christie's debut novel was also the first to feature Hercule Poirot, her famously eccentric Belgian detective.\n\nA refugee of the Great War, Poirot has settled in England near Styles Court, the country estate of his wealthy benefactor, the elderly Emily Inglethorp. When Emily is poisoned and the authorities are baffled, Poirot puts his prodigious sleuthing skills to work. Suspects are plentiful, including the victim’s much younger husband, her resentful stepsons, her longtime hired compani...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Poirot a Styles Court Agatha Christie",
+      "rating": 3.82,
+      "year": 2004,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'assassinio di Roger Ackroyd",
+      "author": "Agatha Christie",
+      "description": "The death of a weathy widow is believed to be an accident until her future husband is killed. The police bring in Hercule Poirot to help with the investigation.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "L'assassinio di Roger Ackroyd Agatha Christie",
+      "rating": 4.23,
+      "year": 2004,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Sherlock Holmes. Il mastino dei Baskerville",
+      "author": "Arthur Conan Doyle",
+      "description": "The country doctor has come to 221B Baker Street, •the famous lodgings of Sherlock Holmes, with an eerie tale—the legend of the Hound of the Baskervilles, the devil-beast that haunts the lonely moors around the Baskervilles' ancestral home. The tale warns the descendants of that ancient family never to venture out on the moor. But Sir Charles Baskerville is now dead—and the footprints of a giant hound are found near his body. Will the new heir of the Baskervilles meet the same dreadful fate? She...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sherlock Holmes. Il mastino dei Baskerville Arthur Conan Doyle",
+      "rating": 4.16,
+      "year": 1902,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "La serie infernale",
+      "author": "Agatha Christie",
+      "description": "***There's a serial killer on the loose, bent on working his way through the alphabet. And***  as a macabre calling card he leaves beside each victim's corpe the ABC Railway Guide open at the name of the town where the murder has taken place. Having begun with Andover, Bexhill and then Churston, ***there seems little chance of the murderer being caught - until he makes the crucial and vain mistake of challenging Hercule Poirot*** to frustrate his plans.**--goodreads**\r\n\r\n***The A.B.C. Murders is...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La serie infernale Agatha Christie",
+      "rating": 3.95,
+      "year": 2002,
+      "series": "Libro 13 della serie"
+    },
+    {
+      "title": "Assassinio a Venezia",
+      "author": "Agatha Christie",
+      "description": "E-book exclusive extras: Christie biographer Charles Osborne's essay on Hallowe'en Party; \"The Poirots\": the complete guide to all the cases of the great Belgian detective.  Mystery writer Ariadne Oliver has been invited to a Hallowe’en party at Woodleigh Common. One of the other guests is an adolescent girl known for telling tall tales of murder and intrigue -- and for being generally unpleasant. But when the girl, Joyce, is found drowned in an apple-bobbing tub, Mrs Oliver wonders after the fi...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Assassinio a Venezia Agatha Christie",
+      "rating": 3.39,
+      "year": 2023,
+      "series": "Libro 41 della serie"
+    },
+    {
+      "title": "C'è un cadavere in biblioteca",
+      "author": "Agatha Christie",
+      "description": "The very-respectable Colonel and Mrs Bantry have awakened to discover the body of a young woman in their library. She is wearing evening dress and heavy make-up, which is now smeared across her cold cheeks. But who is she? How did she get there? And what is her connection with another dead girl, whose charred remains are later discovered in an abandoned quarry? The Bantrys turn to Miss Marple to solve the mystery.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "C'è un cadavere in biblioteca Agatha Christie",
+      "rating": 3.68,
+      "year": 2002,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il Natale di Poirot",
+      "author": "Agatha Christie",
+      "description": "On the night before Christmas, cruel, tyrannical, filthy rich Simeon Lee is found in his locked bedroom with his throat cut. Now Hercule Poirot must put his deductive powers to the test to solve one of his most chilling cases - and to prevent a clever killer from spilling more blood.\r\n\r\nAlso published as Hercule Poirot's Christmas and Murder for Christmas",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il Natale di Poirot Agatha Christie",
+      "rating": 3.85,
+      "year": 2003,
+      "series": "Libro 20 della serie"
+    },
+    {
+      "title": "Il mistero del Treno Azzurro",
+      "author": "Agatha Christie",
+      "description": "Bound for the Riviera, detective Hercule Poirot has boarded Le Train Bleu, an elegant, leisurely means of travel, free of intrigue. Then he meets Ruth Kettering. The American heiress bailing out of a doomed marriage is en route to reconcile with her former lover. But by morning, her private affairs are made public when she is found murdered in her luxury compartment. The rumour of a strange man loitering in the victim's shadow is all Poirot has to go on. Until Mrs. Kettering's secret life begins...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Il mistero del Treno Azzurro Agatha Christie",
+      "rating": 3.67,
+      "year": 2003,
+      "series": "Libro 6 della serie"
+    },
+    {
+      "title": "Corpi al sole",
+      "author": "Agatha Christie",
+      "description": "E-book exclusive extras:1) Christie biographer Charles Osborne's essay on Evil Under the Sun;2) \"The Poirots\": the complete guide to all the cases of the great Belgian detective.Arlena Stuart, the famous actress, is enjoying—like our favorite Belgian detective Hercule Poirot—a summer holiday on Smugglers’ Island, and will become a common enough sight, sunbathing on the hot sands. Then one azure morning her beautiful bronzed body is discovered in an isolated cove, in the shade. She is dead, stran...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Corpi al sole Agatha Christie",
+      "rating": 3.74,
+      "year": 2003,
+      "series": "Libro 24 della serie"
+    },
+    {
+      "title": "Delitto in cielo",
+      "author": "Agatha Christie",
+      "description": "From seat number nine, Hercule Poirot is almost ideally placed to observe his fellow air travelers on this short flight from Paris to London. Over to his right sits a pretty young woman, clearly infatuated with the man opposite. Ahead, in seat number thirteen, is the Countess of Horbury, horribly addicted to cocaine and not doing too good a job of concealing it. Across the gangway in seat number eight, a writer of detective fiction is being troubled by an aggressive wasp. Yes, Poirot is almost i...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Delitto in cielo Agatha Christie",
+      "rating": 3.89,
+      "year": 1987,
+      "series": "Libro 12 della serie"
+    },
+    {
+      "title": "Tragedia in tre atti",
+      "author": "Agatha Christie",
+      "description": "Sir Charles Cartwright should have known better than to allow thirteen guests to sit down for dinner. For at the end of the evening one of them is dead—choked by a cocktail that contained no trace of poison.\r\n\r\nPredictable, says Hercule Poirot, the great detective. But entirely unpredictable is that he can find absolutely no motive for murder.…",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Tragedia in tre atti Agatha Christie",
+      "rating": 3.67,
+      "year": 2019,
+      "series": "Libro 11 della serie"
+    },
+    {
+      "title": "Due mesi dopo",
+      "author": "Agatha Christie",
+      "description": "Everyone blamed Emily Arundell’s accident on a rubber ball left on the stairs at her home in Market Basing by her frisky terrier, Bob. But the more she thought about her fall, the more convinced she became that one of her relatives was trying to kill her.\n\nSo, on April 17th she wrote about her anxieties and suspicions in a letter to Hercule Poirot. And included a request that he consult with her as soon as possible. Mysteriously he didn’t receive the letter until June 28th … by which time Emily ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Due mesi dopo Agatha Christie",
+      "rating": 3.81,
+      "year": 2007,
+      "series": "Libro 17 della serie"
+    },
+    {
+      "title": "Sipario, l'ultima avventura di Poirot",
+      "author": "Agatha Christie",
+      "description": "wheelchair-bound Poirot returns to Styles, the venue of his first investigation, where he knows another murder is going to take place…\r\n\r\nThe house guests at Styles seemed perfectly pleasant to Captain Hastings; there was his own daughter Judith, an inoffensive ornithologist called Norton, dashing Mr Allerton, brittle Miss Cole, Doctor Franklin and his fragile wife Barbara , Nurse Craven, Colonel Luttrell and his charming wife, Daisy, and the charismatic Boyd-Carrington.\r\n\r\nSo Hastings was shock...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Sipario, l'ultima avventura di Poirot Agatha Christie",
+      "rating": 3.96,
+      "year": 2003,
+      "series": "Libro 44 della serie"
+    },
+    {
+      "title": "Poirot e la salma",
+      "author": "Agatha Christie",
+      "description": "Lady Angkatell, intrigued by the criminal mind, has invited Hercule Poirot to her estate for a weekend house party. The Belgian detective's arrival at the Hollow is met with an elaborate tableau staged for his amusement: a doctor lies in a puddle of red paint, his timid wife stands over his body with a gun while the other guests look suitably shocked. But this is no charade. The paint is blood and the corpse real!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Poirot e la salma Agatha Christie",
+      "rating": 3.67,
+      "year": 2023,
+      "series": "Libro 26 della serie"
+    },
+    {
+      "title": "Sfida a Poirot",
+      "author": "Agatha Christie",
+      "description": "E-book exclusive extras:1) Christie biographer Charles Osborne's essay on The Clocks;2) \"The Poirots\":  the complete guide to all the cases of the great Belgian detective.Sheila Webb, typist-for-hire, has arrived at 19 Wilbraham Crescent in the seaside town of Crowdean to accept a new job. What she finds is a well-dressed corpse surrounded by five clocks. Mrs Pebmarsh, the blind owner of No. 19, denies all knowledge of ringing Sheila’s secretarial agency and asking for her by name—yet someone di...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Sfida a Poirot Agatha Christie",
+      "rating": 3.81,
+      "year": 2009,
+      "series": "Libro 39 della serie"
+    },
+    {
+      "title": "C'era una volta",
+      "author": "Steven Saylor",
+      "description": "It is 2000 BC in Egypt and Imhotep the Ka-Priest brings home his beautiful young concubine Nofret. But not all the members of his family welcome her. When she is found dead Imhotep's daughter, Renisenb, suspects it might not have been an accident. The death unleashes the greed and hate that have been building up within the family and the horrific events that follow tear it apart.This is Christie's only book with a historical setting. The idea of setting a murder mystery novel in Egypt was sugges...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "C'era una volta Steven Saylor",
+      "rating": 3.67,
+      "year": 1944
+    },
+    {
+      "title": "Omicidi per signorine",
+      "author": "Robin Stevens",
+      "description": "When Daisy Wells and Hazel Wong set up their very own deadly secret detective agency at Deepdean School for Girls, they struggle to find any truly exciting mysteries to investigate. (Unless you count the case of Lavinia’s missing tie. Which they don’t, really.)\n\nBut then Hazel discovers the Science Mistress, Miss Bell, lying dead in the Gym. She thinks it must all have been a terrible accident – but when she and Daisy return five minutes later, the body has disappeared. Now the girls know a murd...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Omicidi per signorine Robin Stevens",
+      "rating": 3.82,
+      "year": 2014,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Dopo le esequie",
+      "author": "Agatha Christie",
+      "description": "The first of a new-look series of Hercule Poirot books for the 21st century 'It's been hushed up very nicely, hasn't it? But he was murdered, wasn't he?' There are certain things that are best left unsaid. Though tragedy had touched the life of the wealthy Richard Abernethie, his sudden death seemed pretty unremarkable for a man of his age. So why would his sister wait until his funeral to say he had been murdered? When she is savagely killed with a hatchet the next day, her extraordinary remark...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Dopo le esequie Agatha Christie",
+      "rating": 3.77,
+      "year": 2007,
+      "series": "Libro 33 della serie"
+    },
+    {
+      "title": "Il giorno della civetta",
+      "author": "Leonardo Sciascia",
+      "description": "A man is shot dead as he runs to catch the bus in the piazza of a small Sicilian town. Captain Bellodi, the detective on the case, is new to his job and determined to prove himself. Bellodi suspects the Mafia, and his suspicions grow when he finds himself up against an apparently unbreachable wall of silence. A surprise turn puts him on the track of a series of nasty crimes. But all the while Bellodi's investigation is being carefully monitored by a host of observers, near and far. They share a ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Il giorno della civetta Leonardo Sciascia",
+      "rating": 4.31,
+      "year": 1993
+    },
+    {
+      "title": "Vento dell'ovest",
+      "author": "Samantha Harvey",
+      "description": "15th century Oakham, in Somerset; a tiny village cut off by a big river with no bridge. When a man is swept away by the river in the early hours of Shrove Saturday, an explanation has to be found: accident, suicide or murder? The village priest, John Reve, is privy to many secrets in his role as confessor. But will he be able to unravel what happened to the victim, Thomas Newman, the wealthiest, most capable and industrious man in the village? And what will happen if he can’t?\n\nMoving back in ti...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Vento dell'ovest Samantha Harvey",
+      "rating": 4.11,
+      "year": 2020
+    },
+    {
+      "title": "In vacanza con il morto",
+      "author": "Robin Stevens",
+      "description": "The second murder-mystery in the bestselling Murder Most Unladylike series! 'A delight . . . The Agatha Christie-style clues are unravelled with sustained tension and the whole thing is a hoot from start to finish' Daily Mail 'A feelgood blend of Malory Towers and Cluedo . . . Stevens has upped her game in this new volume' Telegraph ----- Schoolgirl detectives Daisy Wells and Hazel Wong are at Daisy's home, Fallingford, for the holidays. Daisy's glamorous mother is throwing a tea party for Daisy...",
+      "genres": [
+        "Mystery",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "In vacanza con il morto Robin Stevens",
+      "rating": 3.92,
+      "year": 2017,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Chi soffia sul fuoco",
+      "author": "James Patterson",
+      "description": "At last, Detective Michael Bennett and his family are coming home to New York City. Thanks to Bennett, the ruthless crime lord whose vengeful mission forced the Bennett family into hiding has been brought down for good.\n\nBack in the city that never sleeps, Bennett takes over a chaotic Outreach Squad in Harlem, where he receives an unusual call: a man claims to have seen a group of well-dressed men holding a bizarre party in a condemned building. With no clear crime or evidence, Bennett dismisses...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Chi soffia sul fuoco James Patterson",
+      "rating": 3.71,
+      "year": 2014,
+      "series": "Libro 7 della serie"
+    },
+    {
+      "title": "Indesiderata",
+      "author": "Kristina Ohlsson",
+      "description": "Kristina Ohlsson’s critically acclaimed, award-winning mystery debut introduces readers to captivating investigative analyst Fredrika Bergman. One mistake changes everything...In the middle of a rainy Swedish summer, a little girl is abducted from a crowded train. The nightmare is just beginning.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Indesiderata Kristina Ohlsson",
+      "rating": 2.8,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Un delitto allegro ma non troppo",
+      "author": "Robin Stevens",
+      "description": "Daisy Wells and Hazel Wong have returned to Deepdean School for Girls for a new school term, but nothing is the same. There s a new Head Girl, Elizabeth Hurst, and a team of Prefects and these bullying Big Girls are certainly not good eggs. Then, after the fireworks display on Bonfire Night, Elizabeth is found murdered.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Un delitto allegro ma non troppo Robin Stevens",
+      "rating": 4,
+      "year": 2017,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "La donna che visse due volte",
+      "author": "Pierre Boileau",
+      "description": "No longer with the police for reasons he did not care to remember, Flavieres was not a man to be surprised by little side-slips of human conduct. So, when his old friend Paul Gevigne wanted him to keep an eye on his wife, Flavieres thought the reasons were pretty obvious.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La donna che visse due volte Pierre Boileau",
+      "rating": 3.7,
+      "year": 2016
+    },
+    {
+      "title": "La piramide di fango",
+      "author": "Stephen Sartarelli",
+      "description": "The Pyramid of Mud is the twenty-second Montalbano mystery from Italy's finest crime writer, Andrea Camilleri.It's been raining for days in Vig�ta, and the persistent downpours have led to violent floods overtaking the Inspector's beloved hometown, sweeping across the land and leaving only a sea of mud behind. It is on one of these endless grey days that a man - a Mr Giugl� Nicotra - is found dead. His body discovered in a large sewage tunnel, half naked and with a bullet in his back. The invest...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "La piramide di fango Stephen Sartarelli",
+      "rating": 3,
+      "year": 2014,
+      "series": "Libro 22 della serie"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "genre": "Spanish",
+  "total_books": 37,
+  "books": [
+    {
+      "title": "The Hunger Games",
+      "author": "Suzanne Collins",
+      "description": "In the ruins of a place once known as North America lies the nation of Panem, a shining Capitol surrounded by twelve outlying districts. The Capitol is harsh and cruel and keeps the districts in line by forcing them all to send one boy and one girl between the ages of twelve and eighteen to participate in the annual Hunger Games, a fight to the death on live TV. \n\nSixteen-year-old Katniss Everdeen regards it as a death sentence when she steps forward to take her sister's place in the Games. But ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "The Hunger Games Suzanne Collins",
+      "rating": 4.11,
+      "year": 2008,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "Harry Potter e la Camera dei Segreti",
+      "author": "J. K. Rowling",
+      "description": "The Dursleys were so mean and hideous that summer that all Harry Potter wanted was to get back to the Hogwarts School for Witchcraft and Wizardry. But just as he's packing his bags, Harry receives a warning from a strange, impish creature named Dobby who says that if Harry Potter returns to Hogwarts, disaster will strike.\n\nAnd strike it does. For in Harry's second year at Hogwarts, fresh torments and horrors arise, including an outrageously stuck-up new professor, Gilderoy Lockhart, a spirit nam...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e la Camera dei Segreti J. K. Rowling",
+      "rating": 4.17,
+      "year": 1998,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il grande Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "description": "The Great Gatsby, F. Scott Fitzgerald’s third book, stands as the supreme achievement of his career. First published in 1925, this quintessential novel of the Jazz Age has been acclaimed by generations of readers.\n\nThe story of the mysteriously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan, of lavish parties on Long Island at a time when The New York Times noted “gin was the national drink and sex the national obsession,” it is an exquisitely crafted tale of America in the 192...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Il grande Gatsby F. Scott Fitzgerald",
+      "rating": 3.72,
+      "year": 1925
+    },
+    {
+      "title": "La ragazza di fuoco. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has won the annual Hunger Games with fellow district tribute Peeta Mellark. But it was a victory won by defiance of the Capitol and their harsh rules. Katniss and Peeta should be happy.\r\n\r\nAfter all, they have just won for themselves and their families a life of safety and plenty. But there are rumors of rebellion among the subjects, and Katniss and Peeta, to their horror, are the faces of that rebellion.\r\n\r\nThe Capitol is angry. The Capitol wants revenge. Suza...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La ragazza di fuoco. Hunger games Suzanne Collins",
+      "rating": 4.09,
+      "year": 2009,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il canto della rivolta. Hunger games",
+      "author": "Suzanne Collins",
+      "description": "Against all odds, Katniss Everdeen has survived the Hunger Games twice. But now that she's made it out of the bloody arena alive, she's still not safe. The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss. And what's worse, President Snow has made it clear that no one else is safe either. Not Katniss's family, not her friends, not the people of District 12. Powerful and haunting, this thrilling final installment of Suzanne Collins's groundbreaking...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il canto della rivolta. Hunger games Suzanne Collins",
+      "rating": 3.8,
+      "year": 2010,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "La bambina che salvava i libri",
+      "author": "Markus Zusak",
+      "description": "Trying to make sense of the horrors of World War II, Death relates the story of Liesel--a young German girl whose book-stealing and story-telling talents help sustain her family and the Jewish man they are hiding, as well as their neighbors.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La bambina che salvava i libri Markus Zusak",
+      "rating": 4.31,
+      "year": 2013
+    },
+    {
+      "title": "Il leone, la strega e l'armadio",
+      "author": "C. S. Lewis",
+      "description": "Four adventurous siblings—Peter, Susan, Edmund, and Lucy Pevensie—step through a wardrobe door and into the land of Narnia, a land frozen in eternal winter and enslaved by the power of the White Witch. But when almost all hope is lost, the return of the Great Lion, Aslan, signals a great change . . . and a great sacrifice.\n\nJourney into the land beyond the wardrobe! The Lion, the Witch and the Wardrobe is the second book in C. S. Lewis's classic fantasy series, which has been captivating readers...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il leone, la strega e l'armadio C. S. Lewis",
+      "rating": 3.95,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Dio di illusioni",
+      "author": "Donna Tartt",
+      "description": "\"Under the influence of a charismatic classics professor, a group of clever, eccentric misfits at a New England college discover a way of thought and life a world away from their banal contemporaries. But their search for the transcendent leads them down a dangerous path, beyond human constructs of morality.\"-- Provided by Amazon",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Dio di illusioni Donna Tartt",
+      "rating": 4.06,
+      "year": 2003
+    },
+    {
+      "title": "Colpa delle stelle",
+      "author": "John Green",
+      "description": "Despite the tumor-shrinking medical miracle that has bought her a few years, Hazel has never been anything but terminal, her final chapter inscribed upon diagnosis. But when a gorgeous plot twist named Augustus Waters suddenly appears at Cancer Kid Support Group, Hazel’s story is about to be completely rewritten.\r\n\r\nInsightful, bold, irreverent, and raw, The Fault in Our Stars is award-winning-author John Green’s most ambitious and heartbreaking work yet, brilliantly exploring the funny, thrilli...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Colpa delle stelle John Green",
+      "rating": 3.91,
+      "year": 2012
+    },
+    {
+      "title": "Cent'anni di solitudine",
+      "author": "Gabriel García Márquez",
+      "description": "One of the most influential literary works of our time, One Hundred Years of Solitude remains a dazzling and original achievement by the masterful Gabriel Garcia Marquez, winner of the Nobel Prize in Literature.\n\nOne Hundred Years of Solitude tells the story of the rise and fall, birth and death of the mythical town of Macondo through the history of the Buendiá family. Inventive, amusing, magnetic, sad and alive with unforgettable men and women—brimming with truth, compassion, and a lyrical magi...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Cent'anni di solitudine Gabriel García Márquez",
+      "rating": 4.1,
+      "year": 1967
+    },
+    {
+      "title": "Il Trono di Spade - 3. Tempesta di Spade, Fiumi della Guerra, Il Portale delle Tenebre",
+      "author": "George R.R. Martin",
+      "description": "The Seven Kingdoms are torn by strife as the three surviving contenders for the throne continue their struggle for power, Robb Stark defends his fledgling kingdom from the ravaging Greyjoys, Winterfell lies in ruins, Jon Snow confronts an escalating threat from behind the Wall, and Danerys Stormborn and her dragon allies continue to grow in power. Here is the third volume in George R. Martin's magnificent cycle of novels that includes A Game of Thrones and A Clash of Kings. As a whole, this seri...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Trono di Spade - 3. Tempesta di Spade, Fiumi della Guerra, Il Portale delle Tenebre George R.R. Martin",
+      "rating": 4.52,
+      "year": 2000,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Eragon",
+      "author": "Christopher Paolini",
+      "description": "When fifteen-year-old Eragon finds a polished blue stone in the forest, he thinks it is the lucky discovery of a poor farm boy. But when the stone brings a dragon hatchling, Eragon soon realizes he has stumbled upon a legacy nearly as old as the Empire itself.\n\nOvernight his simple life is shattered, and, gifted with only an ancient sword, a loyal dragon, and sage advice from an old storyteller, Eragon is soon swept into a dangerous tapestry of magic, glory, and power. Now his choices could save...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Eragon Christopher Paolini",
+      "rating": 3.65,
+      "year": 2004,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Artemis. La prima città sulla luna",
+      "author": "Andy Weir",
+      "description": "Jasmine Bashara never signed up to be a hero. She just wanted to get rich. \n  \n Not crazy, eccentric-billionaire rich, like many of the visitors to her hometown of Artemis, humanity’s first and only lunar colony. Just rich enough to move out of her coffin-sized apartment and eat something better than flavored algae. Rich enough to pay off a debt she’s owed for a long time.\n  \n So when a chance at a huge score finally comes her way, Jazz can’t say no. Sure, it requires her to graduate from small-...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Artemis. La prima città sulla luna Andy Weir",
+      "rating": 3.62,
+      "year": 2017
+    },
+    {
+      "title": "La battaglia del labirinto",
+      "author": "Rick Riordan",
+      "description": "Note for librarians: this needs to be merged into an edition of the version with 990+ readers\n\nWhen demonic cheerleaders invade his high school, Percy Jackson hurries to Camp Half Blood, from whence he and his demigod friends set out on a quest through the Labyrinth, while the war between the Olympians and the evil Titan lord Kronos draws near.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La battaglia del labirinto Rick Riordan",
+      "rating": 4.2,
+      "year": 2008,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Assassinio sull'Orient Express",
+      "author": "Agatha Christie",
+      "description": "***While en route from Syria to Paris, in the middle of a freezing winter's night, the Orient Express is stopped dead in its tracks by a snowdrift.*** Passengers awake to find the train still stranded and to discover that a wealthy American has been brutally stabbed to death in his private compartment. Incredibly, that compartment is locked from the inside. With no escape into the wintery landscape the killer must still be on board. ***Fortunately, the brilliant Belgian inspector Hercule Poirot ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "Assassinio sull'Orient Express Agatha Christie",
+      "rating": 4.06,
+      "year": 2007,
+      "series": "Libro 10 della serie"
+    },
+    {
+      "title": "L'ombra del vento",
+      "author": "Carlos Ruiz Zafón",
+      "description": "Barcelona, 1945: A city slowly heals in the aftermath of the Spanish Civil War, and Daniel, an antiquarian book dealer’s son who mourns the loss of his mother, finds solace in a mysterious book entitled The Shadow of the Wind, by one Julián Carax. But when he sets out to find the author’s other works, he makes a shocking discovery: someone has been systematically destroying every copy of every book Carax has written. In fact, Daniel may have the last of Carax’s books in existence. Soon Daniel’s ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'ombra del vento Carlos Ruiz Zafón",
+      "rating": 4.14,
+      "year": 2001,
+      "series": "Libro 1"
+    },
+    {
+      "title": "La moglie dell'uomo che viaggiava nel tempo",
+      "author": "Audrey Niffenegger",
+      "description": "Audrey Niffenegger's innovative debut, The Time Traveler's Wife, is the story of Clare, a beautiful art student, and Henry, an adventuresome librarian, who have known each other since Clare was six and Henry was thirty-six, and were married when Clare was twenty-three and Henry thirty-one. Impossible but true, because Henry is one of the first people diagnosed with Chrono-Displacement Disorder: periodically his genetic clock resets and he finds himself misplaced in time, pulled to moments of emo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La moglie dell'uomo che viaggiava nel tempo Audrey Niffenegger",
+      "rating": 3.93,
+      "year": 2019
+    },
+    {
+      "title": "La fabbrica di cioccolato",
+      "author": "Roald Dahl",
+      "description": "The gates of Mr. Willy Wonka's famous chocolate factory are opening at last! But only five lucky children will be allowed inside. And the winners are: Augustus Gloop, and enormously fat boy whose hobby is eating; Veruca Salt, a spoiled-rotten brat whose parents are wrapped around her little finger; Violet Beauregarde, a dim-witted gum-chewer with the fastest jaws around; \r\nMike Teavee, a toy pistol-toting gangster-in-training who is obsessed with television; and Charlie Bucket, Our Hero, a boy w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fabbrica di cioccolato Roald Dahl",
+      "rating": 4.03,
+      "year": 1964,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'isola del tesoro",
+      "author": "Robert Louis Stevenson",
+      "description": "An innkeeper's son finds a treasure map that leads him to a pirate's fortune.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'isola del tesoro Robert Louis Stevenson",
+      "rating": 3.76,
+      "year": 1882
+    },
+    {
+      "title": "Il principe Caspian",
+      "author": "C. S. Lewis",
+      "description": "Narnia . . . where animals talk . . . where trees walk . . . where a battle is about to begin.\n\nA prince denied his rightful throne gathers an army in a desperate attempt to rid his land of a false king. But in the end, it is a battle of honor between two men alone that will decide the fate of an entire world.\n\nPrince Caspian is the fourth book in C.S. Lewis’s The Chronicles of Narnia, a series that has become part of the canon of classic literature, drawing readers of all ages into a magical la...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il principe Caspian C. S. Lewis",
+      "rating": 3.71,
+      "year": 2012,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "L'amore ai tempi del colera",
+      "author": "Gabriel García Márquez",
+      "description": "De jóvenes, Florentino Ariza y Fermina Daza se enamoran apasionadamente, pero Fermina eventualmente decide casarse con un médico rico y de muy buena familia. Florentino está anonadado, pero es un romántico. Su carrera en los negocios florece, y aunque sostiene 622 pequeños romances, su corazón todavía pertenece a Fermina. Cuando al fin el esposo de ella muere, Florentino acude al funeral con toda intención. A los cincuenta años, nueve meses y cuatro días de haberle profesado amor a Fermina, lo h...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'amore ai tempi del colera Gabriel García Márquez",
+      "rating": 3.8,
+      "year": 1985
+    },
+    {
+      "title": "La casa di Ade. Eroi dell'Olimpo",
+      "author": "Rick Riordan",
+      "description": "Hazel stands at a crossroads. She and the remaining crew of the Argo II could return home with the Athena Parthenos statue and try to stop Camp Half-Blood and Camp Jupiter from going to war. Or they could continue their quest to find the House of Hades, where they might be able to open the Doors of Death, rescue their friends Percy and Annabeth from Tartarus, and prevent monsters from being reincarnated in the mortal world. Whichever road they decide to take, they have to hurry, because time is ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La casa di Ade. Eroi dell'Olimpo Rick Riordan",
+      "rating": 4.35,
+      "year": 2013,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "13",
+      "author": "Jay Asher",
+      "description": "When high school student Clay Jenkins receives a box in the mail containing thirteen cassette tapes recorded by his classmate Hannah, who committed suicide, he spends a bewildering and heartbreaking night crisscrossing their town, listening to Hannah's voice recounting the events leading up to her death.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "search_query": "13 Jay Asher",
+      "rating": 3.49,
+      "year": 2008
+    },
+    {
+      "title": "Io prima di te",
+      "author": "Jojo Moyes",
+      "description": "Louisa Clark is an ordinary girl living an exceedingly ordinary life--steady boyfriend, close family--who has never been farther afield than their tiny village. She takes a badly needed job working for a former athlete and adventurer who is wheelchair bound after a motorcycle accident. Soon his happiness means more to her than she expected.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Io prima di te Jojo Moyes",
+      "rating": 3.99,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Non è un paese per vecchi",
+      "author": "Cormac McCarthy",
+      "description": "The time is our own, when rustlers have given way to drug-runners and small towns have become free-fire zones. One day, a good old boy named Llewellyn Moss finds a pickup truck surrounded by a bodyguard of dead men. A load of heroin and two million dollars in cash are still in the back. When Moss takes the money, he sets off a chain reaction of catastrophic violence that not even the law—in the person of aging, disillusioned Sheriff Bell—can contain.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Non è un paese per vecchi Cormac McCarthy",
+      "rating": 4.14,
+      "year": 2005
+    },
+    {
+      "title": "Il sangue dell'Olimpo. Eroi dell'Olimpo",
+      "author": "Rick Riordan",
+      "description": "Though the Greek and Roman crewmembers of the Argo II have made progress in their many quests, they still seem no closer to defeating the earth mother, Gaea.  Her giants have risen—all of them, and they’re stronger than ever.  They must be stopped before the Feast of Spes, when Gaea plans to have two demigods sacrificed in Athens.  She needs their blood—the blood of Olympus—in order to wake.  The demigods are having more frequent visions of a terrible battle at Camp Half-Blood.  The Roman legion...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il sangue dell'Olimpo. Eroi dell'Olimpo Rick Riordan",
+      "rating": 4.2,
+      "year": 2014,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Gli animali fantastici: dove trovarli",
+      "author": "Newt Scamander",
+      "description": "An approved textbook at Hogwarts School of Witchcraft and Wizardry since its first publication, Fantastic Beasts and Where to Find Them is an indispensable guide to the magical beasts of the wizarding world. It showcases a menagerie of magical creatures, explained enchantingly by noted magizoologist, Newt Scamander, who you may remember from the film series of the same name. The shelves of the Hogwarts Library are also home to many more fascinating books. If you have enjoyed Fantastic Beasts and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Gli animali fantastici: dove trovarli Newt Scamander",
+      "rating": 3.63,
+      "year": 2001,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La Piramide Rossa",
+      "author": "Rick Riordan",
+      "description": "Since their mother’s death, Carter and Sadie have become near strangers.  While Sadie has lived with her grandparents in London, her brother has traveled the world with their father, the brilliant Egyptologist, Dr. Julius Kane.\r\n\r\nOne night, Dr. Kane brings the siblings together for a “research experiment” at the British Museum, where he hopes to set things right for his family.  Instead, he unleashes the Egyptian god Set, who banishes him to oblivion and forces the children to flee for their li...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La Piramide Rossa Rick Riordan",
+      "rating": 3.9,
+      "year": 2010,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "La spada del guerriero",
+      "author": "Rick Riordan",
+      "description": "Magnus Chase has seen his share of trouble. Ever since that terrible night two years ago when his mother told him to run, he has lived alone on the streets of Boston, surviving by his wits, staying one step ahead of the police and the truant officers.\n\nOne day, Magnus learns that someone else is trying to track him down—his uncle Randolph, a man his mother had always warned him about. When Magnus tries to outmaneuver his uncle, he falls right into his clutches. Randolph starts rambling about Nor...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La spada del guerriero Rick Riordan",
+      "rating": 3.99,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il GGG",
+      "author": "Roald Dahl",
+      "description": "The BFG is no ordinary bone-crunching giant. He is far too nice and jumbly. It's lucky for Sophie that he is. Had she been carried off in the middle of the night by the Bloodbottler, or any of the other giants—rather than the BFG—she would have soon become breakfast. When Sophie hears that the giants are flush-bunking off to England to swollomp a few nice little chiddlers, she decides she must stop them once and for all. And the BFG is going to help her!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il GGG Roald Dahl",
+      "rating": 4.11,
+      "year": 1982
+    },
+    {
+      "title": "Fallen",
+      "author": "Lauren Kate",
+      "description": "Suspected in the death of her boyfriend, seventeen-year-old Luce is sent to a Savannah, Georgia, reform school where she meets two intriguing boys and learns the truth about the strange shadows that have always haunted her.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Fallen Lauren Kate",
+      "rating": 3.15,
+      "year": 2011,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il gioco dell'angelo",
+      "author": "Carlos Ruiz Zafón",
+      "description": "The whole of Barcelona stretched out at my feet and I wanted to believe that when I opened those windows — my new windows — each evening its streets would whisper stories to me, secrets in my ear, that I could catch on paper and narrate to whomever cared to listen…\n\nIn an abandoned mansion at the heart of Barcelona, a young man, David Martin, makes his living by writing sensationalist novels under a pseudonym. The survivor of a troubled childhood, he has taken refuge in the world of books and sp...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il gioco dell'angelo Carlos Ruiz Zafón",
+      "rating": 4.01,
+      "year": 2008,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Senza nuvole",
+      "author": "Alice Oseman",
+      "description": "'I don't ever remember not being serious. As far as I'm concerned, I came out of the womb spouting cynicism and wishing for rain.'\r\n\r\nMy name is Tori Spring. I like the sleep and I like to blog. Last year I had friends. \r\nThings were very different, I guess, but that's all over now. \r\n\r\nNow there's Solitaire. And Michael Holden. \r\n\r\nI don't know what Solitaire are trying to do. \r\nAnd I don't care about Michael Holden. \r\nI really don't.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Senza nuvole Alice Oseman",
+      "rating": 3.69,
+      "year": 2015,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Io sono il messaggero",
+      "author": "Markus Zusak",
+      "description": "After capturing a bank robber, nineteen-year-old cab driver Ed Kennedy begins receiving mysterious messages that direct him to addresses where people need help, and he begins getting over his lifelong feeling of worthlessness.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Io sono il messaggero Markus Zusak",
+      "rating": 4.05,
+      "year": 2015
+    },
+    {
+      "title": "Storie della buonanotte per bambine ribelli: 100 vite di donne straordinarie",
+      "author": "Elena Favilli",
+      "description": "\"To the rebel girls of the world: dream bigger, aim higher, fight harder, and, when in doubt, remember you are right.\" -- Introduction\n\n\"Good Night Stories for Rebel Girls reinvents fairy tales, inspiring girls with the stories of 100 heroic women from Elizabeth I to Serena Williams. Illustrated by 60 female artists from every corner of the globe, this is the most-funded original book in the history of crowd-funding.\"--Publisher's description.",
+      "genres": [
+        "Young Adult",
+        "Biography",
+        "Autobiography"
+      ],
+      "search_query": "Storie della buonanotte per bambine ribelli: 100 vite di donne straordinarie Elena Favilli",
+      "rating": 4.18,
+      "year": 2017
+    },
+    {
+      "title": "Il Buio",
+      "author": "Lemony Snicket",
+      "description": "Laszlo is afraid of the dark which lives in the same big, creaky house as him, until one night the dark pays him a visit.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Buio Lemony Snicket",
+      "rating": 4.18,
+      "year": 2013
+    }
+  ]
+}

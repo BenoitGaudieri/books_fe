@@ -1,0 +1,209 @@
+{
+  "genre": "Fairy tales",
+  "total_books": 15,
+  "books": [
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "La compagnia dell'anello",
+      "author": "J.R.R. Tolkien",
+      "description": "In ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into the hands of Bilbo Baggins, as told in The Hobbit.\n\nIn a sleepy village in the Shire, young Frodo Baggins finds himself faced with an immense task, as his elderly cousin Bilbo en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La compagnia dell'anello J.R.R. Tolkien",
+      "rating": 4.39,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Le due torri",
+      "author": "J.R.R. Tolkien",
+      "description": "Frodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le due torri J.R.R. Tolkien",
+      "rating": 4.45,
+      "year": 1954,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il leone, la strega e l'armadio",
+      "author": "C. S. Lewis",
+      "description": "Four adventurous siblings—Peter, Susan, Edmund, and Lucy Pevensie—step through a wardrobe door and into the land of Narnia, a land frozen in eternal winter and enslaved by the power of the White Witch. But when almost all hope is lost, the return of the Great Lion, Aslan, signals a great change . . . and a great sacrifice.\n\nJourney into the land beyond the wardrobe! The Lion, the Witch and the Wardrobe is the second book in C. S. Lewis's classic fantasy series, which has been captivating readers...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il leone, la strega e l'armadio C. S. Lewis",
+      "rating": 3.95,
+      "year": 2012,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Piccolo Principe",
+      "author": "Antoine de Saint-Exupéry",
+      "description": "A pilot crashes in the Sahara Desert and encounters a strange young boy who calls himself the Little Prince. The Little Prince has traveled there from his home on a lonely, distant asteroid with a single rose. The story that follows is a beautiful and at times heartbreaking meditation on human nature.\n\nThe Little Prince is one of the best-selling and most translated books of all time, universally cherished by children and adults alike, and Richard Howard's translation of the beloved classic beau...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Piccolo Principe Antoine de Saint-Exupéry",
+      "rating": 4.23,
+      "year": 1943
+    },
+    {
+      "title": "La strada",
+      "author": "Cormac McCarthy",
+      "description": "A father and his son walk alone through burned America. Nothing moves in the ravaged landscape save the ash on the wind. It is cold enough to crack stones, and when the snow falls it is gray. The sky is dark. Their destination is the coast, although they don’t know what, if anything, awaits them there. They have nothing; just a pistol to defend themselves against the lawless bands that stalk the road, the clothes they are wearing, a cart of scavenged food—and each other.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La strada Cormac McCarthy",
+      "rating": 4.02,
+      "year": 2006
+    },
+    {
+      "title": "Il Signore degli Anelli",
+      "author": "J.R.R. Tolkien",
+      "description": "Originally published from 1954 through 1956, J.R.R. Tolkien's richly complex series ushered in a new age of epic adventure storytelling. A philologist and illustrator who took inspiration from his work, Tolkien invented the modern heroic quest novel from the ground up, creating not just a world, but a domain, not just a lexicon, but a language, that would spawn countless imitators and lead to the inception of the epic fantasy genre. Today, THE LORD OF THE RINGS is considered \"the most influentia...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Signore degli Anelli J.R.R. Tolkien",
+      "rating": 4.55,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Odissea",
+      "author": "Homer",
+      "description": "This epic poem follows Ulysses, one of the Greek leaders that brought an end to the ten-year-long Trojan war. Longing for home, he travels across the Mediterranean Sea to return to his kingdom in Ithaca; unfortunately, our hero manages to anger Neptune, the god of the sea, making his trip home agonizingly slow and extremely dangerous. While Ulysses is trying to return home, his family in Ithaca is also in danger. Suitors have traveled to the home of Ulysses to marry his wife, Penelope, believing...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Odissea Homer",
+      "rating": 3.8,
+      "year": 2014
+    },
+    {
+      "title": "La Corte di Ali e Rovina",
+      "author": "Sarah J. Maas",
+      "description": "Feyre has returned to the Spring Court, determined to gather information on Tamlin's actions and learn what she can about the invading king threatening to bring her land to its knees. But to do so she must play a deadly game of deceit. One slip could bring doom not only for Feyre, but for everything-and everyone-she holds dear.\n\nAs war bears down upon them all, Feyre endeavors to take her place amongst the High Fae of the land, balancing her struggle to master her powers-both magical and politic...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La Corte di Ali e Rovina Sarah J. Maas",
+      "rating": 4.19,
+      "year": 2017,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il principe Caspian",
+      "author": "C. S. Lewis",
+      "description": "Narnia . . . where animals talk . . . where trees walk . . . where a battle is about to begin.\n\nA prince denied his rightful throne gathers an army in a desperate attempt to rid his land of a false king. But in the end, it is a battle of honor between two men alone that will decide the fate of an entire world.\n\nPrince Caspian is the fourth book in C.S. Lewis’s The Chronicles of Narnia, a series that has become part of the canon of classic literature, drawing readers of all ages into a magical la...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il principe Caspian C. S. Lewis",
+      "rating": 3.71,
+      "year": 2012,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Il viaggio del veliero",
+      "author": "C. S. Lewis",
+      "description": "Lucy, Edmund, and their cousin travel back to Narnia through a painting where they board a ship named \"The Dawn Treader.\" They find King Caspian and a mouse on the ship and they find mystical creatures and go on a mission that will decide Narnia's fate!",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il viaggio del veliero C. S. Lewis",
+      "rating": 3.9,
+      "year": 1952,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Le Fiabe di Beda il Bardo",
+      "author": "J. K. Rowling",
+      "description": "A collection fairy tales for young wizards and witches, with each story followed by observations on Wizarding history, personal reminiscences, and information on the story's key elements by Hogwarts headmaster, Albus Dumbledore.\r\n\r\nWizard and the Hopping Pot --\r\nFountain of Fair Fortune --\r\nWarlock's hairy heart --\r\nBabbitty Rabbitty and her cackling stump --\r\nTale of the three brothers.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le Fiabe di Beda il Bardo J. K. Rowling",
+      "rating": 3.85,
+      "year": 2008,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Iliade",
+      "author": "Homer",
+      "description": "Set in the Trojan War, the ten-year siege of Ilium by a coalition of Greek states, it tells of the battles and events during the weeks of a quarrel between King Agamemnon and the warrior Achilles. - [Wikipedia][1]\r\n\r\n\r\n  [1]: https://en.wikipedia.org/wiki/Iliad",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Iliade Homer",
+      "rating": 3.86
+    },
+    {
+      "title": "Risveglio",
+      "author": "A.N. Roquelaure",
+      "description": "In the traditional folktale of \"Sleeping Beauty,\" the spell cast upon the lovely young princess and everyone in her castle can only be broken by the kiss of a Prince. It is an ancient story, one that originally emerged from and still deeply disturbs the mind's unconscious. In the first book of the trilogy, Anne Rice, writing as A.N. Roquelaure, retells the Beauty story and probes the unspoken implications of this lush, suggestive tale by exploring its undeniable connection to sexual desire. Here...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Risveglio A.N. Roquelaure",
+      "rating": 3.11,
+      "year": 2013,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Hansel e Gretel",
+      "author": "Rika Lesser",
+      "description": "A retelling of the adventures of a brother and sister left in the woods by their wicked stepmother.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "Hansel e Gretel Rika Lesser",
+      "rating": 3.8,
+      "year": 1812
+    }
+  ]
+}

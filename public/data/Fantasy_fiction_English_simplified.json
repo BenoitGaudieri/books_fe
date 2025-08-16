@@ -1,0 +1,130 @@
+{
+  "genre": "Fantasy fiction, English",
+  "total_books": 9,
+  "books": [
+    {
+      "title": "Harry Potter e la pietra filosofale",
+      "author": "J. K. Rowling",
+      "description": "Harry Potter has never been the star of a Quidditch team, scoring points while riding a broom far above the ground. He knows no spells, has never helped to hatch a dragon, and has never worn a cloak of invisibility.\n\nAll he knows is a miserable life with the Dursleys, his horrible aunt and uncle, and their abominable son, Dudley - a great big swollen spoiled bully. Harry's room is a tiny closet at the foot of the stairs, and he hasn't had a birthday party in eleven years.\n\nBut all that is about ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e la pietra filosofale J. K. Rowling",
+      "rating": 4.27,
+      "year": 1997,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Lo Hobbit",
+      "author": "J.R.R. Tolkien",
+      "description": "Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry or cellar. But his contentment is disturbed when the wizard Gandalf and a company of dwarves arrive on his doorstep one day to whisk him away on an adventure. They have launched a plot to raid the treasure hoard guarded by Smaug the Magnificent, a large and very dangerous dragon. Bilbo reluctantly joins their quest, unaware that on his journey to the Lonely Mountain he will encounte...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Lo Hobbit J.R.R. Tolkien",
+      "rating": 4.29,
+      "year": 2012
+    },
+    {
+      "title": "La compagnia dell'anello",
+      "author": "J.R.R. Tolkien",
+      "description": "In ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into the hands of Bilbo Baggins, as told in The Hobbit.\n\nIn a sleepy village in the Shire, young Frodo Baggins finds himself faced with an immense task, as his elderly cousin Bilbo en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La compagnia dell'anello J.R.R. Tolkien",
+      "rating": 4.39,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Le due torri",
+      "author": "J.R.R. Tolkien",
+      "description": "Frodo and the Companions of the Ring have been beset by danger during their quest to prevent the Ruling Ring from falling into the hands of the Dark Lord by destroying it in the Cracks of Doom. They have lost the wizard, Gandalf, in the battle with an evil spirit in the Mines of Moria; and at the Falls of Rauros, Boromir, seduced by the power of the Ring, tried to seize it by force. While Frodo and Sam made their escape the rest of the company were attacked by Orcs. Now they continue their journ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Le due torri J.R.R. Tolkien",
+      "rating": 4.45,
+      "year": 1954,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Il Signore degli Anelli",
+      "author": "J.R.R. Tolkien",
+      "description": "Originally published from 1954 through 1956, J.R.R. Tolkien's richly complex series ushered in a new age of epic adventure storytelling. A philologist and illustrator who took inspiration from his work, Tolkien invented the modern heroic quest novel from the ground up, creating not just a world, but a domain, not just a lexicon, but a language, that would spawn countless imitators and lead to the inception of the epic fantasy genre. Today, THE LORD OF THE RINGS is considered \"the most influentia...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Signore degli Anelli J.R.R. Tolkien",
+      "rating": 4.55,
+      "year": 1954,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Ritorno del Re",
+      "author": "J.R.R. Tolkien",
+      "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - t...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Ritorno del Re J.R.R. Tolkien",
+      "rating": 4.56,
+      "year": 1955,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il Silmarillion",
+      "author": "J.R.R. Tolkien",
+      "description": "A number-one New York Times bestseller when it was originally published, The Silmarillion is the core of J.R.R. Tolkien's imaginative writing, a work whose origins stretch back to a time long before The Hobbit.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Silmarillion J.R.R. Tolkien",
+      "rating": 3.93,
+      "year": 2013
+    },
+    {
+      "title": "Il principe Caspian",
+      "author": "C. S. Lewis",
+      "description": "Narnia . . . where animals talk . . . where trees walk . . . where a battle is about to begin.\n\nA prince denied his rightful throne gathers an army in a desperate attempt to rid his land of a false king. But in the end, it is a battle of honor between two men alone that will decide the fate of an entire world.\n\nPrince Caspian is the fourth book in C.S. Lewis’s The Chronicles of Narnia, a series that has become part of the canon of classic literature, drawing readers of all ages into a magical la...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il principe Caspian C. S. Lewis",
+      "rating": 3.71,
+      "year": 2012,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Harry Potter. La serie completa. Ediz. copertine De Lucchi",
+      "author": "J. K. Rowling",
+      "description": "J.K. Rowling's Harry Potter novels are now available in these spectacular new editions, with beautifully designed jackets by renowned woodcut artist Andrew Davidson. This stylish boxed set includes all seven novels and is perfect for Harry Potter novices and collectors alike. Contains (in reading order):Harry Potter and the Philosopher's Stone,Harry Potter and the Chamber of Secrets,Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire,Harry Potter and the Order of the Ph...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter. La serie completa. Ediz. copertine De Lucchi J. K. Rowling",
+      "rating": 4.54,
+      "year": 2021,
+      "series": "Libro 1 della serie"
+    }
+  ]
+}

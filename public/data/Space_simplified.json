@@ -1,0 +1,432 @@
+{
+  "genre": "Space",
+  "total_books": 31,
+  "books": [
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "description": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides--who would become known as Muad'Dib--and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.\nA stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune Frank Herbert",
+      "rating": 4.29,
+      "year": 1965,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "description": "Ryland Grace is the sole survivor on a desperate, last-chance mission – and if he fails, humanity and the earth itself will perish. Except that right now, he doesn’t know that. He can’t even remember his own name, let alone the nature of his assignment or how to complete it. All he knows is that he’s been asleep for a very, very long time. And he’s just been awakened to find himself millions of miles from home, with nothing but two corpses for company.\n\nHis crewmates dead, his memories fuzzily r...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Project Hail Mary Andy Weir",
+      "rating": 4.46,
+      "year": 2023
+    },
+    {
+      "title": "Guida galattica per gli autostoppisti",
+      "author": "Douglas Adams",
+      "description": "Seconds before Earth is demolished to make way for a galactic freeway, Arthur Dent is plucked off the planet by his friend Ford Prefect, a researcher for the revised edition of The Hitchhiker’s Guide to the Galaxy who, for the last fifteen years, has been posing as an out-of-work actor.\n\nTogether, this dynamic pair began a journey through space aided by a galaxyful of fellow travelers: Zaphod Beeblebrox—the two-headed, three-armed ex-hippie and totally out-to-lunch president of the galaxy; Trill...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Guida galattica per gli autostoppisti Douglas Adams",
+      "rating": 4.24,
+      "year": 1979,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Sopravvissuto: The Martian",
+      "author": "Andy Weir",
+      "description": "Six days ago, astronaut Mark Watney became one of the first people to walk on Mars.\r\n\r\nNow he's sure he'll be the first person to die there.\r\n\r\nAfter a dust storm nearly kills him and forces his crew to evacuate the planet while thinking him dead, Mark finds himself stranded on Mars' surface, completely alone. with no way to signal Earth that he's alive. And even if he could get word out, his supplies would be gone years before a rescue could arrive.\r\n\r\nChances are, though, Mark won't have time ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sopravvissuto: The Martian Andy Weir",
+      "rating": 4.43,
+      "year": 2011,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il problema dei tre corpi",
+      "author": "Cixin Liu",
+      "description": "The Three-Body Problem is the first novel in the groundbreaking, Hugo Award-winning series from China's most beloved science fiction author, Cixin Liu.\n\nSet against the backdrop of China's Cultural Revolution, a secret military project sends signals into space to establish contact with aliens. An alien civilization on the brink of destruction captures the signal and plans to invade Earth. Meanwhile, on Earth, different camps start forming, planning to either welcome the superior beings and help ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il problema dei tre corpi Cixin Liu",
+      "rating": 3.95,
+      "year": 2023,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Murderbot. I diari della macchina assassina",
+      "author": "Martha Wells",
+      "description": "In a corporate-dominated spacefaring future, planetary missions must be approved and supplied by the Company. Exploratory teams are accompanied by Company-supplied security androids, for their own safety.\n\nBut in a society where contracts are awarded to the lowest bidder, safety isn't a primary concern.\n\nOn a distant planet, a team of scientists are conducting surface tests, shadowed by their Company-supplied 'droid -- a self-aware SecUnit that has hacked its own governor module, and refers to i...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Murderbot. I diari della macchina assassina Martha Wells",
+      "rating": 4.07,
+      "year": 2019,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Messia di Dune",
+      "author": "Frank Herbert",
+      "description": "Dune Messiah continues the story of Paul Atreides, better known—and feared—as the man christened Muad’Dib. As Emperor of the known universe, he possesses more power than a single man was ever meant to wield. Worshipped as a religious icon by the fanatical Fremen, Paul faces the enmity of the political houses he displaced when he assumed the throne—and a conspiracy conducted within his own sphere of influence. And even as House Atreides begins to crumble around him from the machinations of his en...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Messia di Dune Frank Herbert",
+      "rating": 3.78,
+      "year": 1969,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Artemis. La prima città sulla luna",
+      "author": "Andy Weir",
+      "description": "Jasmine Bashara never signed up to be a hero. She just wanted to get rich. \n  \n Not crazy, eccentric-billionaire rich, like many of the visitors to her hometown of Artemis, humanity’s first and only lunar colony. Just rich enough to move out of her coffin-sized apartment and eat something better than flavored algae. Rich enough to pay off a debt she’s owed for a long time.\n  \n So when a chance at a huge score finally comes her way, Jazz can’t say no. Sure, it requires her to graduate from small-...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Artemis. La prima città sulla luna Andy Weir",
+      "rating": 3.62,
+      "year": 2017
+    },
+    {
+      "title": "La mano sinistra del buio",
+      "author": "Ursula K. Le Guin",
+      "description": "Ursula K. Le Guin’s groundbreaking work of science fiction—winner of the Hugo and Nebula Awards.\n\nA lone human ambassador is sent to the icebound planet of Winter, a world without sexual prejudice, where the inhabitants’ gender is fluid. His goal is to facilitate Winter’s inclusion in a growing intergalactic civilization. But to do so he must bridge the gulf between his own views and those of the strange, intriguing culture he encounters...\n\nEmbracing the aspects of psychology, society, and huma...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La mano sinistra del buio Ursula K. Le Guin",
+      "rating": 4.05,
+      "year": 2021,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Golden Son. Il segreto di Darrow",
+      "author": "Pierce Brown",
+      "description": "As a Red, Darrow grew up working the mines deep beneath the surface of Mars, enduring backbreaking labor while dreaming of the better future he was building for his descendants. But the Society he faithfully served was built on lies. Darrow’s kind have been betrayed and denied by their elitist masters, the Golds—and their only path to liberation is revolution. And so Darrow sacrifices himself in the name of the greater good for which Eo, his true love and inspiration, laid down her own life. He ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Golden Son. Il segreto di Darrow Pierce Brown",
+      "rating": 4.43,
+      "year": 2015,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Io, robot",
+      "author": "Isaac Asimov",
+      "description": "This classic science fiction masterwork by Isaac Asimov weaves stories about robots, humanity, and the deep questions of existence into a novel of shocking intelligence and heart. \n\n“A must-read for science-fiction buffs and literature enjoyers alike.”— The Guardian \nI, Robot , the first and most widely read book in Asimov’s Robot series, forever changed the world’s perception of artificial intelligence. Here are stories of robots gone mad, of mind-reading robots, and robots with a sense of humo...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Io, robot Isaac Asimov",
+      "rating": 4.05,
+      "year": 1950,
+      "series": "Libro 0 della serie"
+    },
+    {
+      "title": "Skyward",
+      "author": "Brandon Sanderson",
+      "description": "Now pilots are the heroes of what's left of the human race, and becoming one has always been Spensa's dream. Since she was a little girl, she has imagined soaring skyward and proving her bravery. But her fate is intertwined with that of her father's—a pilot himself who was killed years ago when he abruptly deserted his team, leaving Spensa the daughter of a coward, her chances of attending Flight School slim to none.\n\nNo one will let Spensa forget what her father did, yet fate works in mysteriou...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Skyward Brandon Sanderson",
+      "rating": 4.43,
+      "year": 2018,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "I figli di Dune",
+      "author": "Frank Herbert",
+      "description": "The science fiction masterpiece continues in the \"major event,\"( Los Angeles Times) Children of Dune. With millions of copies sold worldwide, Frank Herbert's Dune novels stand among the major achievements of the human imagination and one of the most significant sagas in the history of literary science fiction. The Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad'Dib, disappeared in the deserts of Arrakis. Like their father, they possess supernorma...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "I figli di Dune Frank Herbert",
+      "rating": 3.88,
+      "year": 1976,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "Il crollo della galassia centrale",
+      "author": "Isaac Asimov",
+      "description": "The Foundation has managed to preserve human culture and shorten the period of chaotic barbarism after the Galactic Empire began to decay. But the Foundation still faces great challenges in its struggle to survive.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il crollo della galassia centrale Isaac Asimov",
+      "rating": 4.03,
+      "year": 2023,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Guida Galattica Per Gli Autostoppisti: trilogia più che completa in cinque parti",
+      "author": "Douglas Adams",
+      "description": "In one complete volume, here are the five classic novels from Douglas Adams’s beloved Hitchhiker series.\n\nNow celebrating the pivotal 42nd anniversary of The Hitchhiker’s Guide to the Galaxy, soon to be a Hulu original series!\n\nThe Hitchhiker’s Guide to the Galaxy (Nominated as one of America’s best-loved novels by PBS’s The Great American Read)\nSeconds before the Earth is demolished for a galactic freeway, Arthur Dent is saved by Ford Prefect, a researcher for the revised Guide. Together they s...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Guida Galattica Per Gli Autostoppisti: trilogia più che completa in cinque parti Douglas Adams",
+      "rating": 4.41,
+      "year": 2019,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Solaris",
+      "author": "Stanisław Lem",
+      "description": "The cult-classic by Stanislaw Lem that spawned the movie is now available for your Kindle! Until now the only English edition was a 1970 version, which was translated from French and which Lem himself described as a \"poor translation.\" This wonderful new English translation (by Bill Johnston) of Lem's classic Solaris is a must-have for fans of Lem's classic novel.\r\n\r\nTelling of humanity's encounter with an alien intelligence on the planet Solaris, the 1961 novel is a cult classic, exploring the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Solaris Stanisław Lem",
+      "rating": 3.83,
+      "year": 2020
+    },
+    {
+      "title": "L'imperatore-Dio di Dune. Il ciclo di Dune., Vol. 4",
+      "author": "Frank Herbert",
+      "description": "Leto II, God Emperor of Dune, trades his humanity for immortality and desperately attempts to save humankind, in spite of a rising rebellion led by Siona who is unaware of her own destined role in preserving the future.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "L'imperatore-Dio di Dune. Il ciclo di Dune., Vol. 4 Frank Herbert",
+      "rating": 3.75,
+      "year": 1981,
+      "series": "Libro 4 della serie"
+    },
+    {
+      "title": "Starsight",
+      "author": "Brandon Sanderson",
+      "description": "All her life, Spensa's dreamed of becoming a pilot. Of proving she's a hero like her father. She made it to the sky, but the truths she learned about her father were crushing. The rumors of his cowardice are true—he deserted his flight during battle against the Krell. Worse, though, he turned against his team and attacked them.\n\nSpensa is sure that there's more to the story. And she's sure that whatever happened to her father in his starship could happen to her. When she made it outside the prot...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Starsight Brandon Sanderson",
+      "rating": 4.27,
+      "year": 2019,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Gli eretici di Dune. Il ciclo di Dune., Vol. 5",
+      "author": "Frank Herbert",
+      "description": "Book Five in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time Leto Atreides, the God Emperor of Dune, is dead. In the fifteen hundred years since his passing, the Empire has fallen into ruin. The great Scattering saw millions abandon the crumbling civilization and spread out beyond the reaches of known space. The planet Arrakis—now called Rakis—has reverted to its desert climate, and its great sandworms are dying. Now the Lost Ones are returning home in pursu...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Gli eretici di Dune. Il ciclo di Dune., Vol. 5 Frank Herbert",
+      "rating": 3.62,
+      "year": 1984,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Fondazione #1: Preludio alla Fondazione - Fondazione anno zero",
+      "author": "Isaac Asimov",
+      "description": "Foundation begins a new chapter in the story of man's future. As the Old Empire crumbles into barbarism throughout the million worlds of the galaxy, Hari Seldon and his band of psychologists must create a new entity, the Foundation-dedicated to art, science, and technology-as the beginning of a new empire.\n\nFoundation and Empire describes the mighty struggle for power amid the chaos of the stars in which man stands at the threshold of a new enlightened life which could easily be destroyed by the...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Fondazione #1: Preludio alla Fondazione - Fondazione anno zero Isaac Asimov",
+      "rating": 4.25,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "L'ordine del tempo",
+      "author": "Carlo Rovelli",
+      "description": "[L'ordine del tempo][1]\r\nISBD\tL' ordine del tempo / Carlo Rovelli. - Milano : Adelphi, 2017. - 207 p. : ill. ; 18 cm. - (Piccola biblioteca Adelphi ; 705). - [ISBN] 978-88-459-3192-5.\r\nLivello bibliografico\tMonografia\r\nTipo documento\tTesto a stampa\r\nCollezione\t\r\n· Piccola biblioteca Adelphi ; 705\r\nTitolo uniforme\t\r\n· L' ordine del tempo | Rovelli, Carlo <1956- >\r\nNomi\t\r\n· [Autore] Rovelli, Carlo <1956- >\r\nSoggetti\t\r\n· Fisica - Teorie\r\nClassificazione Dewey\t\r\n· 530.01 (23.) FISICA. Filosofia e te...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Science"
+      ],
+      "search_query": "L'ordine del tempo Carlo Rovelli",
+      "rating": 3.85,
+      "year": 2017
+    },
+    {
+      "title": "Sette brevi lezioni di fisica",
+      "author": "Carlo Rovelli",
+      "description": "'There's a book I've been carrying around like a small Bible, Seven Brief Lessons on Physics.' \n- Benedict Cumberbatch \n\nThese seven short lessons guide us, with simplicity and clarity, through the scientific revolution that shook physics in the twentieth century and still continues to shake us today. In this beautiful and mind-bending introduction to modern physics, Carlo Rovelli explains Einstein's theory of general relativity, quantum mechanics, black holes, the complex architecture of the un...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "History"
+      ],
+      "search_query": "Sette brevi lezioni di fisica Carlo Rovelli",
+      "rating": 3.84,
+      "year": 2014
+    },
+    {
+      "title": "Il Giorno di Colombo",
+      "author": "Craig Alanson",
+      "description": "We were fighting on the wrong side, of a war we couldn't win. And that was the good news. \n\nThe Ruhar hit us on Columbus Day. There we were, innocently drifting along the cosmos on our little blue marble, like the native Americans in 1492. Over the horizon come ships of a technologically advanced, aggressive culture, and BAM! There go the good old days, when humans only got killed by each other. So, Columbus Day. It fits. \n\nWhen the morning sky twinkled again, this time with Kristang starships j...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Giorno di Colombo Craig Alanson",
+      "rating": 4.07,
+      "year": 2022,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Dune: Il Graphic Novel, Volume 1",
+      "author": "Brian Herbert",
+      "description": "\"Dune, Frank Herbert's epic science-fiction masterpiece set in the far future amidst a sprawling feudal interstellar society, tells the story of Paul Atreides as he and his family accept control of the desert planet Arrakis. A stunning blend of adventure and mysticism, environmentalism, and politics, Dune is a powerful, fantastical tale that takes an unprecedented look into our universe, and is transformed by the graphic novel format. In the first volume of a three-book trilogy encompassing the ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune: Il Graphic Novel, Volume 1 Brian Herbert",
+      "rating": 3.91,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Sogni di robot",
+      "author": "Isaac Asimov",
+      "description": "This is a collection of short Asimov stories.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Sogni di robot Isaac Asimov",
+      "rating": 3.91,
+      "year": 1983,
+      "series": "Libro 0 della serie"
+    },
+    {
+      "title": "Tutte le cosmicomiche",
+      "author": "Italo Calvino",
+      "description": "xxiv, 401 p",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Tutte le cosmicomiche Italo Calvino",
+      "rating": 3.93,
+      "year": 1997
+    },
+    {
+      "title": "Omon Ra",
+      "author": "Victor Pelevin",
+      "description": "A satire about the Soviet space program finds Omon, who has dreamed of space flight all of his life, enrolled as a cosmonaut only to learn that his task will be piloting a supposedly unmanned lunar vehicle to the Moon and remaining there to die",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Omon Ra Victor Pelevin",
+      "rating": 3.85,
+      "year": 1999
+    },
+    {
+      "title": "I racconti di Dune",
+      "author": "Brian Herbert",
+      "description": "Including never-before-published chapters from Dune and Dune Messiah, original stories, and a new short novel by Brian Herbert and Kevin J. Anderson.\n\n Frank Herbert's Dune is widely known as the science fiction equivalent of The Lord of the Rings, and The Road to Dune is a companion work comparable to The Silmarillion, shedding light on and following the remarkable development of the bestselling science fiction novel of all time. \n\nHerein, the world's millions of Dune fans can now read---at lon...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "I racconti di Dune Brian Herbert",
+      "rating": 3.18,
+      "year": 2023,
+      "series": "Libro 13 della serie"
+    },
+    {
+      "title": "Dune: Il duca di Caladan",
+      "author": "Brian Herbert",
+      "description": "Leto Atreides, Duke of Caladan and father of the Muad'Dib. While all know of his fall and the rise of his son, little is known about the quiet ruler of Caladan and his partner Jessica. Or how a Duke of an inconsequential planet earned an emperor's favor, the ire of House Harkonnen, and set himself on a collision course with his own death. This is the story. Leto Atreides, Duke of Caladan and father of the Muad'Dib. While all know of his fall and the rise of his son, little is known about the qui...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune: Il duca di Caladan Brian Herbert",
+      "rating": 3.06,
+      "year": 2020,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Plant Revolution",
+      "author": "Stefano Mancuso",
+      "description": "Do plants have intelligence? Do they have memory? Are they better problem solvers than people? The Revolutionary Genius of Plants--a fascinating, paradigm-shifting work that upends everything you thought you knew about plants--makes a compelling scientific case that these and other astonishing ideas are all true. Plants make up eighty percent of the weight of all living things on earth, and yet it is easy to forget that these innocuous, beautiful organisms are responsible for not only the air th...",
+      "genres": [
+        "Science Fiction",
+        "Science",
+        "Space"
+      ],
+      "search_query": "Plant Revolution Stefano Mancuso",
+      "rating": 3.6,
+      "year": 2017
+    },
+    {
+      "title": "Pretty Guardian Sailor Moon, Vol. 2",
+      "author": "Naoko Takeuchi",
+      "description": "A new edition of the Sailor Moon manga, for a new generation of fans! Featuring an updated translation and high page count in a more affordable, portable edition, perfect to go wherever you or the legendary guardian in your life want to take it. Teenager Usagi is not the best athlete, she's never gotten good grades, and, well, she's a bit of a crybaby. But when she meets a talking cat, she begins a journey that will teach her she has a well of great strength just beneath the surface and the hear...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Pretty Guardian Sailor Moon, Vol. 2 Naoko Takeuchi",
+      "rating": 4.45,
+      "year": 2003,
+      "series": "Libro 2 della serie"
+    }
+  ]
+}

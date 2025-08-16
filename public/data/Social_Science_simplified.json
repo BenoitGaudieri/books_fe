@@ -1,0 +1,109 @@
+{
+  "genre": "social science",
+  "total_books": 8,
+  "books": [
+    {
+      "title": "Il dilemma dello sconosciuto: Perché è così difficile capire chi non conosciamo",
+      "author": "Malcolm Gladwell",
+      "description": "Malcolm Gladwell, host of the podcast Revisionist History and #1 bestselling author of The Tipping Point, Blink, Outliers, David and Goliath, and What the Dog Saw, offers a powerful examination of our interactions with strangers---and why they often go wrong. How did Fidel Castro fool the CIA for a generation? Why did Neville Chamberlain think he could trust Adolf Hitler? Why are campus sexual assaults on the rise? Do television sitcoms teach us something about the way we relate to each other th...",
+      "genres": [
+        "Fiction",
+        "Self-help",
+        "Business"
+      ],
+      "search_query": "Il dilemma dello sconosciuto: Perché è così difficile capire chi non conosciamo Malcolm Gladwell",
+      "rating": 3.77,
+      "year": 2019
+    },
+    {
+      "title": "L'ordine del tempo",
+      "author": "Carlo Rovelli",
+      "description": "[L'ordine del tempo][1]\r\nISBD\tL' ordine del tempo / Carlo Rovelli. - Milano : Adelphi, 2017. - 207 p. : ill. ; 18 cm. - (Piccola biblioteca Adelphi ; 705). - [ISBN] 978-88-459-3192-5.\r\nLivello bibliografico\tMonografia\r\nTipo documento\tTesto a stampa\r\nCollezione\t\r\n· Piccola biblioteca Adelphi ; 705\r\nTitolo uniforme\t\r\n· L' ordine del tempo | Rovelli, Carlo <1956- >\r\nNomi\t\r\n· [Autore] Rovelli, Carlo <1956- >\r\nSoggetti\t\r\n· Fisica - Teorie\r\nClassificazione Dewey\t\r\n· 530.01 (23.) FISICA. Filosofia e te...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Science"
+      ],
+      "search_query": "L'ordine del tempo Carlo Rovelli",
+      "rating": 3.85,
+      "year": 2017
+    },
+    {
+      "title": "Orientalismo",
+      "author": "Edward W. Said",
+      "description": "Orientalism is a 1978 book by Edward W. Said, in which the author discusses Orientalism, defined as the West's patronizing representations of \"The East\"—the societies and peoples who inhabit the places of Asia, North Africa, and the Middle East. According to Said, orientalism (the Western scholarship about the Eastern World) is inextricably tied to the imperialist societies who produced it, which makes much Orientalist work inherently political and servile to power.\r\n\r\nAccording to Said, in the ...",
+      "genres": [
+        "History",
+        "Science",
+        "Classics"
+      ],
+      "search_query": "Orientalismo Edward W. Said",
+      "rating": 4.26,
+      "year": 1978
+    },
+    {
+      "title": "La prigione della fede",
+      "author": "Lawrence Wright",
+      "description": "Examines the Church of Scientology; discusses the esoteric cosmology, the auditing process for determining an inductee's state of being, and the Bridge for Total Freedom; and details how the church pursues celebrities.",
+      "genres": [
+        "History",
+        "Religion",
+        "Science"
+      ],
+      "search_query": "La prigione della fede Lawrence Wright",
+      "rating": 3.96,
+      "year": 2015
+    },
+    {
+      "title": "Stato e rivoluzione preceduto da Critica del programma di Gotha di Karl Marx",
+      "author": "Vladimir Lenin",
+      "description": "Shortly before the Soviet revolution of 1917, Lenin wrote State and Revolution. Drawing on detailed quotes from Karl Marx and Friedrick Engels, he lays down a Marxist view of the state, describes how a working-class revolution will overthrow it, and goes further in showing how social democracy is not enough - even in democratic republics such as those enjoyed by many western countries today, the ruling class is still in control of society, and will never relinquish power. According to Lenin, a C...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Stato e rivoluzione preceduto da Critica del programma di Gotha di Karl Marx Vladimir Lenin",
+      "rating": 4.26
+    },
+    {
+      "title": "La vita quotidiana come rappresentazione",
+      "author": "Erving Goffman",
+      "description": "A notable contribution to our understanding of ourselves. This book explores the realm of human behavior in social situations and the way that we appear to others. Dr. Goffman uses the metaphor of theatrical performance as a framework. Each person in everyday social intercourse presents himself and his activity to others, attempts to guide and control the impressions they form of him, and employs certain techniques in order to sustain his performance, just as an actor presents a character to an ...",
+      "genres": [
+        "Self-help",
+        "Science",
+        "Classics"
+      ],
+      "search_query": "La vita quotidiana come rappresentazione Erving Goffman",
+      "rating": 4.12,
+      "year": 1997
+    },
+    {
+      "title": "Psicologia delle folle",
+      "author": "Gustave Le Bon",
+      "description": "\"Gustave LeBon's The Crowd is not only a classic, but one of the best-selling scientific books in social psychology and collective behavior ever written. Here, LeBon analyzes the nature of crowds and their role in political movements. He presents crowd behavior as a problem of science and power, a natural phenomenon with practical implications. Originally published in 1895, LeBon's book was the first to expand the scope of inquiry beyond criminal crowds to include all possible kinds of collectiv...",
+      "genres": [
+        "Psychology",
+        "Science",
+        "Classics"
+      ],
+      "search_query": "Psicologia delle folle Gustave Le Bon",
+      "rating": 3.83,
+      "year": 2021
+    },
+    {
+      "title": "Hansel e Gretel",
+      "author": "Rika Lesser",
+      "description": "A retelling of the adventures of a brother and sister left in the woods by their wicked stepmother.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "Hansel e Gretel Rika Lesser",
+      "rating": 3.8,
+      "year": 1812
+    }
+  ]
+}

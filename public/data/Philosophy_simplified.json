@@ -1,0 +1,453 @@
+{
+  "genre": "Philosophy",
+  "total_books": 34,
+  "books": [
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "description": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides--who would become known as Muad'Dib--and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.\nA stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Dune Frank Herbert",
+      "rating": 4.29,
+      "year": 1965,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Harry Potter e l'Ordine della Fenice",
+      "author": "J. K. Rowling",
+      "description": "The book that took the world by storm.... In his fifth year at Hogwart's, Harry faces challenges at every turn, from the dark threat of He-Who-Must-Not-Be- Named and the unreliability of the government of the magical world to the rise of Ron Weasley as the keeper of the Gryffindor Quidditch Team. Along the way he learns about the strength of his friends, the fierceness of his enemies, and the meaning of sacrifice.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Harry Potter e l'Ordine della Fenice J. K. Rowling",
+      "rating": 4.28,
+      "year": 2003,
+      "series": "Libro 5 della serie"
+    },
+    {
+      "title": "Il ritratto di Dorian Gray",
+      "author": "Oscar Wilde",
+      "description": "In this celebrated work Wilde forged a devastating portrait of the effects of evil and debauchery on a young aesthete in late-19th-century England. Combining elements of the Gothic horror novel and decadent French fiction, the book centers on a striking premise: As Dorian Gray sinks into a life of crime and gross sensuality, his body retains perfect youth and vigor while his recently painted portrait grows day by day into a hideous record of evil, which he must keep hidden from the world.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il ritratto di Dorian Gray Oscar Wilde",
+      "rating": 4.05,
+      "year": 1890
+    },
+    {
+      "title": "Lo straniero",
+      "author": "Albert Camus",
+      "description": "With the intrigue of a psychological thriller, The Stranger—Camus's masterpiece—gives us the story of an ordinary man unwittingly drawn into a senseless murder on an Algerian beach. With an Introduction by Peter Dunwoodie; translated by Matthew Ward. Behind the subterfuge, Camus explores what he termed \"the nakedness of man faced with the absurd\" and describes the condition of reckless alienation and spiritual exhaustion that characterized so much of twentieth-century life. “The Stranger is a st...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Lo straniero Albert Camus",
+      "rating": 3.93,
+      "year": 1942
+    },
+    {
+      "title": "Il Piccolo Principe",
+      "author": "Antoine de Saint-Exupéry",
+      "description": "A pilot crashes in the Sahara Desert and encounters a strange young boy who calls himself the Little Prince. The Little Prince has traveled there from his home on a lonely, distant asteroid with a single rose. The story that follows is a beautiful and at times heartbreaking meditation on human nature.\n\nThe Little Prince is one of the best-selling and most translated books of all time, universally cherished by children and adults alike, and Richard Howard's translation of the beloved classic beau...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Il Piccolo Principe Antoine de Saint-Exupéry",
+      "rating": 4.23,
+      "year": 1943
+    },
+    {
+      "title": "Colpa delle stelle",
+      "author": "John Green",
+      "description": "Despite the tumor-shrinking medical miracle that has bought her a few years, Hazel has never been anything but terminal, her final chapter inscribed upon diagnosis. But when a gorgeous plot twist named Augustus Waters suddenly appears at Cancer Kid Support Group, Hazel’s story is about to be completely rewritten.\r\n\r\nInsightful, bold, irreverent, and raw, The Fault in Our Stars is award-winning-author John Green’s most ambitious and heartbreaking work yet, brilliantly exploring the funny, thrilli...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Colpa delle stelle John Green",
+      "rating": 3.91,
+      "year": 2012
+    },
+    {
+      "title": "La sottile arte di fare quello che c***o ti pare.",
+      "author": "Mark Manson",
+      "description": "In this generation-defining self-help guide, a superstar blogger cuts through the crap to show us how to stop trying to be \"positive\" all the time so that we can truly become better, happier people.\n\nFor decades, we’ve been told that positive thinking is the key to a happy, rich life. \"F**k positivity,\" Mark Manson says. \"Let’s be honest, shit is f**ked and we have to live with it.\" In his wildly popular Internet blog, Manson doesn’t sugarcoat or equivocate. He tells it like it is—a dose of raw,...",
+      "genres": [
+        "Fiction",
+        "Self-help",
+        "Business"
+      ],
+      "search_query": "La sottile arte di fare quello che c***o ti pare. Mark Manson",
+      "rating": 3.58,
+      "year": 2017,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "description": "Described by William Faulkner as the best novel ever written and by Fyodor Dostoevsky as “flawless,” Anna Karenina tells of the doomed love affair between the sensuous and rebellious Anna and the dashing officer, Count Vronsky. Tragedy unfolds as Anna rejects her passionless marriage and thereby exposes herself to the hypocrisies of society. Set against a vast and richly textured canvas of nineteenth-century Russia, the novel's seven major characters create a dynamic imbalance, playing out the c...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Romance"
+      ],
+      "search_query": "Anna Karenina Leo Tolstoy",
+      "rating": 4.0,
+      "year": 1878
+    },
+    {
+      "title": "Come trattare gli altri e farseli amici nell'era digitale",
+      "author": "Dale Carnegie",
+      "description": "Simple and timeless tools for success and happiness For more than eighty years, millions of people from Warren Buffett to Oprah Winfrey have benefited from the remarkable wisdom of Dale Carnegie. Intended as a basic sales primer, How to Win Friends and Influence People quickly exploded into an overnight success—selling more than fifteen million copies worldwide and becoming one of the most influential books of all time. With an enduring grasp of human nature, Dale Carnegie’s How to Win Friends a...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Come trattare gli altri e farseli amici nell'era digitale Dale Carnegie",
+      "rating": 3.92,
+      "year": 2011
+    },
+    {
+      "title": "A se stesso: Pensieri",
+      "author": "Marcus Aurelius",
+      "description": "Written in Greek by an intellectual Roman emperor without any intention of publication, the Meditations of Marcus Aurelius  offer a wide range of fascinating spiritual reflections and exercises developed as the leader struggled to understand himself and make sense of the universe. Spanning from doubt and despair to conviction and exaltation, they cover such diverse topics as the question of virtue, human rationality, the nature of the gods and the values of leadership. But while the Meditations ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "A se stesso: Pensieri Marcus Aurelius",
+      "rating": 4.17
+    },
+    {
+      "title": "I figli di Dune",
+      "author": "Frank Herbert",
+      "description": "The science fiction masterpiece continues in the \"major event,\"( Los Angeles Times) Children of Dune. With millions of copies sold worldwide, Frank Herbert's Dune novels stand among the major achievements of the human imagination and one of the most significant sagas in the history of literary science fiction. The Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad'Dib, disappeared in the deserts of Arrakis. Like their father, they possess supernorma...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "I figli di Dune Frank Herbert",
+      "rating": 3.88,
+      "year": 1976,
+      "series": "Libro 3 della serie"
+    },
+    {
+      "title": "On the Road. Il \"rotolo\" del 1951",
+      "author": "Jack Kerouac",
+      "description": "Described as everything from a \"last gasp\" of romantic fiction to a founding text of the Beat Generation movement, this story amounts to a nonfiction novel (as critics were later to describe some works).  Unpublished writer buddies wander from coast to coast in search of whatever they find, eager for experience.  Kerouac's spokesman is Sal Paradise (himself) and real-life friend Neal Casady appears as Dean Moriarty.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "On the Road. Il \"rotolo\" del 1951 Jack Kerouac",
+      "rating": 3.38,
+      "year": 1957
+    },
+    {
+      "title": "La fabbrica di cioccolato",
+      "author": "Roald Dahl",
+      "description": "The gates of Mr. Willy Wonka's famous chocolate factory are opening at last! But only five lucky children will be allowed inside. And the winners are: Augustus Gloop, and enormously fat boy whose hobby is eating; Veruca Salt, a spoiled-rotten brat whose parents are wrapped around her little finger; Violet Beauregarde, a dim-witted gum-chewer with the fastest jaws around; \r\nMike Teavee, a toy pistol-toting gangster-in-training who is obsessed with television; and Charlie Bucket, Our Hero, a boy w...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "La fabbrica di cioccolato Roald Dahl",
+      "rating": 4.03,
+      "year": 1964,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Il Principe [The Prince]",
+      "author": "Niccolò Machiavelli",
+      "description": "Machiavelli, as the Father of Political Science, continues to be translated and read throughout the world. This latest edition contains many illustrations dealing with The Prince.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il Principe [The Prince] Niccolò Machiavelli",
+      "rating": 3.66,
+      "year": 2012
+    },
+    {
+      "title": "Il dilemma dello sconosciuto: Perché è così difficile capire chi non conosciamo",
+      "author": "Malcolm Gladwell",
+      "description": "Malcolm Gladwell, host of the podcast Revisionist History and #1 bestselling author of The Tipping Point, Blink, Outliers, David and Goliath, and What the Dog Saw, offers a powerful examination of our interactions with strangers---and why they often go wrong. How did Fidel Castro fool the CIA for a generation? Why did Neville Chamberlain think he could trust Adolf Hitler? Why are campus sexual assaults on the rise? Do television sitcoms teach us something about the way we relate to each other th...",
+      "genres": [
+        "Fiction",
+        "Self-help",
+        "Business"
+      ],
+      "search_query": "Il dilemma dello sconosciuto: Perché è così difficile capire chi non conosciamo Malcolm Gladwell",
+      "rating": 3.77,
+      "year": 2019
+    },
+    {
+      "title": "Il mito di Sisifo",
+      "author": "Albert Camus",
+      "description": "NOBEL PRIZE WINNER • An internationally acclaimed author delivers one of the most influential works of the twentieth century, showing a way out of despair and reaffirming the value of existence. Influenced by works such as Don Juan and the novels of Kafka, these essays begin with a meditation on suicide—the question of living or not living in a universe devoid of order or meaning. With lyric eloquence, Albert Camus brilliantly presents a crucial exposition of existentialist thought.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Il mito di Sisifo Albert Camus",
+      "rating": 4.1,
+      "year": 1942
+    },
+    {
+      "title": "Il coraggio di non piacere",
+      "author": "Ichiro Kishimi",
+      "description": "The Japanese phenomenon that teaches us the simple yet profound lessons required to liberate our real selves and find lasting happiness. The Courage to be Disliked shows you how to unlock the power within yourself to become your best and truest self, change your future and find lasting happiness. Using the theories of Alfred Adler, one of the three giants of 19th century psychology alongside Freud and Jung, the authors explain how we are all free to determine our own future free of the shackles ...",
+      "genres": [
+        "Fiction",
+        "Self-help",
+        "Philosophy"
+      ],
+      "search_query": "Il coraggio di non piacere Ichiro Kishimi",
+      "rating": 3.81,
+      "year": 2019
+    },
+    {
+      "title": "Il libro del Tao",
+      "author": "Lao Tzu",
+      "description": "In what may be the most faithful translation of the Tao Te Ching, the translators have captured the terse, enigmatic beauty of the original masterpiece without embellishing it with personal interpretation or bogging it down with explanatory notes. By stepping out of the way and letting the original text speak for itself, they deliver a powerfully direct experience of the Tao Te Ching that is a joy to come back to again and again. And for the first time in any translation of the Tao Te Ching, now...",
+      "genres": [
+        "Philosophy",
+        "Religion",
+        "Classics"
+      ],
+      "search_query": "Il libro del Tao Lao Tzu",
+      "rating": 4.09,
+      "year": 2011
+    },
+    {
+      "title": "Greenlights: L'arte di correre in discesa",
+      "author": "Matthew McConaughey",
+      "description": "From the Academy Award®-winning actor, an unconventional memoir filled with raucous stories, outlaw wisdom, and lessons learned the hard way about living with greater satisfaction.\n\nI've been in this life for fifty years, been trying to work out its riddle for forty-two, and been keeping diaries of clues to that riddle for the last thirty-five. Notes about successes and failures, joys and sorrows, things that made me marvel, and things that made me laugh out loud. How to be fair. How to have les...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Greenlights: L'arte di correre in discesa Matthew McConaughey",
+      "rating": 4.19,
+      "year": 2020
+    },
+    {
+      "title": "La caduta",
+      "author": "Albert Camus",
+      "description": "Jean-Baptiste Clamence is a soul in turmoil. Over several drunken nights in an Amsterdam bar, he regales a chance acquaintance with his story. From this successful former lawyer and seemingly model citizen a compelling, self-loathing catalogue of guilt, hypocrisy and alienation pours forth.\n\nThe Fall (French: La Chute) is a philosophical novel by Albert Camus. First published in 1956, it is his last complete work of fiction. The Fall explores themes of innocence, imprisonment, non-existence, and...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "La caduta Albert Camus",
+      "rating": 3.92,
+      "year": 1956
+    },
+    {
+      "title": "Foglie d'erba",
+      "author": "Walt Whitman",
+      "description": "**Leaves of Grass** is a poetry collection by American poet Walt Whitman. First published in 1855, Whitman spent most of his professional life writing and rewriting *Leaves of Grass*, revising it multiple times until his death. There have been held to be either six or nine individual editions of Leaves of Grass, the count varying depending on how they are distinguished.[2] This resulted in vastly different editions over four decades—the first edition being a small book of twelve poems, and the l...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Foglie d'erba Walt Whitman",
+      "rating": 4.02,
+      "year": 2002
+    },
+    {
+      "title": "Uomini senza donne",
+      "author": "Haruki Murakami",
+      "description": "NATIONAL BESTSELLER • Including the story \"Drive My Car”—now an Academy Award–nominated film—this collection from the internationally acclaimed author \"examines what happens to characters without important women in their lives; it'll move you and confuse you and sometimes leave you with more questions than answers\" (Barack Obama). Across seven tales, Haruki Murakami brings his powers of observation to bear on the lives of men who, in their own ways, find themselves alone. Here are lovesick docto...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "search_query": "Uomini senza donne Haruki Murakami",
+      "rating": 3.72,
+      "year": 2015
+    },
+    {
+      "title": "Quattro amiche e un paio di jeans",
+      "author": "Ann Brashares",
+      "description": "Four best girlfriends spend the biggest summer of their lives enchanted by a magical pair of pants.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Quattro amiche e un paio di jeans Ann Brashares",
+      "rating": 3.65,
+      "year": 2002,
+      "series": "Libro 1 della serie"
+    },
+    {
+      "title": "Siamo fottuti - Ma forse c'è ancora una speranza",
+      "author": "Mark Manson",
+      "description": "Ever wonder why greater connectivity seems to make everyone just hate each other more? Ever wonder why the news always seems so depressing? Ever wonder why people are seemingly becoming more anxious and miserable despite life getting easier?\n\nWell, buckle up bitches, Uncle Mark is taking you for another ride. Just like The Subtle Art of Not Giving a F*ck questioned our conventional wisdom on what makes us happy, Everything Is F*cked: A Book About Hope questions our assumptions on what makes life...",
+      "genres": [
+        "Self-help",
+        "Philosophy",
+        "Psychology"
+      ],
+      "search_query": "Siamo fottuti - Ma forse c'è ancora una speranza Mark Manson",
+      "rating": 3.65,
+      "year": 2019,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Come godersi la vita e lavorare meglio",
+      "author": "Dale Carnegie",
+      "description": "Stop worrying and take the steps to a happier, more fulfilling life! Through Dale Carnegie’s six-million-copy bestseller recently revised, millions of people have been helped to overcome the worry habit. Dale Carnegie offers a set of practical formulas you can put to work today. In our fast-paced world—formulas that will last a lifetime! Discover how to: -Eliminate fifty percent of business worries immediately -Reduce financial worries -Avoid fatigue -Add one hour a day to your waking life -Find...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Come godersi la vita e lavorare meglio Dale Carnegie",
+      "rating": 4.07,
+      "year": 2015
+    },
+    {
+      "title": "Ci vogliono le palle per essere una donna",
+      "author": "Caitlin Moran",
+      "description": "Though they have the vote and the Pill and haven't been burned as witches since 1727, life isn't exactly a stroll down the catwalk for modern women. They are beset by uncertainties and questions: Why are they supposed to get Brazilians? Why do bras hurt? Why the incessant talk about babies? And do men secretly hate them?\r\n\r\nCaitlin Moran interweaves provocative observations on women's lives with laugh-out-loud funny scenes from her own, from the riot of adolescence to her development as a writer...",
+      "genres": [
+        "Biography",
+        "Philosophy",
+        "Science"
+      ],
+      "search_query": "Ci vogliono le palle per essere una donna Caitlin Moran",
+      "rating": 3.62,
+      "year": 2011
+    },
+    {
+      "title": "L'uomo in rivolta",
+      "author": "Albert Camus",
+      "description": "By one of the most profoundly influential thinkers of our century, The Rebel is a classic essay on revolution. For Albert Camus, the urge to revolt is one of the \"essential dimensions\" of human nature, manifested in man's timeless Promethean struggle against the conditions of his existence, as well as the popular uprisings against established orders throughout history. And yet, with an eye toward the French Revolution and its regicides and deicides, he shows how inevitably the course of revoluti...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "L'uomo in rivolta Albert Camus",
+      "rating": 4.03,
+      "year": 2011
+    },
+    {
+      "title": "Stato e rivoluzione preceduto da Critica del programma di Gotha di Karl Marx",
+      "author": "Vladimir Lenin",
+      "description": "Shortly before the Soviet revolution of 1917, Lenin wrote State and Revolution. Drawing on detailed quotes from Karl Marx and Friedrick Engels, he lays down a Marxist view of the state, describes how a working-class revolution will overthrow it, and goes further in showing how social democracy is not enough - even in democratic republics such as those enjoyed by many western countries today, the ruling class is still in control of society, and will never relinquish power. According to Lenin, a C...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Stato e rivoluzione preceduto da Critica del programma di Gotha di Karl Marx Vladimir Lenin",
+      "rating": 4.26
+    },
+    {
+      "title": "In solitario",
+      "author": "Roald Dahl",
+      "description": "Roald Dahl tells the story of his adventures as an adult, first in Africa, then learning to be a wartime fighter pilot.",
+      "genres": [
+        "Fantasy",
+        "Young Adult",
+        "Adventure"
+      ],
+      "search_query": "In solitario Roald Dahl",
+      "rating": 4.06,
+      "year": 1986,
+      "series": "Libro 2 della serie"
+    },
+    {
+      "title": "Fondazione della metafisica dei costumi",
+      "author": "Immanuel Kant",
+      "description": "Groundwork of the Metaphysics of Morals is the first of Immanuel Kant's mature works on moral philosophy and remains one of the most influential in the field. Kant conceives his investigation as a work of foundational ethics—one that clears the ground for future research by explaining the core concepts and principles of moral theory and showing that they are normative for rational agents.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "Fondazione della metafisica dei costumi Immanuel Kant",
+      "rating": 3.83
+    },
+    {
+      "title": "Manuale di pulizie di un monaco buddhista",
+      "author": "Shoukei Matsumoto",
+      "description": "Cleanliness is next to enlightenment. In this Japanese bestseller a Buddhist monk explains the traditional cleaning techniques that will help cleanse not only your house - but your soul. 'We remove dust to sweep away our worldly desires. We scrub dirt to free ourselves of attachments. We live simply and take time to contemplate the self, mindfully living each moment. It's not just monks that need to live this way. Everyone in today's busy world today needs it. The Zen sect of Buddhism is renowne...",
+      "genres": [
+        "Philosophy",
+        "Religion",
+        "House & Home"
+      ],
+      "search_query": "Manuale di pulizie di un monaco buddhista Shoukei Matsumoto",
+      "rating": 3.47,
+      "year": 2013
+    },
+    {
+      "title": "La tua seconda vita comincia quando capisci di averne una sola",
+      "author": "Raphaëlle Giordano",
+      "description": "THE #1 FRENCH BESTSELLER MORE THAN 3 MILLION COPIES SOLD WORLDWIDE The feel-good #1 bestselling French novel about a woman whose mission to cure her \"routine-itis\" leads her to lasting joy and true fulfillment, for fans of The Alchemist and Hector and the Search for Happiness. At thirty-eight and a quarter years old, Paris native Camille has everything she needs to be happy, or so it seems: a good job, a loving husband, a wonderful son. Why then does she feel as if happiness has slipped through ...",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "La tua seconda vita comincia quando capisci di averne una sola Raphaëlle Giordano",
+      "rating": 3.44,
+      "year": 2015
+    },
+    {
+      "title": "Novacene: L'età dell'iperintelligenza",
+      "author": "James E. Lovelock",
+      "description": "The originator of the Gaia theory offers the vision of a future epoch in which humans and artificial intelligence together will help the Earth survive.",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Philosophy"
+      ],
+      "search_query": "Novacene: L'età dell'iperintelligenza James E. Lovelock",
+      "rating": 2.67,
+      "year": 2019
+    },
+    {
+      "title": "L'arte della guerra",
+      "author": "Sun Tzu",
+      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu",
+      "genres": [
+        "Fiction",
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "search_query": "L'arte della guerra Sun Tzu",
+      "rating": 3.88,
+      "year": 2024
+    }
+  ]
+}
