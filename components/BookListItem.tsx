@@ -45,25 +45,25 @@ export function BookListItem({ book, onClick }: BookListItemProps) {
 
 	return (
 		<div
-			className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg hover:shadow-md transition-shadow duration-200 cursor-pointer p-4"
+			className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg hover:shadow-md transition-shadow duration-200 cursor-pointer p-3 lg:p-4"
 			onClick={onClick}
 		>
-			<div className="flex items-start space-x-4">
+			<div className="flex items-start space-x-3 lg:space-x-4">
 				{/* Book Icon */}
 				<div className="flex-shrink-0">
-					<div className="w-16 h-20 bg-gradient-to-br from-blue-500 to-purple-600 rounded-md flex items-center justify-center">
-						<BookOpen className="w-8 h-8 text-white" />
+					<div className="w-12 h-16 lg:w-16 lg:h-20 bg-gradient-to-br from-blue-500 to-purple-600 rounded-md flex items-center justify-center">
+						<BookOpen className="w-6 h-6 lg:w-8 lg:h-8 text-white" />
 					</div>
 				</div>
 
 				{/* Book Info */}
 				<div className="flex-1 min-w-0">
-					<div className="flex items-start justify-between">
-						<div className="flex-1 min-w-0 mr-4">
-							<h3 className="text-lg font-semibold text-gray-900 dark:text-white line-clamp-2 mb-1">
+					<div className="flex flex-col lg:flex-row lg:items-start lg:justify-between">
+						<div className="flex-1 min-w-0 lg:mr-4">
+							<h3 className="text-base lg:text-lg font-semibold text-gray-900 dark:text-white line-clamp-2 mb-1">
 								{book.title}
 							</h3>
-							<p className="text-gray-600 dark:text-gray-400 mb-2">
+							<p className="text-sm lg:text-base text-gray-600 dark:text-gray-400 mb-2">
 								di{" "}
 								<span className="font-medium">
 									{book.author}
@@ -72,14 +72,14 @@ export function BookListItem({ book, onClick }: BookListItemProps) {
 
 							{/* Series info if available */}
 							{book.series && (
-								<p className="text-sm text-gray-500 dark:text-gray-500 mb-2">
+								<p className="text-xs lg:text-sm text-gray-500 dark:text-gray-500 mb-2">
 									Serie: {book.series}
 								</p>
 							)}
 						</div>
 
 						{/* Rating and Year */}
-						<div className="flex flex-col items-end space-y-2 flex-shrink-0">
+						<div className="flex flex-row lg:flex-col items-start lg:items-end space-x-4 lg:space-x-0 lg:space-y-2 flex-shrink-0 mt-2 lg:mt-0">
 							<div className="flex items-center space-x-1">
 								{renderStars(book.rating)}
 								<span className="text-sm font-medium text-gray-700 dark:text-gray-300 ml-1">
@@ -98,22 +98,26 @@ export function BookListItem({ book, onClick }: BookListItemProps) {
 
 					{/* Genres */}
 					{book.genres && book.genres.length > 0 && (
-						<div className="mt-3">
-							<div className="flex items-center space-x-2 flex-wrap gap-1">
-								<Tag className="w-4 h-4 text-gray-400 flex-shrink-0" />
-								{book.genres.slice(0, 4).map((genre, index) => (
-									<span
-										key={index}
-										className="inline-block bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-full text-xs"
-									>
-										{genre}
-									</span>
-								))}
-								{book.genres.length > 4 && (
-									<span className="text-xs text-gray-500 dark:text-gray-400">
-										+{book.genres.length - 4} altri
-									</span>
-								)}
+						<div className="mt-2 lg:mt-3">
+							<div className="flex items-start lg:items-center space-x-2 flex-wrap gap-1">
+								<Tag className="w-3 h-3 lg:w-4 lg:h-4 text-gray-400 flex-shrink-0 mt-1 lg:mt-0" />
+								<div className="flex flex-wrap gap-1">
+									{book.genres
+										.slice(0, 3)
+										.map((genre, index) => (
+											<span
+												key={index}
+												className="inline-block bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 px-2 py-1 rounded-full text-xs"
+											>
+												{genre}
+											</span>
+										))}
+									{book.genres.length > 3 && (
+										<span className="text-xs text-gray-500 dark:text-gray-400 px-2 py-1">
+											+{book.genres.length - 3} altri
+										</span>
+									)}
+								</div>
 							</div>
 						</div>
 					)}
