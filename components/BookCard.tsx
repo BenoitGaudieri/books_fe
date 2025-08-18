@@ -20,9 +20,9 @@ export function BookCard({ book, onClick }: BookCardProps) {
 					<p className="text-gray-600 dark:text-gray-400 text-sm mb-2">
 						by {book.author}
 					</p>
-					<p className="text-gray-700 dark:text-gray-300 text-sm line-clamp-3 mb-3">
+					{/* <p className="text-gray-700 dark:text-gray-300 text-sm line-clamp-3 mb-3">
 						{book.description}
-					</p>
+					</p> */}
 				</div>
 
 				<div className="space-y-2">

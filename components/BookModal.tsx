@@ -94,14 +94,14 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 
 					<div>
 						<div className="flex items-center space-x-1 mb-2">
-							<BookOpen className="w-4 h-4 text-gray-600 dark:text-gray-400" />
-							<p className="text-gray-600 dark:text-gray-400 font-medium">
+							{/* <BookOpen className="w-4 h-4 text-gray-600 dark:text-gray-400" /> */}
+							{/* <p className="text-gray-600 dark:text-gray-400 font-medium">
 								Descrizione
-							</p>
+							</p> */}
 						</div>
-						<p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+						{/* <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
 							{book.description}
-						</p>
+						</p> */}
 					</div>
 
 					<div className="pt-4 border-t border-gray-200 dark:border-gray-700">
