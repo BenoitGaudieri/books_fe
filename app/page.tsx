@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Book } from "@/models/Book";
 import { useBooksData, useFilteredBooks } from "@/hooks/useBooksData";
-import { BookCard } from "@/components/BookCard";
+import { BookListItem } from "@/components/BookListItem";
 import { BookModal } from "@/components/BookModal";
 import { SearchBar } from "@/components/SearchBar";
 import { Filters, FilterState } from "@/components/Filters";
@@ -35,8 +35,7 @@ export default function Home() {
 	});
 	const [selectedBook, setSelectedBook] = useState<Book | null>(null);
 	const [currentPage, setCurrentPage] = useState(1);
-	const [isFiltersOpen, setIsFiltersOpen] = useState(false);
-	const booksPerPage = 24;
+	const booksPerPage = 20;
 	const filteredBooks = useFilteredBooks(allBooks, searchQuery, filters);
 
 	const totalPages = Math.ceil(filteredBooks.length / booksPerPage);
@@ -88,25 +87,21 @@ export default function Home() {
 	}
 
 	return (
-		<div className="min-h-screen bg-gray-50 dark:bg-gray-900">
-			{/* Filters Panel */}
-			<Filters
-				genres={allGenres.filter((genre): genre is string =>
-					Boolean(genre)
-				)}
-				authors={allAuthors}
-				onFilterChange={handleFilterChange}
-				isOpen={isFiltersOpen}
-				onClose={() => setIsFiltersOpen(false)}
-			/>
+		<div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex">
+			{/* Fixed Filters Panel */}
+			<div className="w-80 h-screen fixed left-0 top-0 bg-white dark:bg-gray-800 shadow-xl overflow-hidden border-r border-gray-200 dark:border-gray-700">
+				<Filters
+					genres={allGenres.filter((genre): genre is string =>
+						Boolean(genre)
+					)}
+					authors={allAuthors}
+					onFilterChange={handleFilterChange}
+				/>
+			</div>
 
 			{/* Main Content */}
-			<div
-				className={`transition-all duration-300 ease-in-out ${
-					isFiltersOpen ? "ml-80" : "ml-0"
-				}`}
-			>
-				<div className="container mx-auto px-4 py-8">
+			<div className="flex-1 ml-80">
+				<div className="container mx-auto px-6 py-8">
 					{/* Header */}
 					<div className="mb-8">
 						<h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-2">
@@ -146,38 +141,9 @@ export default function Home() {
 
 					{activeTab === "explore" && (
 						<div className="space-y-6">
-							{/* Search and Filter Button */}
-							<div className="flex gap-4">
-								<div className="flex-1">
-									<SearchBar onSearch={handleSearch} />
-								</div>
-								<button
-									onClick={() => setIsFiltersOpen(true)}
-									className={`px-4 py-3 rounded-lg border transition-colors flex items-center space-x-2 ${
-										filters.selectedGenres.length > 0 ||
-										filters.selectedAuthors.length > 0 ||
-										filters.minRating > 0 ||
-										filters.maxRating < 5 ||
-										filters.yearRange[0] !== null ||
-										filters.yearRange[1] !== null
-											? "bg-blue-50 dark:bg-blue-900 border-blue-200 dark:border-blue-700 text-blue-700 dark:text-blue-300"
-											: "bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700"
-									}`}
-								>
-									<Filter className="w-5 h-5" />
-									<span>Filtri</span>
-									{(filters.selectedGenres.length > 0 ||
-										filters.selectedAuthors.length > 0 ||
-										filters.minRating > 0 ||
-										filters.maxRating < 5 ||
-										filters.yearRange[0] !== null ||
-										filters.yearRange[1] !== null) && (
-										<span className="bg-blue-100 dark:bg-blue-800 text-blue-800 dark:text-blue-200 px-2 py-1 rounded-full text-xs">
-											{filters.selectedGenres.length +
-												filters.selectedAuthors.length}
-										</span>
-									)}
-								</button>
+							{/* Search Bar */}
+							<div className="mb-6">
+								<SearchBar onSearch={handleSearch} />
 							</div>
 
 							{/* Active Filters Preview */}
@@ -257,11 +223,11 @@ export default function Home() {
 								)}
 							</div>
 
-							{/* Books Grid */}
+							{/* Books List */}
 							{currentBooks.length > 0 ? (
-								<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+								<div className="space-y-4">
 									{currentBooks.map((book, index) => (
-										<BookCard
+										<BookListItem
 											key={`${book.title}-${book.author}-${index}`}
 											book={book}
 											onClick={() =>
@@ -405,9 +371,9 @@ export default function Home() {
 								<h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">
 									Top 20 Libri Più Votati
 								</h3>
-								<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+								<div className="space-y-3">
 									{topRatedBooks.map((book, index) => (
-										<BookCard
+										<BookListItem
 											key={`top-${book.title}-${book.author}-${index}`}
 											book={book}
 											onClick={() =>
