@@ -11,11 +11,25 @@ import { BarChart, BookOpen, Search, Filter } from "lucide-react";
 import LoadingSpinner from "@/components/LoadingSpinner";
 import ErrorMessage from "@/components/ErrorMessage";
 import StatsComponent from "@/components/StatsComponent";
+import TabSelector, { TabOption } from "@/components/TabSelector";
+
+const tabs: TabOption[] = [
+	{
+		id: "explore",
+		label: "Esplora",
+		icon: <Search className="w-4 h-4" />,
+	},
+	{
+		id: "stats",
+		label: "Statistiche",
+		icon: <BarChart className="w-4 h-4" />,
+	},
+];
 
 export default function Home() {
 	const { allBooks, loading, error, allGenres, allAuthors } = useBooksData();
 
-	const [activeTab, setActiveTab] = useState<"explore" | "stats">("explore");
+	const [activeTab, setActiveTab] = useState("explore");
 	const [searchQuery, setSearchQuery] = useState("");
 	const [filters, setFilters] = useState<FilterState>({
 		selectedGenres: [],
@@ -136,34 +150,11 @@ export default function Home() {
 					</div>
 
 					{/* Tabs */}
-					<div className="flex space-x-1 mb-6 lg:mb-8 bg-gray-200 dark:bg-gray-800 p-1 rounded-lg w-full lg:w-fit overflow-hidden">
-						<button
-							onClick={() => setActiveTab("explore")}
-							className={`flex items-center justify-center space-x-2 px-3 lg:px-4 py-2 rounded-md transition-colors flex-1 lg:flex-none ${
-								activeTab === "explore"
-									? "bg-white dark:bg-gray-700 text-gray-900 dark:text-white shadow-sm"
-									: "text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
-							}`}
-						>
-							<Search className="w-4 h-4" />
-							<span className="text-sm lg:text-base">
-								Esplora
-							</span>
-						</button>
-						<button
-							onClick={() => setActiveTab("stats")}
-							className={`flex items-center justify-center space-x-2 px-3 lg:px-4 py-2 rounded-md transition-colors flex-1 lg:flex-none ${
-								activeTab === "stats"
-									? "bg-white dark:bg-gray-700 text-gray-900 dark:text-white shadow-sm"
-									: "text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
-							}`}
-						>
-							<BarChart className="w-4 h-4" />
-							<span className="text-sm lg:text-base">
-								Statistiche
-							</span>
-						</button>
-					</div>
+					<TabSelector
+						tabs={tabs}
+						activeTab={activeTab}
+						onTabChange={setActiveTab}
+					/>
 
 					{activeTab === "explore" && (
 						<div className="space-y-6">
