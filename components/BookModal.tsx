@@ -1,5 +1,14 @@
+import { useState, useEffect } from "react";
 import { Book } from "@/models/Book";
-import { X, Star, Calendar, Tag, BookOpen } from "lucide-react";
+import {
+	X,
+	Star,
+	Calendar,
+	Tag,
+	BookOpen,
+	Sparkles,
+	Loader2,
+} from "lucide-react";
 
 interface BookModalProps {
 	book: Book | null;
@@ -8,7 +17,64 @@ interface BookModalProps {
 }
 
 export function BookModal({ book, isOpen, onClose }: BookModalProps) {
+	const [summary, setSummary] = useState<string>("");
+	const [isLoadingSummary, setIsLoadingSummary] = useState(false);
+	const [summaryError, setSummaryError] = useState<string>("");
+
+	// Reset dello stato quando cambia il libro o si chiude la modale
+	useEffect(() => {
+		if (!isOpen || !book) {
+			setSummary("");
+			setIsLoadingSummary(false);
+			setSummaryError("");
+		}
+	}, [book?.title, book?.author, isOpen]); // Reset quando cambia libro o modale
+
 	if (!isOpen || !book) return null;
+
+	const generateSummary = async () => {
+		if (!book.search_query) {
+			setSummaryError("Query di ricerca non disponibile");
+			return;
+		}
+
+		setIsLoadingSummary(true);
+		setSummaryError("");
+		setSummary("");
+
+		try {
+			const response = await fetch("/api/book-summary", {
+				method: "POST",
+				headers: {
+					"Content-Type": "application/json",
+				},
+				body: JSON.stringify({
+					searchQuery: book.search_query,
+					bookTitle: book.title,
+					author: book.author,
+				}),
+			});
+
+			const data = await response.json();
+
+			if (!response.ok) {
+				throw new Error(
+					data.error || "Errore nella generazione del riassunto"
+				);
+			}
+
+			setSummary(data.summary);
+		} catch (error) {
+			console.error("Error generating summary:", error);
+			setSummaryError(
+				error instanceof Error
+					? error.message
+					: "Errore nella generazione del riassunto"
+			);
+		} finally {
+			setIsLoadingSummary(false);
+		}
+	};
 
 	return (
 		<div className="fixed inset-0 bg-[#0000005b] flex items-center justify-center p-4 z-50">
@@ -33,7 +99,6 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 								{book.rating}
 							</span>
 						</div>
-
 						{book.year && (
 							<div className="flex items-center space-x-1 text-gray-600 dark:text-gray-400">
 								<Calendar className="w-5 h-5" />
@@ -92,16 +157,66 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 						</div>
 					</div>
 
-					<div>
-						<div className="flex items-center space-x-1 mb-2">
-							{/* <BookOpen className="w-4 h-4 text-gray-600 dark:text-gray-400" /> */}
-							{/* <p className="text-gray-600 dark:text-gray-400 font-medium">
-								Descrizione
-							</p> */}
+					{/* Sezione Riassunto AI */}
+					<div className="border-t border-gray-200 dark:border-gray-700 pt-4">
+						<div className="flex items-center justify-between mb-3">
+							<div className="flex items-center space-x-2">
+								<BookOpen className="w-5 h-5 text-gray-600 dark:text-gray-400" />
+								<p className="text-gray-600 dark:text-gray-400 font-medium">
+									Riassunto AI
+								</p>
+							</div>
+
+							{!summary && !isLoadingSummary && (
+								<button
+									onClick={generateSummary}
+									className="flex items-center space-x-2 px-4 py-2 bg-gray-800 text-white rounded-lg hover:bg-gray-900 transition-colors text-sm"
+								>
+									<Sparkles className="w-4 h-4" />
+									<span>Genera Riassunto</span>
+								</button>
+							)}
 						</div>
-						{/* <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-							{book.description}
-						</p> */}
+
+						{isLoadingSummary && (
+							<div className="flex items-center justify-center py-8">
+								<Loader2 className="w-6 h-6 animate-spin text-gray-600 dark:text-gray-400 mr-2" />
+								<span className="text-gray-600 dark:text-gray-400">
+									Generando riassunto...
+								</span>
+							</div>
+						)}
+
+						{summaryError && (
+							<div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg p-4">
+								<p className="text-red-700 dark:text-red-400 text-sm">
+									{summaryError}
+								</p>
+								<button
+									onClick={generateSummary}
+									className="mt-2 text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 text-sm underline"
+								>
+									Riprova
+								</button>
+							</div>
+						)}
+
+						{summary && (
+							<div className="bg-gray-50 dark:bg-gray-700/50 rounded-lg p-4">
+								<p className="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-wrap">
+									{summary}
+								</p>
+								<button
+									onClick={() => {
+										setSummary("");
+										setSummaryError("");
+									}}
+									className="mt-3 text-gray-600 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 text-sm underline"
+								>
+									Nascondi riassunto
+								</button>
+							</div>
+						)}
 					</div>
 
 					<div className="pt-4 border-t border-gray-200 dark:border-gray-700">
