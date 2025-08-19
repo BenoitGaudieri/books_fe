@@ -7,24 +7,13 @@ import { BookListItem } from "@/components/BookListItem";
 import { BookModal } from "@/components/BookModal";
 import { SearchBar } from "@/components/SearchBar";
 import { Filters, FilterState } from "@/components/Filters";
-import { StatsCharts } from "@/components/StatsCharts";
-import { BarChart, BookOpen, Search, TrendingUp, Filter } from "lucide-react";
+import { BarChart, BookOpen, Search, Filter } from "lucide-react";
 import LoadingSpinner from "@/components/LoadingSpinner";
 import ErrorMessage from "@/components/ErrorMessage";
+import StatsComponent from "@/components/StatsComponent";
 
 export default function Home() {
-	const {
-		allBooks,
-		loading,
-		error,
-		genreStats,
-		authorStats,
-		topRatedBooks,
-		yearData,
-		ratingDistribution,
-		allGenres,
-		allAuthors,
-	} = useBooksData();
+	const { allBooks, loading, error, allGenres, allAuthors } = useBooksData();
 
 	const [activeTab, setActiveTab] = useState<"explore" | "stats">("explore");
 	const [searchQuery, setSearchQuery] = useState("");
@@ -201,9 +190,9 @@ export default function Home() {
 													yearRange: [null, null],
 												})
 											}
-											className="text-sm text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300"
+											className="text-sm text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 md:hidden"
 										>
-											Cancella tutto
+											Cancella tutti i filtri
 										</button>
 									</div>
 									<div className="flex flex-wrap gap-2">
@@ -351,77 +340,7 @@ export default function Home() {
 						</div>
 					)}
 
-					{activeTab === "stats" && (
-						<div className="space-y-6 lg:space-y-8">
-							<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6 mb-6 lg:mb-8">
-								<div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 lg:p-6">
-									<div className="flex items-center space-x-3">
-										<BookOpen className="w-6 h-6 lg:w-8 lg:h-8 text-blue-600" />
-										<div>
-											<p className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white">
-												{allBooks.length.toLocaleString()}
-											</p>
-											<p className="text-sm lg:text-base text-gray-600 dark:text-gray-400">
-												Libri Totali
-											</p>
-										</div>
-									</div>
-								</div>
-
-								<div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 lg:p-6">
-									<div className="flex items-center space-x-3">
-										<TrendingUp className="w-6 h-6 lg:w-8 lg:h-8 text-green-600" />
-										<div>
-											<p className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white">
-												{genreStats.length}
-											</p>
-											<p className="text-sm lg:text-base text-gray-600 dark:text-gray-400">
-												Generi Unici
-											</p>
-										</div>
-									</div>
-								</div>
-
-								<div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 lg:p-6 sm:col-span-2 lg:col-span-1">
-									<div className="flex items-center space-x-3">
-										<BarChart className="w-6 h-6 lg:w-8 lg:h-8 text-purple-600" />
-										<div>
-											<p className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white">
-												{authorStats.length.toLocaleString()}
-											</p>
-											<p className="text-sm lg:text-base text-gray-600 dark:text-gray-400">
-												Autori Unici
-											</p>
-										</div>
-									</div>
-								</div>
-							</div>
-
-							<StatsCharts
-								genreStats={genreStats}
-								ratingDistribution={ratingDistribution}
-								yearData={yearData}
-							/>
-
-							{/* Top Rated Books */}
-							<div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 lg:p-6">
-								<h3 className="text-lg lg:text-xl font-semibold text-gray-900 dark:text-white mb-4">
-									Top 20 Libri Più Votati
-								</h3>
-								<div className="space-y-2 lg:space-y-3">
-									{topRatedBooks.map((book, index) => (
-										<BookListItem
-											key={`top-${book.title}-${book.author}-${index}`}
-											book={book}
-											onClick={() =>
-												setSelectedBook(book)
-											}
-										/>
-									))}
-								</div>
-							</div>
-						</div>
-					)}
+					{activeTab === "stats" && <StatsComponent />}
 
 					{/* Book Modal */}
 					<BookModal
