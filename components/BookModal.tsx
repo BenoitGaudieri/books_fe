@@ -9,6 +9,7 @@ import {
 	Sparkles,
 	Loader2,
 } from "lucide-react";
+import ReactMarkdown from "react-markdown";
 
 interface BookModalProps {
 	book: Book | null;
@@ -203,9 +204,10 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 
 						{summary && (
 							<div className="bg-gray-50 dark:bg-gray-700/50 rounded-lg p-4">
-								<p className="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-wrap">
+								{/* <p className="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-wrap">
 									{summary}
-								</p>
+								</p> */}
+								<ReactMarkdown>{summary}</ReactMarkdown>
 								<button
 									onClick={() => {
 										setSummary("");
