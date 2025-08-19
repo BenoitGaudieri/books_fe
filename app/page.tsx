@@ -9,6 +9,8 @@ import { SearchBar } from "@/components/SearchBar";
 import { Filters, FilterState } from "@/components/Filters";
 import { StatsCharts } from "@/components/StatsCharts";
 import { BarChart, BookOpen, Search, TrendingUp, Filter } from "lucide-react";
+import LoadingSpinner from "@/components/LoadingSpinner";
+import ErrorMessage from "@/components/ErrorMessage";
 
 export default function Home() {
 	const {
@@ -57,34 +59,11 @@ export default function Home() {
 	};
 
 	if (loading) {
-		return (
-			<div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex items-center justify-center">
-				<div className="text-center">
-					<div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
-					<p className="text-gray-600 dark:text-gray-400">
-						Caricamento libri...
-					</p>
-				</div>
-			</div>
-		);
+		return <LoadingSpinner />;
 	}
 
 	if (error) {
-		return (
-			<div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex items-center justify-center">
-				<div className="text-center">
-					<p className="text-red-600 dark:text-red-400 mb-4">
-						Errore nel caricamento: {error}
-					</p>
-					<button
-						onClick={() => window.location.reload()}
-						className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700"
-					>
-						Riprova
-					</button>
-				</div>
-			</div>
-		);
+		return <ErrorMessage error={error} />;
 	}
 
 	return (
