@@ -2,6 +2,7 @@ import { useBooksData } from "@/hooks/useBooksData";
 import { BarChart, BookOpen, TrendingUp } from "lucide-react";
 import React from "react";
 import { StatsCharts } from "./StatsCharts";
+import { CacheStats } from "./CacheStats";
 
 function StatsComponent() {
 	const { allBooks, genreStats, authorStats, yearData, ratingDistribution } =
@@ -58,6 +59,8 @@ function StatsComponent() {
 				ratingDistribution={ratingDistribution}
 				yearData={yearData}
 			/>
+
+			<CacheStats />
 		</div>
 	);
 }

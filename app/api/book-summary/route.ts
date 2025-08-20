@@ -1,5 +1,6 @@
 // app/api/book-summary/route.ts
 import { NextRequest, NextResponse } from "next/server";
+import { BookSummaryService } from "@/lib/bookSummaryService";
 
 export async function POST(request: NextRequest) {
 	console.log("=== BOOK SUMMARY API START ===");
@@ -9,15 +10,32 @@ export async function POST(request: NextRequest) {
 		const { searchQuery, bookTitle, author } = await request.json();
 		console.log("Request data:", { searchQuery, bookTitle, author });
 
-		if (!searchQuery) {
-			console.log("ERROR: Missing search query");
+		if (!searchQuery || !bookTitle || !author) {
+			console.log("ERROR: Missing required fields");
 			return NextResponse.json(
-				{ error: "Search query is required" },
+				{ error: "Search query, book title, and author are required" },
 				{ status: 400 }
 			);
 		}
 
-		console.log("2. Checking OpenAI API key...");
+		console.log("2. Checking for existing summary in database...");
+		const cachedSummary = await BookSummaryService.getCachedSummary(
+			bookTitle,
+			author,
+			searchQuery
+		);
+
+		if (cachedSummary) {
+			console.log("✅ Found cached summary, returning from database");
+			return NextResponse.json({
+				summary: cachedSummary,
+				cached: true,
+				message: "Summary retrieved from cache",
+			});
+		}
+
+		console.log("3. No cached summary found, generating new one...");
+		console.log("4. Checking OpenAI API key...");
 		const openaiApiKey = process.env.OPENAI_API_KEY;
 		if (!openaiApiKey) {
 			console.log("ERROR: OpenAI API key not found in environment");
@@ -28,10 +46,9 @@ export async function POST(request: NextRequest) {
 		}
 		console.log("OpenAI API key found, length:", openaiApiKey.length);
 
-		// (opzionale) consenti di scegliere il modello via env, default gpt-4o
 		const model = process.env.OPENAI_MODEL ?? "gpt-4o";
 
-		console.log("3. Preparing prompt...");
+		console.log("5. Preparing prompt...");
 		const prompt = `Crea un riassunto completo e aggiornato del libro "${bookTitle}" di ${author}.
 
 SE NON sei sicuro di conoscere il contenuto o il libro è molto recente, usa lo strumento di **web search** per cercare trame, recensioni autorevoli e note dell'editore. Incrocia le fonti e indica quelle più affidabili.
@@ -52,14 +69,11 @@ REQUISITI DI STILE:
 
 Query di ricerca originale: "${searchQuery}"`;
 
-		console.log("Prompt prepared, length:", prompt.length);
-
 		console.log(
-			"4. Preparing OpenAI request (Responses API + Web Search)..."
+			"6. Preparing OpenAI request (Responses API + Web Search)..."
 		);
 		const requestBody = {
 			model,
-			// Istruzioni & richiesta utente
 			input: [
 				{
 					role: "system",
@@ -74,20 +88,14 @@ Query di ricerca originale: "${searchQuery}"`;
 			tools: [
 				{
 					type: "web_search",
-					// facoltativo: puoi influenzare la ricerca
-					// provider: "auto", // default
-					// search_query: searchQuery, // il modello può generarla da solo; puoi anche forzarla qui
 				},
 			],
-			// lascia che il modello scelga quando cercare
 			tool_choice: "auto",
 			temperature: 0.6,
 			max_output_tokens: 1200,
-			// opzionale: chiedi sintesi delle fonti con titoli
-			// metadata: { app: "your-app-name" }
 		};
 
-		console.log("5. Making request to OpenAI (Responses API)...");
+		console.log("7. Making request to OpenAI (Responses API)...");
 		const response = await fetch("https://api.openai.com/v1/responses", {
 			method: "POST",
 			headers: {
@@ -97,11 +105,7 @@ Query di ricerca originale: "${searchQuery}"`;
 			body: JSON.stringify(requestBody),
 		});
 
-		console.log("6. OpenAI response status:", response.status);
-		console.log(
-			"OpenAI response headers:",
-			Object.fromEntries(response.headers.entries())
-		);
+		console.log("8. OpenAI response status:", response.status);
 
 		if (!response.ok) {
 			console.log("ERROR: OpenAI API request failed");
@@ -129,12 +133,11 @@ Query di ricerca originale: "${searchQuery}"`;
 			);
 		}
 
-		console.log("7. Parsing OpenAI response...");
+		console.log("9. Parsing OpenAI response...");
 		let data: any;
 		try {
 			data = await response.json();
 			console.log("OpenAI response parsed successfully");
-			console.log("Response quick view keys:", Object.keys(data || {}));
 		} catch (parseError) {
 			console.log(
 				"ERROR: Could not parse OpenAI success response:",
@@ -148,10 +151,8 @@ Query di ricerca originale: "${searchQuery}"`;
 			);
 		}
 
-		// Responses API spesso espone un campo comodo `output_text`
 		let summary: string =
 			data?.output_text ??
-			// fallback robusto: concatena eventuali blocchi testuali
 			(Array.isArray(data?.output)
 				? data.output
 						.flatMap((o: any) => o?.content ?? [])
@@ -164,38 +165,43 @@ Query di ricerca originale: "${searchQuery}"`;
 				: "") ??
 			"";
 
-		console.log("8. Summary extracted, length:", summary?.length || 0);
+		console.log("10. Summary extracted, length:", summary?.length || 0);
 
 		if (!summary) {
 			console.log("ERROR: No summary in OpenAI response");
-			console.log("Full response data:", JSON.stringify(data, null, 2));
 			return NextResponse.json(
 				{ error: "No summary generated" },
 				{ status: 500 }
 			);
 		}
 
-		console.log("9. Processing summary...");
+		console.log("11. Processing summary...");
 		summary = processSummary(summary);
-		console.log("Final summary length:", summary.length);
-		console.log("Summary preview:", summary.substring(0, 200) + "...");
 
-		console.log("10. Returning successful response");
-		return NextResponse.json({ summary });
+		console.log("12. Saving summary to database...");
+		const savedSummary = await BookSummaryService.saveAndReturn(
+			bookTitle,
+			author,
+			searchQuery,
+			summary
+		);
+
+		console.log("13. Returning successful response with new summary");
+		return NextResponse.json({
+			summary: savedSummary,
+			cached: false,
+			message: "New summary generated and saved",
+		});
 	} catch (error: any) {
 		console.log("=== CRITICAL ERROR ===");
-		console.error("Error type:", error?.constructor?.name);
 		console.error("Error details:", error);
 
-		if (error instanceof SyntaxError) {
-			console.log("This appears to be a JSON parsing error");
-		}
-		if (error instanceof TypeError) {
-			console.log("This appears to be a type/network error");
-		}
-
 		return NextResponse.json(
-			{ error: `Internal server error: ${error || "Unknown error"}` },
+			{
+				error: `Internal server error: ${
+					error?.message || "Unknown error"
+				}`,
+			},
 			{ status: 500 }
 		);
 	} finally {
@@ -208,34 +214,24 @@ function processSummary(summary: string): string {
 	console.log("Processing summary...");
 
 	if (!summary) {
-		console.log("Summary is empty or null");
 		return "";
 	}
 
-	console.log("Original summary length:", summary.length);
 	summary = summary.trim();
-	console.log("After trim length:", summary.length);
 
 	if (
 		!summary.endsWith(".") &&
 		!summary.endsWith("!") &&
 		!summary.endsWith("?")
 	) {
-		console.log(
-			"Summary doesn't end with punctuation, looking for last sentence..."
-		);
-
 		const lastSentenceEnd = Math.max(
 			summary.lastIndexOf("."),
 			summary.lastIndexOf("!"),
 			summary.lastIndexOf("?")
 		);
 
-		console.log("Last sentence end position:", lastSentenceEnd);
-
 		if (lastSentenceEnd > 0) {
 			summary = summary.substring(0, lastSentenceEnd + 1);
-			console.log("Truncated summary length:", summary.length);
 		}
 	}
 

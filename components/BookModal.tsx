@@ -8,6 +8,8 @@ import {
 	BookOpen,
 	Sparkles,
 	Loader2,
+	Database,
+	Zap,
 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 
@@ -17,10 +19,17 @@ interface BookModalProps {
 	onClose: () => void;
 }
 
+interface SummaryResponse {
+	summary: string;
+	cached?: boolean;
+	message?: string;
+}
+
 export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 	const [summary, setSummary] = useState<string>("");
 	const [isLoadingSummary, setIsLoadingSummary] = useState(false);
 	const [summaryError, setSummaryError] = useState<string>("");
+	const [isCached, setIsCached] = useState<boolean>(false);
 
 	// Reset dello stato quando cambia il libro o si chiude la modale
 	useEffect(() => {
@@ -28,8 +37,9 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 			setSummary("");
 			setIsLoadingSummary(false);
 			setSummaryError("");
+			setIsCached(false);
 		}
-	}, [book?.title, book?.author, isOpen]); // Reset quando cambia libro o modale
+	}, [book?.title, book?.author, isOpen]);
 
 	if (!isOpen || !book) return null;
 
@@ -42,6 +52,7 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 		setIsLoadingSummary(true);
 		setSummaryError("");
 		setSummary("");
+		setIsCached(false);
 
 		try {
 			const response = await fetch("/api/book-summary", {
@@ -65,6 +76,7 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 			}
 
 			setSummary(data.summary);
+			setIsCached(data.cached || false);
 		} catch (error) {
 			console.error("Error generating summary:", error);
 			setSummaryError(
@@ -75,6 +87,12 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 		} finally {
 			setIsLoadingSummary(false);
 		}
+	};
+
+	const resetSummary = () => {
+		setSummary("");
+		setSummaryError("");
+		setIsCached(false);
 	};
 
 	return (
@@ -166,6 +184,21 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 								<p className="text-gray-600 dark:text-gray-400 font-medium">
 									Riassunto AI
 								</p>
+								{summary && (
+									<div className="flex items-center space-x-1">
+										{isCached ? (
+											<div className="flex items-center space-x-1 px-2 py-1 bg-green-100 dark:bg-green-900/20 text-green-700 dark:text-green-400 rounded-full text-xs">
+												<Database className="w-3 h-3" />
+												<span>Cache</span>
+											</div>
+										) : (
+											<div className="flex items-center space-x-1 px-2 py-1 bg-blue-100 dark:bg-blue-900/20 text-blue-700 dark:text-blue-400 rounded-full text-xs">
+												<Zap className="w-3 h-3" />
+												<span>Nuovo</span>
+											</div>
+										)}
+									</div>
+								)}
 							</div>
 
 							{!summary && !isLoadingSummary && (
@@ -183,7 +216,9 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 							<div className="flex items-center justify-center py-8">
 								<Loader2 className="w-6 h-6 animate-spin text-gray-600 dark:text-gray-400 mr-2" />
 								<span className="text-gray-600 dark:text-gray-400">
-									Generando riassunto...
+									{isCached
+										? "Caricando dalla cache..."
+										: "Generando riassunto..."}
 								</span>
 							</div>
 						)}
@@ -204,19 +239,22 @@ export function BookModal({ book, isOpen, onClose }: BookModalProps) {
 
 						{summary && (
 							<div className="bg-gray-50 dark:bg-gray-700/50 rounded-lg p-4">
-								{/* <p className="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-wrap">
-									{summary}
-								</p> */}
-								<ReactMarkdown>{summary}</ReactMarkdown>
-								<button
-									onClick={() => {
-										setSummary("");
-										setSummaryError("");
-									}}
-									className="mt-3 text-gray-600 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 text-sm underline"
-								>
-									Nascondi riassunto
-								</button>
+								<div className="prose dark:prose-invert max-w-none">
+									<ReactMarkdown>{summary}</ReactMarkdown>
+								</div>
+								<div className="flex items-center justify-between mt-4 pt-3 border-t border-gray-200 dark:border-gray-600">
+									<div className="text-xs text-gray-500 dark:text-gray-400">
+										{isCached
+											? "🗄️ Riassunto recuperato dalla cache"
+											: "✨ Riassunto generato dall'AI e salvato"}
+									</div>
+									<button
+										onClick={resetSummary}
+										className="text-gray-600 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 text-sm underline"
+									>
+										Nascondi riassunto
+									</button>
+								</div>
 							</div>
 						)}
 					</div>
