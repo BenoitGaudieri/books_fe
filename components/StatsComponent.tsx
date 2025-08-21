@@ -3,6 +3,8 @@ import { BarChart, BookOpen, TrendingUp } from "lucide-react";
 import React from "react";
 import { StatsCharts } from "./StatsCharts";
 import { CacheStats } from "./CacheStats";
+import { SummariesDashboard } from "./SummariesDashboard";
+import { SavedSummaries } from "./SavedSummaries";
 
 function StatsComponent() {
 	const { allBooks, genreStats, authorStats, yearData, ratingDistribution } =
@@ -54,13 +56,17 @@ function StatsComponent() {
 				</div>
 			</div>
 
+			<CacheStats />
+
+			<SavedSummaries />
+
+			{/* <SummariesDashboard /> */}
+
 			<StatsCharts
 				genreStats={genreStats}
 				ratingDistribution={ratingDistribution}
 				yearData={yearData}
 			/>
-
-			<CacheStats />
 		</div>
 	);
 }

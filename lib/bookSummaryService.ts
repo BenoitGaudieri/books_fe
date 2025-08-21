@@ -5,6 +5,22 @@ import {
 	BookSummaryInsert,
 } from "./supabase";
 
+export interface PaginatedSummaries {
+	summaries: BookSummaryRecord[];
+	total: number;
+	page: number;
+	limit: number;
+	totalPages: number;
+	hasNext: boolean;
+	hasPrev: boolean;
+}
+
+export interface SummaryFilters {
+	search?: string;
+	sortBy?: "created_at" | "updated_at" | "title" | "author";
+	sortOrder?: "asc" | "desc";
+}
+
 export class BookSummaryService {
 	/**
 	 * Cerca un riassunto esistente nel database
@@ -156,6 +172,119 @@ export class BookSummaryService {
 		} catch (error) {
 			console.error("Exception getting stats:", error);
 			return { total: 0, error: "Unknown error" };
+		}
+	}
+
+	/**
+	 * Recupera riassunti con paginazione e filtri
+	 */
+	static async getPaginatedSummaries(
+		page: number = 1,
+		limit: number = 20,
+		filters: SummaryFilters = {}
+	): Promise<PaginatedSummaries | null> {
+		console.log("📄 Fetching paginated summaries:", {
+			page,
+			limit,
+			filters,
+		});
+
+		try {
+			const offset = (page - 1) * limit;
+			const {
+				search,
+				sortBy = "created_at",
+				sortOrder = "desc",
+			} = filters;
+
+			// Query base
+			let query = supabaseAdmin
+				.from("book_summaries")
+				.select("*", { count: "exact" });
+
+			// Filtro di ricerca
+			if (search && search.trim()) {
+				const searchTerm = search.trim();
+				query = query.or(
+					`title.ilike.%${searchTerm}%,author.ilike.%${searchTerm}%,search_query.ilike.%${searchTerm}%`
+				);
+			}
+
+			// Ordinamento
+			query = query.order(sortBy, { ascending: sortOrder === "asc" });
+
+			// Paginazione
+			query = query.range(offset, offset + limit - 1);
+
+			const { data, error, count } = await query;
+
+			if (error) {
+				console.error("❌ Error fetching paginated summaries:", error);
+				return null;
+			}
+
+			const totalPages = Math.ceil((count || 0) / limit);
+
+			return {
+				summaries: data || [],
+				total: count || 0,
+				page,
+				limit,
+				totalPages,
+				hasNext: page < totalPages,
+				hasPrev: page > 1,
+			};
+		} catch (error) {
+			console.error("❌ Exception fetching paginated summaries:", error);
+			return null;
+		}
+	}
+
+	/**
+	 * Elimina un riassunto dal database
+	 */
+	static async deleteSummary(id: string): Promise<boolean> {
+		console.log("🗑️ Deleting summary:", id);
+
+		try {
+			const { error } = await supabaseAdmin
+				.from("book_summaries")
+				.delete()
+				.eq("id", id);
+
+			if (error) {
+				console.error("❌ Error deleting summary:", error);
+				return false;
+			}
+
+			console.log("✅ Summary deleted successfully");
+			return true;
+		} catch (error) {
+			console.error("❌ Exception deleting summary:", error);
+			return false;
+		}
+	}
+
+	/**
+	 * Recupera un singolo riassunto per ID
+	 */
+	static async getSummaryById(id: string): Promise<BookSummaryRecord | null> {
+		try {
+			const { data, error } = await supabaseAdmin
+				.from("book_summaries")
+				.select("*")
+				.eq("id", id)
+				.single();
+
+			if (error) {
+				console.error("❌ Error fetching summary by ID:", error);
+				return null;
+			}
+
+			return data;
+		} catch (error) {
+			console.error("❌ Exception fetching summary by ID:", error);
+			return null;
 		}
 	}
 }
